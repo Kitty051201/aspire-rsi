@@ -1,0 +1,13 @@
+diff --git a/third_party/robosuite-1.4/robosuite/utils/log_utils.py b/third_party/robosuite-1.4/robosuite/utils/log_utils.py
+index c56b620..b4f3b27 100644
+--- a/third_party/robosuite-1.4/robosuite/utils/log_utils.py
++++ b/third_party/robosuite-1.4/robosuite/utils/log_utils.py
+@@ -68,7 +68,7 @@ class DefaultLogger:
+         logger = logging.getLogger(self.logger_name)
+ 
+         if file_logging_level is not None:
+-            fh = logging.FileHandler("/tmp/robosuite.log")
++            fh = logging.FileHandler("/data20t/embodied/why/aspire/logs/robosuite.log")
+             fh.setLevel(logging.getLevelName(file_logging_level))
+             file_formatter = FileFormatter()
+             fh.setFormatter(file_formatter)

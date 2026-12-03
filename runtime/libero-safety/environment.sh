@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+source /data20t/embodied/why/aspire/env.sh
+export SAFETY_ROOT=/data20t/embodied/why/aspire/runtime/libero-safety
+export SAFETY_REPO=/data20t/embodied/why/aspire/LIBERO-Safety
+export VIRTUAL_ENV=/data20t/embodied/why/aspire/envs/libero-safety
+export PATH="$VIRTUAL_ENV/bin:$PATH"
+export PYTHONPATH="$SAFETY_REPO:$SAFETY_REPO/third_party/robosuite-1.4:$ASPIRE_REPO/src:$SAFETY_ROOT"
+export LIBERO_CONFIG_PATH=/data20t/embodied/why/aspire/configs/libero-safety
+export LD_LIBRARY_PATH="/data20t/embodied/why/aspire/system_libraries/extracted/usr/lib/x86_64-linux-gnu:${LD_LIBRARY_PATH:-}"
+export MAGICK_HOME=/data20t/embodied/why/aspire/system_libraries/extracted/usr
+export MAGICK_CONFIGURE_PATH=/data20t/embodied/why/aspire/system_libraries/extracted/etc/ImageMagick-6

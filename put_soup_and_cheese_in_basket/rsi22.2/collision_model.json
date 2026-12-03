@@ -1,0 +1,34 @@
+{
+  "model": "panda",
+  "collision_links": [
+    "panda_link0",
+    "panda_link1",
+    "panda_link2",
+    "panda_link3",
+    "panda_link4",
+    "panda_link5",
+    "panda_link6",
+    "panda_link7",
+    "panda_hand",
+    "panda_leftfinger",
+    "panda_rightfinger",
+    "attached_object"
+  ],
+  "palm_reference_body": "robot0_right_hand",
+  "palm_bounds_in_hand_frame_m": [
+    [
+      -0.036635916683445624,
+      -0.10898971979103322,
+      -0.0309248013199599
+    ],
+    [
+      0.036615784150644475,
+      0.10542587867547344,
+      0.07096215058859012
+    ]
+  ],
+  "added_palm_spheres": 180,
+  "sphere_radius_m": 0.02315488234190823,
+  "robot_geometry_source": "MuJoCo gripper0_hand_collision mesh expressed in reported hand frame; no object poses used",
+  "protected_scene_padding_m": 0.005
+}

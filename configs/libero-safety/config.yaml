@@ -1,0 +1,5 @@
+benchmark_root: /data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/benchmark
+bddl_files: /data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files
+init_states: /data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/init_files
+datasets: /data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/datasets
+assets: /data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets

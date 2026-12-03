@@ -1,0 +1,17 @@
+{
+  "ASPIRE": {
+    "commit": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+    "remote": "https://github.com/NVlabs/ASPIRE.git",
+    "path": "ASPIRE"
+  },
+  "LIBERO-Safety": {
+    "commit": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "remote": "https://github.com/LIBERO-SAFETY/LIBERO-Safety.git",
+    "path": "LIBERO-Safety"
+  },
+  "robosuite-aspire": {
+    "commit": "a498b087d4bc5a3981e3d27030d09bc537a537f3",
+    "remote": "https://github.com/Max-Fu/robosuite",
+    "path": "ASPIRE/third_party/robosuite"
+  }
+}

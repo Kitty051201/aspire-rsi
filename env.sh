@@ -1,0 +1,23 @@
+# Source this file before ASPIRE commands. All caches stay on /data20t.
+export ASPIRE_ROOT=/data20t/embodied/why/aspire
+export ASPIRE_REPO="$ASPIRE_ROOT/ASPIRE"
+export PATH="$ASPIRE_ROOT/tools/uv:$ASPIRE_ROOT/tools/node/bin:$PATH"
+export HF_HOME="$ASPIRE_ROOT/cache/huggingface"
+export XDG_CACHE_HOME="$ASPIRE_ROOT/cache"
+export UV_CACHE_DIR="$ASPIRE_ROOT/cache/uv"
+export CAP_HARNESS_PROVIDER_CACHE="$ASPIRE_REPO/.uv-cache"
+export CAP_HARNESS_CUROBO_CACHE="$ASPIRE_REPO/.uv-cache"
+export TORCH_EXTENSIONS_DIR="$ASPIRE_ROOT/cache/torch_extensions"
+export TRITON_CACHE_DIR="$ASPIRE_ROOT/cache/triton"
+export npm_config_cache="$ASPIRE_ROOT/cache/npm"
+export TMPDIR="$ASPIRE_ROOT/cache/tmp"
+export CAP_HARNESS_PROFILE=why-rtx4090
+export CAP_HARNESS_SAM3_CHECKPOINT="$ASPIRE_ROOT/models/sam3/sam3.pt"
+export CAP_HARNESS_VENDOR_ROOT="$ASPIRE_REPO/third_party"
+export LIBERO_CONFIG_PATH="$ASPIRE_REPO/.libero"
+export TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1
+export MUJOCO_GL=egl
+export PYOPENGL_PLATFORM=egl
+export EGL_PLATFORM=device
+export CAP_HARNESS_PYTHON="/data20t/embodied/why/aspire/tools/python/cpython-3.11.18-linux-x86_64-gnu/bin/python3.11"
+export CAP_HARNESS_CUROBO_MODEL_CACHE="$ASPIRE_ROOT/cache/curobo-models"

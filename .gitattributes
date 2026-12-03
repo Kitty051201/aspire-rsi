@@ -1,0 +1,4 @@
+# Preserve experiment source/config bytes: historical runners verify SHA-256.
+* -text
+*.patch text eol=lf
+*.md text eol=lf
