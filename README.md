@@ -1,8 +1,24 @@
 # LIBERO-Safety RSI
 
-Recursive self-improvement for safe robot manipulation on [LIBERO-Safety](https://github.com/LIBERO-SAFETY/LIBERO-Safety). This project studies how an agent can improve task completion while tracking safety through repeated execution, failure analysis, code revision and evaluation.
+An evidence-driven framework for recursive self-improvement in robot manipulation on [LIBERO-Safety](https://github.com/LIBERO-SAFETY/LIBERO-Safety). The research goal is to improve safe task completion within a fixed execution budget by jointly refining robot policies and the execution harness, then evaluating frozen programs on unseen conditions.
 
-GPT-6.3 Astra refines both Python policies and the execution harness. The system combines RGB-D perception, GroundingDINO, SAM3 and cuRobo with frozen model weights. Policies use visual observations, robot state/model and camera calibration; simulator truth is confined to independent initialization repair and scoring.
+## Method: a two-level self-improvement loop
+
+Manipulation failures often involve coupled errors in perception, geometry, planning, control and state verification. The framework connects code revision to execution evidence and regression results:
+
+**Execute → Collect evidence → Diagnose the failure → Revise policy and harness → Regress on development cases → Retain or revert → Repeat**
+
+1. **Inner loop — improve robot capabilities.** Use observations, execution traces, videos and independent scores to identify the failing stage. Revise perception processing, grasp candidates, route selection, motion tracking and recovery, together with supporting harness interfaces. Re-run relevant cases and broaden regression before freezing a version. Track safe success, violations and execution steps separately.
+2. **Outer loop — improve the improvement process.** Review whether the diagnosis has supporting evidence, whether a revision introduces scene-specific dependencies, whether evaluation conditions changed, and whether a local fix causes regressions. Use these findings to revise how the next experiment is diagnosed and tested.
+
+Two complementary forms of memory support this design:
+
+- **Skill memory:** reusable observation, geometry-fitting, grasping and recovery procedures, together with their applicability conditions.
+- **Iteration memory:** lessons about mistaken diagnoses and ineffective revisions, such as treating a planning rejection as proof of physical unreachability.
+
+The released experiments implement rollout-driven policy/harness revision and development regression. Explicit memory retrieval and automated outer-loop review are proposed extensions; their individual benefits remain to be established through controlled comparisons. The L0/L2 results below describe the released frozen programs.
+
+The implementation uses GPT-6.3 Astra for code analysis and generation, with RGB-D perception, GroundingDINO, SAM3 and cuRobo. Model weights stay frozen. Policies use visual observations, robot state/model and camera calibration; simulator truth is confined to independent initialization repair and scoring. Benchmark goal and safety criteria remain outside the candidate policy.
 
 ## Successful rollouts
 
