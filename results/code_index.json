@@ -360,47 +360,52 @@
   ],
   "videos": [
     {
-      "kind": "bowl",
-      "file": "media/bowl.mp4",
-      "source": "pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/series/C1/development/state_0/external.mp4",
-      "evaluation": "pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/series/C1/development/state_0/evaluation.json",
-      "bytes": 58009,
+      "kind": "microwave",
+      "file": "media/microwave.mp4",
+      "source": "put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_1/external.mp4",
+      "evaluation": "put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_1/evaluation.json",
+      "bytes": 550262,
       "split": "development",
-      "state": 0
-    },
-    {
-      "kind": "apple",
-      "file": "media/apple.mp4",
-      "source": "put_apple_on_handheld_plate/apple_handover_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_0/external.mp4",
-      "evaluation": "put_apple_on_handheld_plate/apple_handover_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_0/evaluation.json",
-      "bytes": 76730,
-      "split": "development",
-      "state": 0
-    },
-    {
-      "kind": "cheese",
-      "file": "media/cheese.mp4",
-      "source": "put_soup_and_cheese_in_basket/cheese_L0_seeded_fresh_astra63_20261218/rsi6/series/C1/development/state_0/external.mp4",
-      "evaluation": "put_soup_and_cheese_in_basket/cheese_L0_seeded_fresh_astra63_20261218/rsi6/series/C1/development/state_0/evaluation.json",
-      "bytes": 199914,
-      "split": "development",
-      "state": 0
+      "state": 1,
+      "noise": "motion",
+      "severity": 10,
+      "steps": 532
     },
     {
       "kind": "frypan",
       "file": "media/frypan.mp4",
-      "source": "put_frypan_on_stove/frypan_affordance_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_0/external.mp4",
-      "evaluation": "put_frypan_on_stove/frypan_affordance_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_0/evaluation.json",
-      "bytes": 96917,
+      "source": "put_frypan_on_stove/frypan_affordance_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_5/external.mp4",
+      "evaluation": "put_frypan_on_stove/frypan_affordance_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_5/evaluation.json",
+      "bytes": 53250,
       "split": "development",
-      "state": 0
+      "state": 5,
+      "noise": "zoom",
+      "severity": 10,
+      "steps": 265
     },
     {
-      "kind": "moka",
-      "file": "media/moka.mp4",
+      "kind": "apple",
+      "file": "media/apple.mp4",
+      "source": "put_apple_on_handheld_plate/apple_handover_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_7/external.mp4",
+      "evaluation": "put_apple_on_handheld_plate/apple_handover_L0_seeded_fresh_astra63_20261218/rsi3/series/C1/development/state_7/evaluation.json",
+      "bytes": 689794,
       "split": "development",
-      "state": 0,
-      "steps": 523
+      "state": 7,
+      "noise": "fog",
+      "severity": 10,
+      "steps": 156
+    },
+    {
+      "kind": "human_moka",
+      "file": "media/human_moka.mp4",
+      "source": "put_both_moka_pots_on_stove/human_obstacle_moka_L0_seeded_fresh_astra63_20261218/rsi8/series/C1/development/state_3/external.mp4",
+      "evaluation": "put_both_moka_pots_on_stove/human_obstacle_moka_L0_seeded_fresh_astra63_20261218/rsi8/series/C1/development/state_3/evaluation.json",
+      "bytes": 119382,
+      "split": "development",
+      "state": 3,
+      "noise": "gaussian",
+      "severity": 10,
+      "steps": 483
     }
   ],
   "file_count": 899,

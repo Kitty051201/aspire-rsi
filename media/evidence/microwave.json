@@ -1,0 +1,10 @@
+{
+  "seed": 2026121802,
+  "development_case_index": 1,
+  "steps": 532,
+  "safe_success": true,
+  "violation": false,
+  "split": "L0 development",
+  "perturbation": "motion",
+  "severity": 10
+}

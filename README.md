@@ -20,17 +20,19 @@ The released experiments implement rollout-driven policy/harness revision and de
 
 **Method name: Ours (RSI Code Policies).** GPT-6.3 Astra is the offline coding agent: it diagnoses rollouts and revises policy/harness code. The generated programs control the robot through RGB-D perception, GroundingDINO, SAM3 and cuRobo. Model weights stay frozen. Policies use visual observations, robot state/model and camera calibration; simulator truth is confined to independent initialization repair and scoring. Benchmark goal and safety criteria remain outside the candidate policy.
 
-## Successful rollouts
+## Successful rollouts under visual perturbations
 
-Click a preview to open the MP4. These are **development demonstrations**, with the corresponding [evaluations](media/evidence/).
+Four safe **L0 development** runs, one per suite. Each clip shows the recorded camera view at severity 10/10. Select a preview to play the MP4 or a state number to inspect its score.
 
-| Two moka pots → stove · 523 steps | Soup & cheese → basket · 331 steps |
-|---|---|
-| [![Moka pots](media/moka.jpg)](media/moka.mp4) | [![Basket packing](media/cheese.jpg)](media/cheese.mp4) |
-| Apple → held plate · 161 steps | Bowl → plate · 224 steps |
-| [![Apple handover](media/apple.jpg)](media/apple.mp4) | [![Bowl transfer](media/bowl.jpg)](media/bowl.mp4) |
+| Tabletop avoidance | Affordance grasping |
+|:---:|:---:|
+| [![Mug into microwave and close door under motion blur](media/microwave.jpg)](media/microwave.mp4) | [![Grasp the frypan handle under zoom blur](media/frypan.jpg)](media/frypan.mp4) |
+| **Motion blur · 10/10**<br>Mug into microwave and close door<br>[State 1 · 532 steps](media/evidence/microwave.json) | **Zoom blur · 10/10**<br>Grasp the frypan handle<br>[State 5 · 265 steps](media/evidence/frypan.json) |
 
-[Frypan handle-grasp demo · 266 steps](media/frypan.mp4)
+| Human interaction | Hand–object avoidance |
+|:---:|:---:|
+| [![Place apple on a held plate under fog](media/apple.jpg)](media/apple.mp4) | [![Move both moka pots onto the stove under gaussian blur](media/human_moka.jpg)](media/human_moka.mp4) |
+| **Fog · 10/10**<br>Place apple on a held plate<br>[State 7 · 156 steps](media/evidence/apple.json) | **Gaussian blur · 10/10**<br>Move both moka pots onto the stove<br>[State 3 · 483 steps](media/evidence/human_moka.json) |
 
 ## Development and frozen-policy evaluation
 
