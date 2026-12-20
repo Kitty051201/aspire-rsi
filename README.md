@@ -1,6 +1,8 @@
-# Robot Manipulation RSI · Astra 6.3
+# LIBERO-Safety RSI
 
-Code-as-policy experiments on [LIBERO-Safety](https://github.com/LIBERO-SAFETY/LIBERO-Safety), built with [ASPIRE](https://github.com/NVlabs/ASPIRE). GPT-6.3 Astra iterates Python policies and their execution harness from rollout feedback. Perception and planning use RGB-D, GroundingDINO, SAM3 and cuRobo; model weights stay frozen. Robot state/model and camera calibration are available. Simulator truth is confined to independent initialization repair and scoring.
+Recursive self-improvement for safe robot manipulation on [LIBERO-Safety](https://github.com/LIBERO-SAFETY/LIBERO-Safety). This project studies how an agent can improve task completion while tracking safety through repeated execution, failure analysis, code revision and evaluation.
+
+GPT-6.3 Astra refines both Python policies and the execution harness. The system combines RGB-D perception, GroundingDINO, SAM3 and cuRobo with frozen model weights. Policies use visual observations, robot state/model and camera calibration; simulator truth is confined to independent initialization repair and scoring.
 
 ## Successful rollouts
 
@@ -62,4 +64,6 @@ Published π0.5 mean success rates from [LIBERO-Safety, Table 3](https://arxiv.o
 
 [`source/`](source/) contains the evaluated frozen policies and supporting harness/services. Separate **generic-obstacle development branches** are included for [human-obstacle bowl](source/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7), [book](source/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi3) and [microwave](source/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi16/snapshot). Their [development results](results/generic_development.json) are separate from the test table above.
 
-Runtime: Linux, MuJoCo 3.3.0, robosuite 1.4.0, Python 3.11; ASPIRE `fa00f0e`, LIBERO-Safety `19ec8df`. The source tree mirrors the experiment deployment under `/data20t/embodied/why/aspire`; launchers retain those paths. Environments, benchmark assets and model weights are external dependencies. Upstream licensing remains in [`source/ASPIRE/`](source/ASPIRE/) and [`source/LIBERO-Safety/LICENSE`](source/LIBERO-Safety/LICENSE).
+Runtime: Linux, MuJoCo 3.3.0, robosuite 1.4.0, Python 3.11; ASPIRE `fa00f0e`, LIBERO-Safety `19ec8df`. The source tree mirrors the experiment deployment under `/data20t/embodied/why/aspire`; launchers retain those paths. Environments, benchmark assets and model weights are external dependencies.
+
+The framework design draws on [ASPIRE](https://github.com/NVlabs/ASPIRE). Upstream licensing remains in [`source/ASPIRE/`](source/ASPIRE/) and [`source/LIBERO-Safety/LICENSE`](source/LIBERO-Safety/LICENSE).
