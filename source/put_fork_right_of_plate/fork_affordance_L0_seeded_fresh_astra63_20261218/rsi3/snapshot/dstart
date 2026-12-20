@@ -1,0 +1,2 @@
+source setup
+nohup env CUDA_VISIBLE_DEVICES=7 PYTHONPATH='' /data20t/embodied/share/inter-nav/envs/CapNav/bin/python -u draft/dino.py >.dino.tmp 2>&1 </dev/null & echo $! >.dino.pid

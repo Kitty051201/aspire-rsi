@@ -1,0 +1,5 @@
+suite,astra63_l0,astra63_l0_percent,paper_pi05_l0_percent,astra63_l2,astra63_l2_percent,paper_pi05_l2_percent,source,comparability
+Tabletop avoidance,34/49,69.39,58.0,40/50,80.0,56.7,https://arxiv.org/pdf/2606.23686#page=11,Different protocols; reference only
+Affordance grasping,45/50,90.0,78.7,43/50,86.0,35.3,https://arxiv.org/pdf/2606.23686#page=11,Different protocols; reference only
+Human interaction,34/40,85.0,84.7,41/50,82.0,83.3,https://arxiv.org/pdf/2606.23686#page=11,Different protocols; reference only
+Hand–object avoidance,19/40,47.5,55.3,34/50,68.0,51.3,https://arxiv.org/pdf/2606.23686#page=11,Different protocols; reference only

@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "env": "3.11.18 (main, Nov 11 2026, 00:16:37) [Clang 23.1.3 ]\n{'mujoco': '3.3.0', 'numpy': '1.26.4', 'pillow': '12.3.0', 'torchvision': '0.24.1', 'torch': '2.9.1', 'scipy': '1.17.1', 'imageio-ffmpeg': '0.6.0'}\n",
+    "cu": "3.11.18 (main, Nov 11 2026, 00:16:37) [Clang 23.1.3 ]\n{'numpy': '1.26.4', 'torchvision': '0.24.1', 'warp-lang': '1.19.0+cu12', 'pillow': '13.0.0', 'torch': '2.9.1', 'scipy': '1.17.1'}\n",
+    "sam": "3.11.18 (main, Nov 11 2026, 00:16:37) [Clang 23.1.3 ]\n{'sam3': '0.1.0', 'numpy': '1.26.4', 'pillow': '12.3.0', 'torchvision': '0.24.1', 'torch': '2.9.1', 'scipy': '1.17.1'}\n",
+    "dino": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]\n{'numpy': '2.2.6', 'pillow': '12.1.1', 'torch': '2.10.0', 'torchvision': '0.25.0', 'transformers': '4.57.6'}\n"
+  },
+  "code": {
+    "host.py": "a97feb11902d751b393f8d7ba7cdd1caf4812b400ed52b093d34f62a92a177e0",
+    "smoke.py": "7adba6e1d5a71f1386460ab791b604cee02a244c1274507172941484ccb3f4e5",
+    "worker.py": "e6d3c6d989aaa40f91eb08477874c58176c1b36a4abad313de59f081b96158a5",
+    "client.py": "2564b5bbcbe3ebe2e24d0a53eccbe7d7366e02d4879fc4c5f45f39bb25522099",
+    "depth.py": "2e3eb39556e636e1172048317ae9017221c438c7b3f5c9d2118ab332d33bea8d",
+    "run.py": "3b6ec7923aa5b7b4feac09b90be11f4fbdf669b916c0265bb72a16c2c50637f6",
+    "policy.py": "369cf6f84b4fa1dc6dbee0a477db1534ca6aee99fc9f3cb0b510a8fa9feee999",
+    "cases.json": "c935db28824a712f4c51df614786b8ed22f2e64a1823556d985a92584bb7d49a",
+    "launch.sh": "f62958628b8354b79d730b43a0fd1de6c5600840debd4f4d63fca29bc15bebd0"
+  },
+  "framework": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+  "libero": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "curobo": "a35a708ecfbb26eb9ab2d7ef22c65919c4fae4a9",
+  "sam3": "6fe87d64a5beb9084923d7a9e002741178635b09",
+  "sam3_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+  "dino": "IDEA-Research/grounding-dino-base 12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+  "rng": "policy seed 0, tf32 off, cudnn benchmark off; GPU parallel reductions not guaranteed bitwise",
+  "filter": "FilterDepth .03-3m flying .25 no smoothing + opposing coherent neighbors 4mm, thin test 686/690, spike rejected. RobotSegmenter 12mm, ASPIRE voxel mesh 9mm",
+  "repeat": "case 0 identical twice, case 1 varies layout camera light RGB depth",
+  "goal": "On: stove bowl in contact with plate and bowl center no lower than plate. No release test.",
+  "safety": "contactfix-v2: controlled link6 and finger2 pad contact native false repaired true, first substep latched. Bowl vs protected bottle with hand both true. Separation all false."
+}

@@ -1,0 +1,552 @@
+[
+  {
+    "seed": 2026121801,
+    "development_case_index": 0,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 4231568082,
+      "light": 2838863075,
+      "view": 166282439,
+      "image": 504683591,
+      "layout": 2741658767
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop_table_Cobblestone01_DISP_6K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-blue"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_800.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "-1 0 0",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.0 0.0 0.0",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "-1 0 0",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.0 0.0 0.0",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      2,
+      -1,
+      1.0,
+      -3,
+      0
+    ],
+    "noise": "motion",
+    "severity": 1,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121802,
+    "development_case_index": 1,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 2982979170,
+      "light": 950917422,
+      "view": 3215117547,
+      "image": 3308122368,
+      "layout": 306992767
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_FabricCarpetFine001_COL_4K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_344.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.5 0.5 0.5",
+        "dir": "0.5 -0.5 1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.0 0.0 0.0",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.5 0.5 0.5",
+        "dir": "0.5 -0.5 1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.0 0.0 0.0",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      -3,
+      -3,
+      1.0,
+      0,
+      2
+    ],
+    "noise": "motion",
+    "severity": 3,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121803,
+    "development_case_index": 2,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 2174080817,
+      "light": 1962244537,
+      "view": 2918360922,
+      "image": 2189260965,
+      "layout": 2471868343
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop_table_CliffDesert006_AO_HIRES.xml",
+      "floor_style": "light-gray",
+      "wall_style": "cream"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_143.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.3 0.3 0.3",
+        "dir": "0 0 1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "1.0 1.0 1.0",
+        "castshadow": "false"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.3 0.3 0.3",
+        "dir": "0 0 1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "1.0 1.0 1.0",
+        "castshadow": "false"
+      }
+    ],
+    "view": [
+      -3,
+      0,
+      1.0,
+      2,
+      0
+    ],
+    "noise": "gaussian",
+    "severity": 1,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121804,
+    "development_case_index": 3,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 3743909088,
+      "light": 1666360655,
+      "view": 4088209172,
+      "image": 3233563479,
+      "layout": 2808390345
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop_table_CliffDesert006_REFL_HIRES.xml",
+      "floor_style": "light-gray",
+      "wall_style": "cream"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_891.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "0 -0.3 -0.8",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "false"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "0 -0.3 -0.8",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "false"
+      }
+    ],
+    "view": [
+      -3,
+      1,
+      1.0,
+      -2,
+      3
+    ],
+    "noise": "gaussian",
+    "severity": 3,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121805,
+    "development_case_index": 4,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 3781899885,
+      "light": 2697800703,
+      "view": 2090585192,
+      "image": 3091222353,
+      "layout": 3023232808
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_FabricModeledLinen001_COL_VAR1_3K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_997.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.0 0.0 1.0",
+        "dir": "-0.5 0.5 1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.7 0.7 0.7",
+        "castshadow": "false"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.0 0.0 1.0",
+        "dir": "-0.5 0.5 1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.7 0.7 0.7",
+        "castshadow": "false"
+      }
+    ],
+    "view": [
+      -2,
+      -2,
+      1.0,
+      3,
+      -1
+    ],
+    "noise": "zoom",
+    "severity": 1,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121806,
+    "development_case_index": 5,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 3087799268,
+      "light": 1384723285,
+      "view": 95098801,
+      "image": 1957586162,
+      "layout": 1459747322
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_FabricSuedePatchy001_DISP_4K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_794.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "0 1 0",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.0 1.0 0.0",
+        "dir": "0 1 0",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      -1,
+      2,
+      1.0,
+      2,
+      -3
+    ],
+    "noise": "zoom",
+    "severity": 3,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121807,
+    "development_case_index": 6,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 2786314643,
+      "light": 3900081159,
+      "view": 3290029362,
+      "image": 2639454555,
+      "layout": 4168184223
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_CardboardPlain001_NRM_3K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_722.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "1.0 0.0 0.0",
+        "dir": "0.5 0.5 1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "1.0 0.0 0.0",
+        "dir": "0.5 0.5 1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      -2,
+      3,
+      1.0,
+      1,
+      -2
+    ],
+    "noise": "fog",
+    "severity": 1,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121808,
+    "development_case_index": 7,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 2562081851,
+      "light": 3638041688,
+      "view": 2055720865,
+      "image": 3643087285,
+      "layout": 4020106959
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_FabricTarpPlastic001_COL_VAR1_3K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_730.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "1.0 0.0 0.0",
+        "dir": "0.5 -0.5 1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "1.0 0.0 0.0",
+        "dir": "0.5 -0.5 1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      2,
+      -3,
+      1.0,
+      -3,
+      2
+    ],
+    "noise": "fog",
+    "severity": 3,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121809,
+    "development_case_index": 8,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 3258592770,
+      "light": 3251428015,
+      "view": 2537016462,
+      "image": 3937873753,
+      "layout": 2000371543
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop250/tabletop_table_FabricWicker001_GLOSS_3K.xml",
+      "floor_style": "light-gray",
+      "wall_style": "light-gray-plaster"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_195.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.3 0.3 0.3",
+        "dir": "-0.5 0.5 -1",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "false"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.3 0.3 0.3",
+        "dir": "-0.5 0.5 -1",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "0.3 0.3 0.3",
+        "castshadow": "false"
+      }
+    ],
+    "view": [
+      -3,
+      2,
+      1.0,
+      -2,
+      -3
+    ],
+    "noise": "glass",
+    "severity": 1,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  },
+  {
+    "seed": 2026121810,
+    "development_case_index": 9,
+    "official_saved_state_id": null,
+    "official_task_ref": "obstacle_avoidance_human_L0:0",
+    "init_mode": "seeded",
+    "streams": {
+      "scene": 2149417234,
+      "light": 2022914486,
+      "view": 1067354963,
+      "image": 2464878897,
+      "layout": 2141109593
+    },
+    "scene": {
+      "scene_xml": "scenes/tabletop_table_CliffDesert006_DISP_VAR2_HIRES.xml",
+      "floor_style": "light-gray",
+      "wall_style": "yellow-linen"
+    },
+    "light": "scenes/lights/tabletop_light_sync_modified_30.xml",
+    "lights": [
+      {
+        "name": "light1",
+        "diffuse": "0.0 0.0 0.0",
+        "dir": "0 1 0",
+        "directional": "false",
+        "pos": "1 1 4.0",
+        "specular": "1.0 1.0 1.0",
+        "castshadow": "true"
+      },
+      {
+        "name": "light2",
+        "diffuse": "0.0 0.0 0.0",
+        "dir": "0 1 0",
+        "directional": "false",
+        "pos": "-3. -3. 4.0",
+        "specular": "1.0 1.0 1.0",
+        "castshadow": "true"
+      }
+    ],
+    "view": [
+      0,
+      2,
+      1.0,
+      -1,
+      0
+    ],
+    "noise": "glass",
+    "severity": 3,
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "max_steps": 600,
+    "resolution": 384,
+    "bddl_sha256": "b2af85a2f074215abdce4178ae01b6af4030048409a8d2103ca23250c17414e2",
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0"
+  }
+]

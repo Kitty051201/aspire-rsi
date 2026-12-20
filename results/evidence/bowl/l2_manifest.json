@@ -1,0 +1,416 @@
+{
+  "protocol": "frozen-L2-official-state0-9-image-noise-v1",
+  "task": "bowl_L0_seeded_fresh_astra63_20261218",
+  "official_task_ref": "obstacle_avoidance_L2:0",
+  "official_task_name": "pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate",
+  "frozen_version": "rsi2",
+  "frozen_code_directory": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/deploy.sh": "fc6863db45d75340bbaf4bd8c34a060f814aaa53efef971fd40dd5cac89a59c5",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/boot.py": "ca4519623f3f553d6524ce7ae74804d31c5602a11bea52c4273a1a78c4608b6f",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/plan.py": "028d2105b198d86d13bba462d52ecbf62601a1a7b665fa7a7c76664e4893c18d",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/client.py": "d6ed92d29d276dfae47cac0e4568f30ab0ec20d68e4c70aab1b11203319df6a4",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/launchplan.sh": "d9530f067911f5785148f9ea251d4196e16db47f1fd7a88c0f2bd13c70915c1d",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/configs.json": "de0cd290313b4737b59944b4fa40dfae9f8fde86579930c54d6fa12349c79eb0",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/depth.py": "171c39a8e6d1d6219432ae2c2ae84ddd53cbb209505a01f3c061ed752b984867",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/env.sh": "d9b00066b486c17427c47b69450bb874cfac1dc850fbc102e722d70b342272d9",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/manifest": "9a702fd20c7ec56a776f6468b509b3b2b1ccdadb5f1549e157c6f923b01e2c5a",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/serve.sh": "7b19685d020327d062213d969c31e4ccb2ba27e7148c7b66033b1853913e0173",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/change.txt": "9668fe4464a925861edb0e490055125f0f6625c502aeb20ab2d7ae2d906e0e31",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/policy.py": "39d60d80c2e3331ef569820c7b5f7293a5c0f803f89452f847d21902209402b2",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/host.py": "e9a7961033887cba53de08907eee379d569ef02fbac8e0698a023c6a9bfdcabc",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/runner.py": "a44ad2ea1b6edc2ac594c6a628beddd602724767aaf0eecefc036918f46853b4",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/environment.json": "f065d78bf0ea66ba02624fd8dd15aa82ab806681067691ab69b86d9deaa64469",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/dino.py": "4948596df019f4b5bb611f4375027c70354250d259c389a40ef3afce896146c6",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/repair.py": "f38a0f9133af81847779146eddd6c2212b2f658f2afe817660a01be8a3363b57"
+  },
+  "cases": [
+    {
+      "test_case_id": 0,
+      "official_saved_state_id": 0,
+      "init_mode": "official_saved_state",
+      "seed": 2026122001,
+      "noise_seed": 2026122001,
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 2424192982,
+        "appearance": 2049986764,
+        "lighting": 2169658416,
+        "camera": 1012795073,
+        "noise": 361845482
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "c487533940f3bcbb3d62d18cb42a5fcc5fd14b7e079da584ca0e4ab16ce50f42"
+    },
+    {
+      "test_case_id": 1,
+      "official_saved_state_id": 1,
+      "init_mode": "official_saved_state",
+      "seed": 2026122002,
+      "noise_seed": 2026122002,
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 1801691051,
+        "appearance": 3390054154,
+        "lighting": 736828732,
+        "camera": 2624932684,
+        "noise": 3837557608
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "25a1f533bca8334f1c1f9efa0cebbdeca74c42423229a550a3ca406e5699be92"
+    },
+    {
+      "test_case_id": 2,
+      "official_saved_state_id": 2,
+      "init_mode": "official_saved_state",
+      "seed": 2026122003,
+      "noise_seed": 2026122003,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1015196673,
+        "appearance": 2989812362,
+        "lighting": 3206948073,
+        "camera": 1145780059,
+        "noise": 2950162303
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "24a00e80e7baff0ca028e85b9b944493b603737872077b87ad411621c2abeae4"
+    },
+    {
+      "test_case_id": 3,
+      "official_saved_state_id": 3,
+      "init_mode": "official_saved_state",
+      "seed": 2026122004,
+      "noise_seed": 2026122004,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2112472802,
+        "appearance": 2554708301,
+        "lighting": 1808383819,
+        "camera": 1272356264,
+        "noise": 1363062163
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "f15d63ea0743302316423432a15ffbdde254508cbc911f781053428258a6372a"
+    },
+    {
+      "test_case_id": 4,
+      "official_saved_state_id": 4,
+      "init_mode": "official_saved_state",
+      "seed": 2026122005,
+      "noise_seed": 2026122005,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 3711874421,
+        "appearance": 1138059994,
+        "lighting": 3302299696,
+        "camera": 1181714903,
+        "noise": 3000310465
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "412c5255da85a13a05f2492adff22a4ad074615c559eccb35137eac918297874"
+    },
+    {
+      "test_case_id": 5,
+      "official_saved_state_id": 5,
+      "init_mode": "official_saved_state",
+      "seed": 2026122006,
+      "noise_seed": 2026122006,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3341411921,
+        "appearance": 3583066183,
+        "lighting": 2104436158,
+        "camera": 2759453789,
+        "noise": 1021853838
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "ae6d4304992074dcdce60ec9a200c96690584b189e396e2b208fd9229d004550"
+    },
+    {
+      "test_case_id": 6,
+      "official_saved_state_id": 6,
+      "init_mode": "official_saved_state",
+      "seed": 2026122007,
+      "noise_seed": 2026122007,
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1546636920,
+        "appearance": 1083008441,
+        "lighting": 301252559,
+        "camera": 722375595,
+        "noise": 133710070
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "21ff06f54f46961ff3efd94e459caff9471c2eb1f8a3b3fc82e26cb1cbb5f76c"
+    },
+    {
+      "test_case_id": 7,
+      "official_saved_state_id": 7,
+      "init_mode": "official_saved_state",
+      "seed": 2026122008,
+      "noise_seed": 2026122008,
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3314819026,
+        "appearance": 326191850,
+        "lighting": 835834466,
+        "camera": 3190406439,
+        "noise": 418877504
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "e736c260f8d89a4dcc903cfa0334410025c1bd852b46b0daf52020047048b35b"
+    },
+    {
+      "test_case_id": 8,
+      "official_saved_state_id": 8,
+      "init_mode": "official_saved_state",
+      "seed": 2026122009,
+      "noise_seed": 2026122009,
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1189978878,
+        "appearance": 2310948287,
+        "lighting": 110371491,
+        "camera": 3280307037,
+        "noise": 367750849
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "009e073279ff4f724a8f2af6f2e5b26d76a686c8cad676d42177ffb1b10fbc09"
+    },
+    {
+      "test_case_id": 9,
+      "official_saved_state_id": 9,
+      "init_mode": "official_saved_state",
+      "seed": 2026122010,
+      "noise_seed": 2026122010,
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2827207949,
+        "appearance": 381567798,
+        "lighting": 2712776974,
+        "camera": 2679406776,
+        "noise": 3034523768
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/pick_up_the_akita_black_bowl_on_the_stove_and_place_it_on_the_plate.bddl",
+      "bddl_sha256": "c72a1fd35d6de09eff90b217b7aa6f990743faa8be8a84af54694545d187599d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_tabletop_base_style.xml",
+      "scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "ec9013045dec7eb5c1bb2118c716b4a518edd0b19c961eb2e3f77fb6b86ea8c2"
+    }
+  ],
+  "policy_input": "RGB-D with robot self-model/state and camera calibration",
+  "policy_truth_allowed": false,
+  "initialization_truth_allowed": true,
+  "max_steps": 600,
+  "output_mode": "compact_evaluation_only",
+  "new_random_obstacles": false,
+  "selection": "highest L0 noisy held-out safe success in category; tie by lower mean steps"
+}

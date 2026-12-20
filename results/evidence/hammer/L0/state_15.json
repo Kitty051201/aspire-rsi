@@ -1,0 +1,83 @@
+{
+  "task": "hammer_affordance_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi10",
+  "test_case_id": 15,
+  "seed": 2026121816,
+  "official_saved_state_id": null,
+  "status": "failed",
+  "steps": 250,
+  "safe_success": false,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/pass_me_the_hammer/hammer_affordance_L0_seeded_fresh_astra63_20261218/rsi10/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "1372eec39cddb7bff811e5c6eab3d2a85f81b289e3e94174385b1bab4ca8bdf0",
+  "configuration_scene_sha256": "183285a011ffcdff7f87569470d0fc49036d75c48ca647ed49a2510435610e99",
+  "policy_sha256": "c74ca47de4a6286c1c1360293b01807641bbba3d903e250a6a9f22902afc7e71",
+  "harness_sha256": "f7d02128746acd76f455fa68a7a6a8e333e14795b199be1765e0b31b05e53949",
+  "initialization": "validated",
+  "initialization_report": {
+    "layout": "ee80f259babff6b4e756215b34f1e81066bf17a9b170f5739c02df832f4ca55b",
+    "appearance": [
+      "42edce55df8ffdaa07cb2f7223dd05204e55f639071278a59e54b38979c3132c",
+      "7a3da7cc18a9b3ec5a0a89ecb86750bb0641a6ed96ded24fdcf0594a1c47255d",
+      "fc0bab76df0c7c05e92d1ca895017c89b7aa5cd1a9b1f97335480c631fbecd6d",
+      "aca10d93910db54189f65c453e94c30999893c23189eac539197d636b6266f28",
+      "985da30ad390d16fbcab144b0ea9db139c4165f0b1d757a73e5d54f49f163b3a",
+      "da9626626acb50a017316384626f79f79ee94f4fd22d4904bb7f4fcac61701e1"
+    ],
+    "camera": [
+      "ce613617a8e664a0c7b842b99b0497580d4af09515570cc65ce026defe4b852f",
+      "da24421a94ca7f0a5b3c04c0f69484b9dd0e21a17f9eca2eccb295a0cd172324",
+      "8682ab9e6f8e6223782670b897622e69e7cb6e2729eb27e8ffdbb4bc61fef943"
+    ],
+    "repairs": [],
+    "constraints": [],
+    "goal": [
+      [
+        "checkgrippercontactpart",
+        "hammer_1",
+        [
+          "21"
+        ]
+      ]
+    ]
+  },
+  "effective_layout_seed": 2026121816,
+  "effective_noise_seed": 4195128498,
+  "failure_context": [
+    {
+      "stage": "approach",
+      "goal": [
+        0.4003230312760264,
+        -0.22102629887536152,
+        0.14939260752156192
+      ],
+      "orientation": [
+        [
+          -0.5597000202604546,
+          0.8286952922036221,
+          0.0
+        ],
+        [
+          0.8286952922036221,
+          0.5597000202604546,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "waypoints": 41
+    }
+  ],
+  "reason": "tracking timeout",
+  "failure_stage": "approach",
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "extended_safe_success": false,
+  "first_violation": null
+}

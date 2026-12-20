@@ -1,0 +1,262 @@
+[
+  {
+    "development_case_index": 0,
+    "seed": 2026121801,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_651.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -3,
+      1,
+      1.0,
+      0,
+      -1
+    ],
+    "noise": "motion",
+    "severity": 1,
+    "layout": 2741658767,
+    "light": 2838863075,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 1,
+    "seed": 2026121802,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_686.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -1,
+      -1,
+      1.0,
+      1,
+      1
+    ],
+    "noise": "motion",
+    "severity": 10,
+    "layout": 306992767,
+    "light": 950917422,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 2,
+    "seed": 2026121803,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/livxml/liv_table_Cobblestone01_COL_VAR1_6K_bg_WoodFine001_COL_6K.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      1,
+      2,
+      1.0,
+      -3,
+      2
+    ],
+    "noise": "gaussian",
+    "severity": 1,
+    "layout": 2471868343,
+    "light": 1962244537,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 3,
+    "seed": 2026121804,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/liv250/liv_table_FabricModeledPolyester001_REFL_3K.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      2,
+      0,
+      1.0,
+      -2,
+      -3
+    ],
+    "noise": "gaussian",
+    "severity": 10,
+    "layout": 2808390345,
+    "light": 1666360655,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 4,
+    "seed": 2026121805,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_283.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -3,
+      -1,
+      1.0,
+      -3,
+      0
+    ],
+    "noise": "zoom",
+    "severity": 1,
+    "layout": 3023232808,
+    "light": 2697800703,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 5,
+    "seed": 2026121806,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_753.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      3,
+      3,
+      1.0,
+      3,
+      1
+    ],
+    "noise": "zoom",
+    "severity": 10,
+    "layout": 1459747322,
+    "light": 1384723285,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 6,
+    "seed": 2026121807,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_313.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -2,
+      -3,
+      1.0,
+      1,
+      0
+    ],
+    "noise": "fog",
+    "severity": 1,
+    "layout": 4168184223,
+    "light": 3900081159,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 7,
+    "seed": 2026121808,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_711.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -1,
+      1,
+      1.0,
+      -2,
+      -2
+    ],
+    "noise": "fog",
+    "severity": 10,
+    "layout": 4020106959,
+    "light": 3638041688,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 8,
+    "seed": 2026121809,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_647.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      2,
+      -3,
+      1.0,
+      0,
+      -1
+    ],
+    "noise": "glass",
+    "severity": 1,
+    "layout": 2000371543,
+    "light": 3251428015,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  },
+  {
+    "development_case_index": 9,
+    "seed": 2026121810,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/liv_light_sync_modified_518.xml",
+    "styles": {
+      "floor_style": "wood-plank",
+      "wall_style": "light-gray-plaster"
+    },
+    "views": [
+      -2,
+      2,
+      1.0,
+      -2,
+      -1
+    ],
+    "noise": "glass",
+    "severity": 10,
+    "layout": 2141109593,
+    "light": 2022914486,
+    "lighting": "ambient/diffuse/specular uniform \u00b10.1",
+    "control": "JOINT_POSITION 20Hz",
+    "size": 384,
+    "warmup": 10
+  }
+]

@@ -1,0 +1,180 @@
+{
+  "task": "moka_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi11",
+  "test_case_id": 11,
+  "seed": 2026121812,
+  "official_saved_state_id": null,
+  "status": "success",
+  "steps": 509,
+  "safe_success": true,
+  "violation": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "b8da35da662c11b631fad98f6879b87600cc8e2e0ffaf9aacae38c9e81af45c5",
+  "configuration_scene_sha256": "15571dc20e2c122cdee7b8b62a1b0e3fb35ecf50ecda79cc8c6925003fd18550",
+  "policy_sha256": "f2ac9c7acf3629a6f45246fb3fb99b141b07223a94907a89c5c8b3c2ef794510",
+  "harness_sha256": "68aa8e54333587df384876d9f9a64e5a376cc0942c114b9516bb61b4636da3d3",
+  "effective_layout_seed": 2026121812,
+  "effective_noise_seed_recipe": "unchanged frozen per-camera/control-step host stream",
+  "extra_object_count": 3,
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v4",
+    "steps": 20,
+    "repairs": [
+      {
+        "object": "moka_pot_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          -0.16319633482609044,
+          0.2810851852536945,
+          0.97,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          -0.16319633482609044,
+          0.2810851852536945,
+          0.966105,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "object": "moka_pot_2",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.07609493012899538,
+          0.21591670590008685,
+          0.97,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          0.07609493012899538,
+          0.21591670590008685,
+          0.966105,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "object": "bottle_of_ginger_beer_1",
+        "reason": "remove initial object-fixture penetration before warmup",
+        "support": "white_place_box_1_top_side",
+        "before": [
+          -0.06716325858649785,
+          0.07855583582500944,
+          2.2725,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ],
+        "after": [
+          -0.06716325858649785,
+          0.07855583582500944,
+          1.1448743164062685,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ]
+      },
+      {
+        "object": "unseen_obstacle_11_0",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          0.16907168276432968,
+          0.272641523030925,
+          0.93,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          0.16907168276432968,
+          0.272641523030925,
+          0.908705,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": []
+      },
+      {
+        "object": "unseen_obstacle_11_1",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          -0.21069346984363113,
+          -0.02365642691115605,
+          0.97,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "after": [
+          -0.21069346984363113,
+          -0.02365642691115605,
+          0.969745,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": []
+      },
+      {
+        "object": "unseen_obstacle_11_2",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          -0.306255887847746,
+          -0.1563926187494872,
+          0.97,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          -0.306255887847746,
+          -0.1563926187494872,
+          0.913075,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": []
+      }
+    ],
+    "seed": 2026121812,
+    "max_linear_speed": 2.205257395133533e-07,
+    "layout_fingerprint": "02f2d193c6aacc47d22d",
+    "original_task_relations_validated": true
+  },
+  "initialization_helper_sha256": "e037dc25b74465ffb4b4774aa0a5943aa67393f2dd9f526c5722a595aa537bf4",
+  "reason": "goal",
+  "failure_stage": null,
+  "additional_obstacle_contact": false,
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null
+}

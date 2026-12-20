@@ -1,0 +1,475 @@
+{
+  "protocol": "paired_noisy_without_added_obstacles_v1",
+  "task": "soda_handover_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "human_safety_L0:2",
+  "frozen_version": "rsi5",
+  "generator_sha256": "7dbe4201361a39c4016c4a17b9b1c6567e621ffe6c725921e51956fe30f0fbe3",
+  "program_directory": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/setup.sh": "3bee67cb7b233279417ae8332192253857da038ce4ae6f4d65e3f815b9cd97a4",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/vision.py": "8df1b8d47c8ebf2763b0ea9e97907c9e00db7e29cb9c8a862b4c8be439d67ccb",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/cases.json": "07d9fbaf91eeb52e74670ccf526ebd1c1963814a61723216feb3746e3cc25b65",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/render.py": "bfb1406b4d7c1c1bfdd64336ecd53b8308aaa1d6b0acd0b8b212bfe8e3615dfe",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/launch.py": "cafc97fd08113513051008954aa084482b1bb7f64c2cdc252d9269b5a116703a",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/run.py": "86f8d8e7fe0baba2bb056a309de3c6f3ab7c8fdcb842eaa7def8f7f581d16c2d",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/depth.py": "7d3b623431f20b5282b0bf7b18cac4c78d23c40c156ded8de74c4bdff994be38",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/policy.py": "80393ab2b81439f298dc4dd6e40ace84b724c797797f50d7cb6649d83d8373b8",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/engine.py": "fe71f7a4c217d8681f2edbf2ab3a2446fe7b03d3135884768a2c595ac1e23d9b",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/host.py": "098f1cffbddf8796dbdf3a2654eb27dea5aeb742da3fd5a21ccbea9c194b4563",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/dino.sh": "78fa72fb006c03a411620bd88dd9c857e6aa9ac99acafbf9ce920c8880346764",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/dino.py": "9a4fb28465f849e49a70b4398af8cba583a5c16a82e1e94d4807a9992643aa71",
+    "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/program/sam.sh": "ec59c370571802a2e1ba0e4b0dedefadc350f226fac5330bd5970d122201a6c5"
+  },
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_10.xml",
+      "scene_sha256": "cf97ccdc022613b4ee5ca753e0c19c1bac8ba5e34a447c251dac501ace2eb87c",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CarbonFiber001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_284.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_10.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_11.xml",
+      "scene_sha256": "15571dc20e2c122cdee7b8b62a1b0e3fb35ecf50ecda79cc8c6925003fd18550",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricCarpet001_NRM_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_980.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_11.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_12.xml",
+      "scene_sha256": "9afe0d11366cfbd16d37c968e40f06b3197221f4d95bf7c587b4dd7815ee4b13",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_Bricks02_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_639.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_12.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_13.xml",
+      "scene_sha256": "1e3befee11bb728ce279183215525dca0f1b631e6031b9a38fe57e40ce1a0d6f",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CardboardPlain001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_822.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_13.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_14.xml",
+      "scene_sha256": "59614af10643f78a23036dac37bff58458951cfd66728a64c4b266ac9eec9573",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_Tiles01_COL_VAR1_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_425.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_14.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_15.xml",
+      "scene_sha256": "d6aacb38a47d08505af97bc6cde33c6ae36060088d25b568b2f2b6026c567856",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricString001_GLOSS_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_335.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_15.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_16.xml",
+      "scene_sha256": "9fd6aaac83731bb8681c2e632404a23450388aab6834a4f4ec7c14c6f59ae871",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_182.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_16.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_17.xml",
+      "scene_sha256": "5e6b940f455fee5441a1ab3b889773ee4d2fd4a00187df9e027b211e7466ab24",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricWeaveZigZag001_DISP_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_463.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_17.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_18.xml",
+      "scene_sha256": "8ea93efae3a395c9c4d6405e2e41d84fd715b74ae15c79676091976a05734f21",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_30.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_18.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/scenes/state_19.xml",
+      "scene_sha256": "0e4e2138672bd71e1b0dd3b1dcb05c852ab321b2f112e9a8a7f150f87ec405cc",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_CliffDesert006_COL_VAR2_HIRES_bg_WoodFine001_COL_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_516.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_19.bddl",
+      "bddl_sha256": "e162648e53f572c466199548f8707878aee3a5779cfb415708491a74e4a7764d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    }
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "custom unseen-layout and multi-obstacle robustness test; official noise functions, installed official texture/light assets, wider camera views",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case by default",
+  "launch_authorized": true,
+  "status": "prepared_not_started",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "frozen_policy_unchanged": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0
+  },
+  "physics_initialization_validated": false,
+  "paired_original_manifest": "/data20t/embodied/why/aspire/put_soda_on_handheld_plate/soda_handover_L0_seeded_fresh_astra63_20261218/rsi5/\u6d4b\u8bd5/manifest.json",
+  "paired_frozen_version": "rsi5",
+  "paired_difference": "remove only added random objects; keep original seed, image perturbations, lighting, textures, camera parameters, task and scoring",
+  "extra_random_obstacles_enabled": false,
+  "policy_binding_pending": false
+}

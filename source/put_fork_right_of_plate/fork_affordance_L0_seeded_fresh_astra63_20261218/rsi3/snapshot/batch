@@ -1,0 +1,11 @@
+set -e
+source setup
+v=$1;shift
+series=C1; if [[ "$v" = baseline* ]]; then series=B0; fi
+for i in "$@"; do
+ test "$(date +%s)" -lt "$(date -d '2026-12-19T09:27:51Z' +%s)" || exit 1
+ dir=$v/series/$series/development/state_$i
+ mkdir -p "$dir"
+ test ! -f "$dir/evaluation.json" || continue
+ python -u "$v/snapshot/run.py" "$i" >"$dir/run.log" 2>&1
+done

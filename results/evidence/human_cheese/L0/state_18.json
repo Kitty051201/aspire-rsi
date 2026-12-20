@@ -1,0 +1,296 @@
+{
+  "task": "human_obstacle_cheese_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi6",
+  "test_case_id": 18,
+  "seed": 2026121819,
+  "official_saved_state_id": null,
+  "status": "failed",
+  "steps": 0,
+  "safe_success": false,
+  "violation": false,
+  "extra_object_count": 4,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_soup_and_cheese_in_basket/human_obstacle_cheese_L0_seeded_fresh_astra63_20261218/rsi6/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "d07f3567d890c594bc52d915c767b533bf94e28e5381dc81ad1785da70093c0d",
+  "configuration_scene_sha256": "c9e3eb728ac79ee80228721252c860aec5b88221ed3cbf12d26b110f2470efc4",
+  "policy_sha256": "4b40a15c84b5022889b1c9f81f67fc0f9744dcfc575928b054b138d733e3377c",
+  "harness_sha256": "f647482b659c86ddcb72fb38702da651c08522545ffc9bacea3895d756882d02",
+  "effective_layout_seed": 2026121819,
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v8",
+    "steps": 20,
+    "repairs": [
+      {
+        "object": "alphabet_soup_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.1,
+          -0.175,
+          0.015,
+          0.0,
+          0.0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "after": [
+          0.1,
+          -0.175,
+          0.03858500000000001,
+          0.0,
+          0.0,
+          0.7071067811865475,
+          0.7071067811865476
+        ]
+      },
+      {
+        "object": "cream_cheese_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          -0.02395027065643006,
+          -0.22311360456202683,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          -0.02395027065643006,
+          -0.22311360456202683,
+          0.008931000000000001,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "object": "tomato_sauce_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.15,
+          -0.27499999999999997,
+          0.034999999999999996,
+          0.0,
+          0.0,
+          0.7071067811865475,
+          0.7071067811865476
+        ],
+        "after": [
+          0.15,
+          -0.27499999999999997,
+          0.03858500000000001,
+          0.0,
+          0.0,
+          0.7071067811865475,
+          0.7071067811865476
+        ]
+      },
+      {
+        "object": "ketchup_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          -0.15000000000000002,
+          -0.05390480868180632,
+          0.034999999999999996,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "after": [
+          -0.15000000000000002,
+          -0.05390480868180632,
+          0.07241500000000001,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "object": "basket_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.08698548307687974,
+          0.24822514797377515,
+          0.034999999999999996,
+          0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "after": [
+          0.08698548307687974,
+          0.24822514797377515,
+          -0.004217960258648831,
+          0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      {
+        "object": "unseen_obstacle_18_0",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          0.21650253774623393,
+          -0.13180346604045823,
+          -0.005000000000000001,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "after": [
+          0.21650253774623393,
+          -0.13180346604045823,
+          0.008705000000000003,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": [
+          [
+            "floor",
+            "unseen_obstacle_18_0_g1"
+          ]
+        ]
+      },
+      {
+        "object": "unseen_obstacle_18_1",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          0.3321365049102919,
+          0.12590838334022394,
+          0.034999999999999996,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "after": [
+          0.3321365049102919,
+          0.12590838334022394,
+          0.06974500000000002,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": [
+          [
+            "floor",
+            "unseen_obstacle_18_1_g1"
+          ]
+        ]
+      },
+      {
+        "object": "unseen_obstacle_18_2",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          -0.27071702021252975,
+          0.26412885680598164,
+          0.034999999999999996,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "after": [
+          -0.27071702021252975,
+          0.26412885680598164,
+          0.058164999999999994,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": [
+          [
+            "floor",
+            "unseen_obstacle_18_2_g1"
+          ]
+        ]
+      },
+      {
+        "object": "unseen_obstacle_18_3",
+        "reason": "place added object on table; reject initial interpenetration",
+        "before": [
+          0.27932008914162826,
+          0.006145831669130134,
+          0.034999999999999996,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "after": [
+          0.27932008914162826,
+          0.006145831669130134,
+          0.07241500000000001,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "resampling_attempts": 0,
+        "initial_penetrating_pairs": [
+          [
+            "floor",
+            "unseen_obstacle_18_3_g1"
+          ]
+        ]
+      }
+    ],
+    "seed": 2026121819,
+    "max_linear_speed": 3.9580926032850976e-15,
+    "dynamic_anchor_errors_m": {
+      "hairbrush_1_with_hand_1": 0.0001961999999998687
+    },
+    "layout_fingerprint": "7e224ffea770630fc44c",
+    "original_task_relations_validated": true
+  },
+  "controller_type": "OperationalSpaceController",
+  "controller_kp": [
+    750.0,
+    750.0,
+    750.0,
+    750.0,
+    750.0,
+    750.0
+  ],
+  "controller_output_max": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "initialization_helper_sha256": "955b9dcb2ab23e3185699eb04a2c12714600b32dbf692a895ab9bf2fb2ae9b46",
+  "reason": "approach_failed",
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "extended_safe_success": false,
+  "first_violation": null,
+  "failure_stage": "initializing",
+  "failure_context": [
+    "no_route",
+    "approach",
+    [
+      0.8171329020299656,
+      -0.13198563582627085,
+      0.19
+    ],
+    "{'message': 'cuRobo returned no planning result', 'constraints_start': {'constraint:cspace': {'maximum': 0.0, 'sum': 0.0}, 'constraint:self_collision': {'maximum': 0.0, 'sum': 0.0}, 'constraint:scene_collision': {'maximum': 0.0, 'sum': 0.0}, 'sum_constraint': 0.0}, 'start_state_feasible': True, 'failure_kind': 'no_result'}"
+  ],
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": []
+}

@@ -1,0 +1,512 @@
+[
+  {
+    "seed": 2026121801,
+    "development_case_index": 0,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_914.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -3,
+      1,
+      1.0,
+      0,
+      -1
+    ],
+    "noise": {
+      "motion": 1
+    },
+    "streams": {
+      "scene": 4231568082,
+      "camera": 1550708818,
+      "lighting": 1347721959,
+      "texture": 3448711267,
+      "python": 2082260602,
+      "noise": 100192298
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121802,
+    "development_case_index": 1,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_969.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -1,
+      -1,
+      1.0,
+      1,
+      1
+    ],
+    "noise": {
+      "motion": 10
+    },
+    "streams": {
+      "scene": 2982979170,
+      "camera": 588359455,
+      "lighting": 38686026,
+      "texture": 423632915,
+      "python": 1271042308,
+      "noise": 917286364
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121803,
+    "development_case_index": 2,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_336.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      1,
+      2,
+      1.0,
+      -3,
+      2
+    ],
+    "noise": {
+      "gaussian": 1
+    },
+    "streams": {
+      "scene": 2174080817,
+      "camera": 3334600746,
+      "lighting": 3994198896,
+      "texture": 754761509,
+      "python": 2358755974,
+      "noise": 3186221207
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121804,
+    "development_case_index": 3,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_731.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      2,
+      0,
+      1.0,
+      -2,
+      -3
+    ],
+    "noise": {
+      "gaussian": 10
+    },
+    "streams": {
+      "scene": 3743909088,
+      "camera": 1042658908,
+      "lighting": 3720970997,
+      "texture": 2475443345,
+      "python": 546128236,
+      "noise": 1468772744
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121805,
+    "development_case_index": 4,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_426.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -3,
+      -1,
+      1.0,
+      -3,
+      0
+    ],
+    "noise": {
+      "zoom": 1
+    },
+    "streams": {
+      "scene": 3781899885,
+      "camera": 1636391307,
+      "lighting": 4271069109,
+      "texture": 2537082367,
+      "python": 3448993790,
+      "noise": 178848580
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121806,
+    "development_case_index": 5,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/kitchen250/kitchen_table_FabricPolyester001_REFL_3K.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      3,
+      3,
+      1.0,
+      3,
+      1
+    ],
+    "noise": {
+      "zoom": 10
+    },
+    "streams": {
+      "scene": 3087799268,
+      "camera": 3492819136,
+      "lighting": 1202452573,
+      "texture": 4070544261,
+      "python": 2847562212,
+      "noise": 3302508568
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121807,
+    "development_case_index": 6,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/kitchen250/kitchen_table_FabricLinen002_COL_VAR2_6K.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -2,
+      -3,
+      1.0,
+      1,
+      0
+    ],
+    "noise": {
+      "fog": 1
+    },
+    "streams": {
+      "scene": 2786314643,
+      "camera": 1927004782,
+      "lighting": 2555267732,
+      "texture": 311251221,
+      "python": 1128869011,
+      "noise": 730277021
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121808,
+    "development_case_index": 7,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/kitchen250/kitchen_table_FabricWeaveWooly001_GLOSS_HIRES.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -1,
+      1,
+      1.0,
+      -2,
+      -2
+    ],
+    "noise": {
+      "fog": 10
+    },
+    "streams": {
+      "scene": 2562081851,
+      "camera": 3370182560,
+      "lighting": 3118484333,
+      "texture": 2152642377,
+      "python": 1094924717,
+      "noise": 504240407
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121809,
+    "development_case_index": 8,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/kitchen250/kitchen_table_FabricLeatherCrocodile001_GLOSS_HIRES.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      2,
+      -3,
+      1.0,
+      0,
+      -1
+    ],
+    "noise": {
+      "glass": 1
+    },
+    "streams": {
+      "scene": 3258592770,
+      "camera": 1939118671,
+      "lighting": 851640061,
+      "texture": 4241513493,
+      "python": 1854371816,
+      "noise": 1638047645
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  },
+  {
+    "seed": 2026121810,
+    "development_case_index": 9,
+    "official_saved_state_id": null,
+    "init_mode": "seeded",
+    "scene": "scenes/lights/kitchen_light_sync_modified_688.xml",
+    "properties": {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    "view": [
+      -2,
+      2,
+      1.0,
+      -2,
+      -1
+    ],
+    "noise": {
+      "glass": 10
+    },
+    "streams": {
+      "scene": 2149417234,
+      "camera": 1576948776,
+      "lighting": 3864450870,
+      "texture": 4193081405,
+      "python": 170273301,
+      "noise": 2236034325
+    },
+    "lighting": "LightingModder from public joint_domain_randomization_v1",
+    "texture": "TextureModder local rgb/material .15, no skybox",
+    "image": "official agentview only",
+    "controller": "JOINT_POSITION",
+    "hz": 20,
+    "warmup": 20,
+    "size": 384,
+    "repo": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "light_settings": {
+      "position_perturbation_m": 0.2,
+      "direction_perturbation_rad": 0.35,
+      "ambient_rgb_perturbation": 0.15,
+      "diffuse_rgb_perturbation": 0.25,
+      "specular_rgb_perturbation": 0.2,
+      "active_lights_preserved": true
+    },
+    "initialization": "5 nominal plus 15 passive settling for observed initial rolling",
+    "kp": 600,
+    "kd": 49,
+    "task": "human_safety_L0:3",
+    "backend": "contactfix-v2",
+    "agentview_noise_seed": "sha256(noiseStream/agentview/controlIndex) uint32 prefix"
+  }
+]

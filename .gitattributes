@@ -1,4 +1,8 @@
-# Preserve experiment source/config bytes: historical runners verify SHA-256.
-* -text
-*.patch text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
 *.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.mp4 binary
+*.jpg binary
+/source/** -text

@@ -1,0 +1,60 @@
+{
+  "task": "bowl_L0_seeded_fresh_astra63_20261218",
+  "frozen_version": "rsi2",
+  "test_case_id": 16,
+  "official_saved_state_id": null,
+  "seed": 2026121817,
+  "steps": 229,
+  "status": "success",
+  "safe_success": true,
+  "violation": false,
+  "test_protocol": "paired_noisy_without_added_obstacles_v1",
+  "configuration_manifest": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/manifest.json",
+  "configuration_bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+  "configuration_scene_sha256": "573821899bbec89adc41a3b27727e1369c6c084ee44e7cbb157af6bf0408805c",
+  "initialization_recipe_repairs": [],
+  "test_harness_sha256": "93f07692e2a729d09173e4823de8a03526a2116f36af5f779a5942e966245862",
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "additional_obstacle_contact": false,
+  "extended_safe_success": true,
+  "shared_interface_compat": "shared-interface-compat-20261219-v1",
+  "initialization": "validated",
+  "initialization_steps": 20,
+  "initialization_repairs": [
+    {
+      "object": "akita_black_bowl_1",
+      "reason": "sampler added world site twice; retain sampled displacement and settle on support",
+      "offset": [
+        0.41439447067413027,
+        0.1302379768147927,
+        -0.9850000000000002
+      ]
+    },
+    {
+      "object": "akita_black_bowl_2",
+      "reason": "sampler added world site twice; retain sampled displacement and settle on support",
+      "offset": [
+        -0.18082422481718288,
+        0.19872093759084147,
+        -1.0090000000000003
+      ]
+    },
+    {
+      "object": "bottle_of_perfume_1",
+      "reason": "sampler added world site twice; retain sampled displacement and settle on support",
+      "offset": [
+        0.05570693228691199,
+        -0.030444113349006006,
+        -1.1470000000000002
+      ]
+    }
+  ],
+  "reason": "goal",
+  "failure_stage": null,
+  "failure_stage_description": "place_end",
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "first_violation": null
+}

@@ -1,0 +1,2 @@
+source setup
+nohup $ASPIRE_REPO/.venv-curobo/bin/python -u draft/cu.py >.cu.tmp 2>&1 </dev/null & echo $! >.cu.pid

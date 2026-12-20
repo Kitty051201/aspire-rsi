@@ -1,0 +1,479 @@
+{
+  "protocol": "paired_noisy_without_added_obstacles_v1",
+  "task": "bowl_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "obstacle_avoidance_L0:0",
+  "frozen_version": "rsi2",
+  "generator_sha256": "7dbe4201361a39c4016c4a17b9b1c6567e621ffe6c725921e51956fe30f0fbe3",
+  "program_directory": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/deploy.sh": "fc6863db45d75340bbaf4bd8c34a060f814aaa53efef971fd40dd5cac89a59c5",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/boot.py": "ca4519623f3f553d6524ce7ae74804d31c5602a11bea52c4273a1a78c4608b6f",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/plan.py": "028d2105b198d86d13bba462d52ecbf62601a1a7b665fa7a7c76664e4893c18d",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/client.py": "d6ed92d29d276dfae47cac0e4568f30ab0ec20d68e4c70aab1b11203319df6a4",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/launchplan.sh": "d9530f067911f5785148f9ea251d4196e16db47f1fd7a88c0f2bd13c70915c1d",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/configs.json": "de0cd290313b4737b59944b4fa40dfae9f8fde86579930c54d6fa12349c79eb0",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/depth.py": "171c39a8e6d1d6219432ae2c2ae84ddd53cbb209505a01f3c061ed752b984867",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/env.sh": "d9b00066b486c17427c47b69450bb874cfac1dc850fbc102e722d70b342272d9",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/manifest": "9a702fd20c7ec56a776f6468b509b3b2b1ccdadb5f1549e157c6f923b01e2c5a",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/serve.sh": "7b19685d020327d062213d969c31e4ccb2ba27e7148c7b66033b1853913e0173",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/change.txt": "9668fe4464a925861edb0e490055125f0f6625c502aeb20ab2d7ae2d906e0e31",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/policy.py": "39d60d80c2e3331ef569820c7b5f7293a5c0f803f89452f847d21902209402b2",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/host.py": "e9a7961033887cba53de08907eee379d569ef02fbac8e0698a023c6a9bfdcabc",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/runner.py": "a44ad2ea1b6edc2ac594c6a628beddd602724767aaf0eecefc036918f46853b4",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/environment.json": "f065d78bf0ea66ba02624fd8dd15aa82ab806681067691ab69b86d9deaa64469",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/dino.py": "4948596df019f4b5bb611f4375027c70354250d259c389a40ef3afce896146c6",
+    "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/repair.py": "f38a0f9133af81847779146eddd6c2212b2f658f2afe817660a01be8a3363b57"
+  },
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_10.xml",
+      "scene_sha256": "59c30e4aa76220e07226b6d7e91e9054db9827b93b66881c17b688f5abb4aee0",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "white"
+      },
+      "texture_source": "scenes/tabletop_table_Cobblestone01_DISP_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_514.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_10.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_11.xml",
+      "scene_sha256": "12c90abd124eb12d57ebce6459d02cf7e303b118be070b33bf27e65800ff72df",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricFleece001_REFL_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_551.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_11.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_12.xml",
+      "scene_sha256": "260700a4a0cac9342d22516185a7352a70dfd3aa5ccf0f7fe6a7e22f9fd4e1a7",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "gray-ceramic"
+      },
+      "texture_source": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_202.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_12.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_13.xml",
+      "scene_sha256": "07c3ca7ea5f46a3310f3251eeb3272315ffd3fa0904696087f146932d6854b90",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricTarpPlastic001_DISP_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_712.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_13.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_14.xml",
+      "scene_sha256": "cf56ab39e95d49e214a66b07eb02a48dc738085dd415eb7c16e33006b52a4c4b",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "stucco"
+      },
+      "texture_source": "scenes/tabletop_table_Tiles01_COL_VAR1_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_162.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_14.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_15.xml",
+      "scene_sha256": "bef17d4ee1dab3da515ac7ca490a9805ee065509a94dbfdad373aa02f103e471",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "ceramic"
+      },
+      "texture_source": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_765.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_15.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_16.xml",
+      "scene_sha256": "573821899bbec89adc41a3b27727e1369c6c084ee44e7cbb157af6bf0408805c",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "cream"
+      },
+      "texture_source": "scenes/tabletop_table_Bricks02_REFL_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_35.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_16.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_17.xml",
+      "scene_sha256": "16997ed262cf7ee52c1a5ba523f7b4847ee781492e2c3cc4c5354c424a0c76f8",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_CardboardPleated001_DISP_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_12.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_17.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_18.xml",
+      "scene_sha256": "191010d1e6095a2714d498297ab067e25fcf34c2f5ff61832d6f166dd7d537c3",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricRope001_GLOSS_4K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_743.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_18.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_19.xml",
+      "scene_sha256": "4ceaa56925f76b962e8de3abe294ff8f08ceb73729f748407311ed094390561c",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_CardboardPlain001_Cube.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_230.xml",
+      "bddl": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_19.bddl",
+      "bddl_sha256": "b631d2f9be0884f5fb908abc0cf271e34a9c368085252dc48bbd5207d5b7fe12",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    }
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "custom unseen-layout and multi-obstacle robustness test; official noise functions, installed official texture/light assets, wider camera views",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case by default",
+  "launch_authorized": true,
+  "status": "prepared_not_started",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "frozen_policy_unchanged": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0
+  },
+  "physics_initialization_validated": false,
+  "paired_original_manifest": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/bowl_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/manifest.json",
+  "paired_frozen_version": "rsi2",
+  "paired_difference": "remove only added random objects; keep original seed, image perturbations, lighting, textures, camera parameters, task and scoring",
+  "extra_random_obstacles_enabled": false,
+  "policy_binding_pending": false
+}

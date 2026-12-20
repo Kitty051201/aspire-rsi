@@ -1,0 +1,69 @@
+{
+  "task": "lemon_affordance_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi1",
+  "test_case_id": 15,
+  "seed": 2026121816,
+  "official_saved_state_id": null,
+  "status": "success",
+  "steps": 133,
+  "safe_success": true,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+  "configuration_scene_sha256": "d6aacb38a47d08505af97bc6cde33c6ae36060088d25b568b2f2b6026c567856",
+  "policy_sha256": "9a7643e6bae3cd6a2f0afafa48eddaf19442d42f82c6fa7df9f0d78cbf829cc8",
+  "harness_sha256": "f7d02128746acd76f455fa68a7a6a8e333e14795b199be1765e0b31b05e53949",
+  "initialization": "validated",
+  "initialization_report": {
+    "initial_support": {
+      "lemon_1": true,
+      "knife_1": true,
+      "cutting_board__1_1": true
+    },
+    "stable": true,
+    "repairs": [
+      "passive settle 25 instead of 5"
+    ],
+    "fingerprints": {
+      "layout": "122f2eddeb2847648b47921856ef4f099ad6383a3e563ea555734f1f72f81519",
+      "appearance": "73f537be83c38abaf9f3ab533cb4570babb2a3d19caaed45f9ac9dc4c3ae1859",
+      "calibration": "aaf167ec2bbe65e88f70b3fb3471020f5e0a850dce308abdd50356640e48655f",
+      "noisy": "c86267318baa87641ad2c185a1fc8b68a5ea005a8614ac8f223c99a360e2ed15",
+      "depth": "1cc4dda4b774d5c47baa5c52db37e8453b7705b60fe73879c48de780a16f831e"
+    }
+  },
+  "effective_layout_seed": 2026121816,
+  "effective_noise_seed": 3589350722,
+  "failure_context": [
+    {
+      "phase": "grasp",
+      "goal": [
+        0.3755557686243909,
+        -0.17741859284026437,
+        0.09186805617083038
+      ],
+      "world": 31095,
+      "excluded": 1256,
+      "points": 41,
+      "last": [
+        -0.3589143753051758,
+        0.47762423753738403,
+        -0.0353655107319355,
+        -2.5908496379852295,
+        0.2182077318429947,
+        3.0664429664611816,
+        0.16177862882614136
+      ],
+      "residual": 0.006892374686928972
+    }
+  ],
+  "reason": "goal",
+  "failure_stage": null,
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null
+}

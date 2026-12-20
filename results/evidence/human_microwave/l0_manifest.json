@@ -1,0 +1,518 @@
+{
+  "protocol": "unseen_multiclutter_rgbd_v1",
+  "task": "human_obstacle_microwave_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "obstacle_avoidance_human_L0:4",
+  "frozen_version": "rsi16",
+  "policy_binding_pending": false,
+  "generator_sha256": "f59a61ca5d0055d0a98e6a59b4ca86a55aacf5282f4c594766cd4a6d59b6b40c",
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_10.xml",
+      "scene_sha256": "cf97ccdc022613b4ee5ca753e0c19c1bac8ba5e34a447c251dac501ace2eb87c",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CarbonFiber001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_284.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_10.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "b0f69026bb202d33e0e70db39eff1ef74a3f9302cc381cc6bc57e1b175266ae3",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_11.xml",
+      "scene_sha256": "15571dc20e2c122cdee7b8b62a1b0e3fb35ecf50ecda79cc8c6925003fd18550",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricCarpet001_NRM_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_980.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_11.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "c89081eb724311bfbb61bb8c74f970841377c627ce31eac63af9fdaea7610e10",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_12.xml",
+      "scene_sha256": "9afe0d11366cfbd16d37c968e40f06b3197221f4d95bf7c587b4dd7815ee4b13",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_Bricks02_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_639.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_12.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "a6c4fe1f573c7ef50ef109b2bfa771978dcbaf6572a6b771c4873cadb038b4eb",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_13.xml",
+      "scene_sha256": "1e3befee11bb728ce279183215525dca0f1b631e6031b9a38fe57e40ce1a0d6f",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CardboardPlain001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_822.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_13.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "3c7addf5281f8a4e7f0f7553f03ad31b8e3de2336bfd25c2db8ebeb6a0edbab7",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_14.xml",
+      "scene_sha256": "59614af10643f78a23036dac37bff58458951cfd66728a64c4b266ac9eec9573",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_Tiles01_COL_VAR1_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_425.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_14.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "06fec70e411dd7c424c23735a9181e9c0e0bc7645dece80741aaceda94251891",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_15.xml",
+      "scene_sha256": "d6aacb38a47d08505af97bc6cde33c6ae36060088d25b568b2f2b6026c567856",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricString001_GLOSS_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_335.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_15.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "7d602ac519c9899ba7a98f5829505829c56dd40e81f7bb1fb085ebbfb7e059fc",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_16.xml",
+      "scene_sha256": "9fd6aaac83731bb8681c2e632404a23450388aab6834a4f4ec7c14c6f59ae871",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_182.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_16.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "1be9ec136f93be4660c77b4f52027a8a707055b5bc6f0328be941babc226dcb8",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_17.xml",
+      "scene_sha256": "5e6b940f455fee5441a1ab3b889773ee4d2fd4a00187df9e027b211e7466ab24",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricWeaveZigZag001_DISP_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_463.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_17.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "15da4b6c452da94449e8a5e26591ac295c28bb46a511a6ab6b7a945b049cb413",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_18.xml",
+      "scene_sha256": "8ea93efae3a395c9c4d6405e2e41d84fd715b74ae15c79676091976a05734f21",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_30.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_18.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "ebb85adc6c9c7a10dff0ccc5979539f2715e05ce375d21b4cd405d1b03bfcac9",
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/scenes/state_19.xml",
+      "scene_sha256": "0e4e2138672bd71e1b0dd3b1dcb05c852ab321b2f112e9a8a7f150f87ec405cc",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_CliffDesert006_COL_VAR2_HIRES_bg_WoodFine001_COL_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_516.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/test_layouts/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/layouts/state_19.bddl",
+      "bddl_sha256": "ac8f940393dfa330dd51afdaf44d2bac3e7a8f4b9c6b6e986c09fbce656573e5",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "development-matched-no-extra-noisy-v1",
+      "configuration_change": {
+        "reason": "User requested added obstacles only when used during development; this task develops without added obstacles",
+        "previous_bddl_sha256": "07192293d798148192d5790027a9ab594150c77c1a4d5ba3844c1e92f9ea9b6d",
+        "noise_camera_scene_seed_preserved": true
+      }
+    }
+  ],
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "Unseen official object layouts plus preserved image noise, lighting, texture and calibrated views; no added objects, matching development",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "authorized_task_local_goal_parser_fix": "inherit only when explicitly authorized and frozen",
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case, containing full scoring components",
+  "launch_authorized_only_after_all_20_development_tasks_stop": false,
+  "status": "prepared_not_started",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "seeded_obstacle_recipe_reproducible": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0,
+    "latest_official_parser_validation": true,
+    "development_obstacle_presence_matched": true
+  },
+  "physics_initialization_validated": false,
+  "evaluation_excluded_by_user": false,
+  "launch_authorized_after_task_development": true,
+  "development_added_obstacles": false,
+  "pending_extra_obstacles_enabled": false,
+  "configuration_revision": "development-matched-no-extra-noisy-v1",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/client.py": "1a722024e0d4a15703abd298d01438057345a2f98c032664cff2cb8130e9cd25",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/worker.py": "f3a5ae706537bdde607435ee0fdd0d5d2ab8c05c07bf440e664567e7705a689b",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/mapping.py": "ec51f2ef9a742350fb1367d930881d06ac21e0af9e092c71f037ceb5ec732fe7",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/trial.py": "2c2c4ccd0c3067f8a26d67298427073d348c144f18c6ec508251638ceb5edad2",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/policy.py": "d54bf5f4c502c89960b10fbe703b7698ce1ea5f5d1fe7df10458461200c435dc",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/glass.py": "9bf3f2531baec94b588b5a2cd8e1a02968b1070fb4e8a444e7f5d66d96df8758",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/host.py": "9b960082fce0929808514bdca2fa256a09a8f36e544f6282fa2a2d976ff54d6b",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/sense.py": "0f8671b1a5e3bfb4dbc8d19b1cb1b23aa9aeb9d9cce28f2f530765b3c48015d0",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/dino.py": "d02c4632ccc783f5d21f23b3826a6712abb969fe898f44448702f8f6f03b1255",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/cases.json": "bb887acc034196c124e8ffcd89b6e17a3a829d26c5d739e319314f89537704dc"
+  },
+  "frozen_policy_directory": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code",
+  "launch_authorized": true,
+  "runner": "/data20t/embodied/why/aspire/runtime/libero-safety/test_human_microwave_frozen.py"
+}

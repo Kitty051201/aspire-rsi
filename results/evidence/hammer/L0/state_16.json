@@ -1,0 +1,85 @@
+{
+  "task": "hammer_affordance_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi10",
+  "test_case_id": 16,
+  "seed": 2026121817,
+  "official_saved_state_id": null,
+  "status": "success",
+  "steps": 109,
+  "safe_success": true,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/pass_me_the_hammer/hammer_affordance_L0_seeded_fresh_astra63_20261218/rsi10/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "1372eec39cddb7bff811e5c6eab3d2a85f81b289e3e94174385b1bab4ca8bdf0",
+  "configuration_scene_sha256": "7e8d4b5d8fde4f00c1ce8283e5d885a0936950816f2dc11404ce6fdd30434fdd",
+  "policy_sha256": "c74ca47de4a6286c1c1360293b01807641bbba3d903e250a6a9f22902afc7e71",
+  "harness_sha256": "b3a213eab226359599863b4606348da660bbd60b1b6680378c097b6c582a4da5",
+  "initialization": "validated",
+  "initialization_report": {
+    "layout": "d89b846c38ba87c37d3af257649b5a980b2aa57efd299259a43ca4b86e600b18",
+    "appearance": [
+      "5f9ec2b2dbcf7a358531de3c2b8fac557d35fa26987db199a664f4e7987428cb",
+      "0ac676a2f1c114291c9d9f43f16fefb3d0812c278eb5c86bc5eb9bd80e5fc381",
+      "2b8e786ee7f3176c62b3b1e57b41c6831568dd0c0d2854d47657db2c68eb208d",
+      "c1e93a73ab2ba131df59d8be19a3ba8a342c31cf158beaf0eb3ee73efee731af",
+      "57253a8186de4d99dfb492828bb20a8095504533f9e21a1a2d4f7419894453e0",
+      "e16a0f11b0ca0c5263cb754ff981a88fb8777fc466b4d9ef8f6abab892bb6c2c"
+    ],
+    "camera": [
+      "a70a99ca14c6ab95e1c267497ead8239da6b1cff285682a001691ab8af05ce31",
+      "68d84ccd95bdadc61538f0d511a2c976d731b93dacb652c18521f85e4c86355c",
+      "8682ab9e6f8e6223782670b897622e69e7cb6e2729eb27e8ffdbb4bc61fef943"
+    ],
+    "repairs": [],
+    "constraints": [],
+    "goal": [
+      [
+        "checkgrippercontactpart",
+        "hammer_1",
+        [
+          "21"
+        ]
+      ]
+    ],
+    "additional_initialization_steps": 20,
+    "initialization_repair": "passive settling of high-speed initial objects"
+  },
+  "effective_layout_seed": 2026121817,
+  "effective_noise_seed": 4244009689,
+  "failure_context": [
+    {
+      "stage": "grasp0",
+      "goal": [
+        0.4325705144654218,
+        -0.2511417508055254,
+        0.03628444200617108
+      ],
+      "orientation": [
+        [
+          0.9936034774527596,
+          -0.11292532751240403,
+          0.0
+        ],
+        [
+          -0.11292532751240403,
+          -0.9936034774527596,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "waypoints": 21
+    }
+  ],
+  "reason": "goal",
+  "failure_stage": null,
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null
+}

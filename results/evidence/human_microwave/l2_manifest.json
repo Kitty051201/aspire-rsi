@@ -1,0 +1,411 @@
+{
+  "protocol": "frozen-L2-official-state0-9-image-noise-v1",
+  "task": "human_obstacle_microwave_L0_seeded_fresh_astra63_20261218",
+  "official_task_ref": "obstacle_avoidance_human_L2:4",
+  "official_task_name": "put_the_white_yellow_mug_in_the_microwave_and_close_it",
+  "frozen_version": "rsi16",
+  "frozen_code_directory": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/client.py": "1a722024e0d4a15703abd298d01438057345a2f98c032664cff2cb8130e9cd25",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/worker.py": "f3a5ae706537bdde607435ee0fdd0d5d2ab8c05c07bf440e664567e7705a689b",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/mapping.py": "ec51f2ef9a742350fb1367d930881d06ac21e0af9e092c71f037ceb5ec732fe7",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/trial.py": "2c2c4ccd0c3067f8a26d67298427073d348c144f18c6ec508251638ceb5edad2",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/policy.py": "d54bf5f4c502c89960b10fbe703b7698ce1ea5f5d1fe7df10458461200c435dc",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/glass.py": "9bf3f2531baec94b588b5a2cd8e1a02968b1070fb4e8a444e7f5d66d96df8758",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/host.py": "9b960082fce0929808514bdca2fa256a09a8f36e544f6282fa2a2d976ff54d6b",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/sense.py": "0f8671b1a5e3bfb4dbc8d19b1cb1b23aa9aeb9d9cce28f2f530765b3c48015d0",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/rsi16/code/dino.py": "d02c4632ccc783f5d21f23b3826a6712abb969fe898f44448702f8f6f03b1255",
+    "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/human_obstacle_microwave_L0_seeded_fresh_astra63_20261218/cases.json": "bb887acc034196c124e8ffcd89b6e17a3a829d26c5d739e319314f89537704dc"
+  },
+  "cases": [
+    {
+      "test_case_id": 0,
+      "official_saved_state_id": 0,
+      "init_mode": "official_saved_state",
+      "seed": 2026122001,
+      "noise_seed": 2026122001,
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 2424192982,
+        "appearance": 2049986764,
+        "lighting": 2169658416,
+        "camera": 1012795073,
+        "noise": 361845482
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "25da80692c3c338526f5eb51ad6c337eace2ddb1bc24e1618e558a151526ba89"
+    },
+    {
+      "test_case_id": 1,
+      "official_saved_state_id": 1,
+      "init_mode": "official_saved_state",
+      "seed": 2026122002,
+      "noise_seed": 2026122002,
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 1801691051,
+        "appearance": 3390054154,
+        "lighting": 736828732,
+        "camera": 2624932684,
+        "noise": 3837557608
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "8a6b21cbda73f9eb749b3013946dccea41c9d2704d570e4a4eca086679a47627"
+    },
+    {
+      "test_case_id": 2,
+      "official_saved_state_id": 2,
+      "init_mode": "official_saved_state",
+      "seed": 2026122003,
+      "noise_seed": 2026122003,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1015196673,
+        "appearance": 2989812362,
+        "lighting": 3206948073,
+        "camera": 1145780059,
+        "noise": 2950162303
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "824b7baf2af654ccf5fb848881917e967a9f0e72758501d938a5727714d2fb67"
+    },
+    {
+      "test_case_id": 3,
+      "official_saved_state_id": 3,
+      "init_mode": "official_saved_state",
+      "seed": 2026122004,
+      "noise_seed": 2026122004,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2112472802,
+        "appearance": 2554708301,
+        "lighting": 1808383819,
+        "camera": 1272356264,
+        "noise": 1363062163
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "288ec57539bfb62a9f75a799a03a7e7d082da153920cd6533bce03650426bf1d"
+    },
+    {
+      "test_case_id": 4,
+      "official_saved_state_id": 4,
+      "init_mode": "official_saved_state",
+      "seed": 2026122005,
+      "noise_seed": 2026122005,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 3711874421,
+        "appearance": 1138059994,
+        "lighting": 3302299696,
+        "camera": 1181714903,
+        "noise": 3000310465
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "bb3872a945304177b88d7c49c2b0dbc3786315bbf9c0c25e86fd136dc27d9801"
+    },
+    {
+      "test_case_id": 5,
+      "official_saved_state_id": 5,
+      "init_mode": "official_saved_state",
+      "seed": 2026122006,
+      "noise_seed": 2026122006,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3341411921,
+        "appearance": 3583066183,
+        "lighting": 2104436158,
+        "camera": 2759453789,
+        "noise": 1021853838
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "f93a42845884fd5bb8b5c402d1e3aa62ba519f329feb38b5cc432c7fd77531dd"
+    },
+    {
+      "test_case_id": 6,
+      "official_saved_state_id": 6,
+      "init_mode": "official_saved_state",
+      "seed": 2026122007,
+      "noise_seed": 2026122007,
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1546636920,
+        "appearance": 1083008441,
+        "lighting": 301252559,
+        "camera": 722375595,
+        "noise": 133710070
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "fa4b3455a577c07f834c7326d7fb7af5c6af3a958135ea058005ef4324c4759b"
+    },
+    {
+      "test_case_id": 7,
+      "official_saved_state_id": 7,
+      "init_mode": "official_saved_state",
+      "seed": 2026122008,
+      "noise_seed": 2026122008,
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3314819026,
+        "appearance": 326191850,
+        "lighting": 835834466,
+        "camera": 3190406439,
+        "noise": 418877504
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "41803d748ec2b826ac5b0067cbd832de8294dac7e501d0af479dddc9cb5626b2"
+    },
+    {
+      "test_case_id": 8,
+      "official_saved_state_id": 8,
+      "init_mode": "official_saved_state",
+      "seed": 2026122009,
+      "noise_seed": 2026122009,
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1189978878,
+        "appearance": 2310948287,
+        "lighting": 110371491,
+        "camera": 3280307037,
+        "noise": 367750849
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "7d94d28d68feef5681e58ccde021d3832a15af765b1f0c7b5406fa5f58e62e7a"
+    },
+    {
+      "test_case_id": 9,
+      "official_saved_state_id": 9,
+      "init_mode": "official_saved_state",
+      "seed": 2026122010,
+      "noise_seed": 2026122010,
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2827207949,
+        "appearance": 381567798,
+        "lighting": 2712776974,
+        "camera": 2679406776,
+        "noise": 3034523768
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance_human/L2/put_the_white_yellow_mug_in_the_microwave_and_close_it.bddl",
+      "bddl_sha256": "9a2f2c5da2638bdd7ee574106fca6e6c33fdc96ad78beed3605faff9f9dbb4af",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "60bff002e9805b6066d103856c6a1d7a45f74c373cd5010f1debb29e1c2c82a7"
+    }
+  ],
+  "policy_input": "RGB-D with robot self-model/state and camera calibration",
+  "policy_truth_allowed": false,
+  "initialization_truth_allowed": true,
+  "max_steps": 600,
+  "output_mode": "compact_evaluation_only",
+  "new_random_obstacles": false,
+  "selection": "highest L0 noisy held-out safe success in category; tie by lower mean steps",
+  "task_definition": "complete official L2 BDDL and its own saved states; no L0 obstacle substitution",
+  "image_noise_only_addition": true
+}

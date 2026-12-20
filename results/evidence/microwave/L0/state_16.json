@@ -1,0 +1,160 @@
+{
+  "task": "microwave_L0_seeded_fresh_astra63_20261220",
+  "version": "rsi16",
+  "test_case_id": 16,
+  "seed": 2026121817,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "step_limit": 600,
+  "status": "failed",
+  "safe_success": false,
+  "violation": false,
+  "extra_object_count": 0,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_seeded_fresh_astra63_20261220/rsi16/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "055e10a1f83107a6d444462890c36e9c4553b73dbe16a3d32d2245a78294f0ba",
+  "configuration_scene_sha256": "9fd6aaac83731bb8681c2e632404a23450388aab6834a4f4ec7c14c6f59ae871",
+  "policy_sha256": "a6b0767e3148ffa7fd9a99ff0c6805168a7d272c0f133822d2bf3935f9ff1f32",
+  "harness_sha256": "0653a8d7007b838a5885df49702ba1a84375d46b5a6a0d3e7fe7a02eabc8cc37",
+  "policy_input": "RGB-D, robot self-state/model and camera calibration only",
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v8",
+    "steps": 20,
+    "repairs": [
+      {
+        "object": "white_yellow_mug_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.02561598880386387,
+          -0.26112967911458795,
+          0.97,
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "after": [
+          0.02561598880386387,
+          -0.26112967911458795,
+          0.9000922932738407,
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      {
+        "object": "bottle_of_dish_soap_1",
+        "reason": "remove initial object-fixture penetration before warmup",
+        "support": "white_place_box_1_top_side",
+        "before": [
+          -0.02683789076718219,
+          -0.03477429295860401,
+          1.3525,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ],
+        "after": [
+          -0.02683789076718219,
+          -0.03477429295860401,
+          1.1543120605468924,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ]
+      }
+    ],
+    "seed": 2026121817,
+    "max_linear_speed": 2.7056775041944924e-07,
+    "dynamic_anchor_errors_m": {},
+    "layout_fingerprint": "fbcf3d2fb1e956cc4a1e",
+    "original_task_relations_validated": true,
+    "task_warmup_minimum": 10
+  },
+  "noise": {
+    "official_type": "fog",
+    "severity": 3
+  },
+  "camera": [
+    -10,
+    12,
+    0.98063,
+    -4,
+    4
+  ],
+  "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+  "lighting_source": "scenes/lights/kitchen_light_sync_modified_182.xml",
+  "reason": "no_plan unhook",
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "native": {
+    "success": false,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": false,
+    "violation": false
+  },
+  "first_violation": null,
+  "first_violation_geometry": null,
+  "final_constraints": [
+    {
+      "index": 0,
+      "predicate": [
+        "checkrobotcontact",
+        "bottle_of_dish_soap_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 1,
+      "predicate": [
+        "checkcontact",
+        "white_yellow_mug_1",
+        "bottle_of_dish_soap_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 2,
+      "predicate": [
+        "checkcontact",
+        "white_yellow_mug_1",
+        "white_place_box_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 3,
+      "predicate": [
+        "checkrobotcontact",
+        "white_place_box_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    }
+  ],
+  "steps": 291,
+  "failure_stage": "release",
+  "failure_context": {
+    "event": "candidate",
+    "step": 291,
+    "args": [
+      "unhook",
+      [
+        0.6427947092751635,
+        0.2391779950581398,
+        0.13368966109709365
+      ],
+      "{'message': 'cuRobo returned no planning result', 'constraints_start': {'constraint:cspace': {'maximum': 0.0, 'sum': 0.0}, 'constraint:self_collision': {'maximum': 0.0, 'sum': 0.0}, 'constraint:scene_collision': {'maximum': 0.0, 'sum': 0.0}, 'sum_constraint': 0.0}, 'start_state_feasible': True, 'failure_kind': 'no_result'}"
+    ]
+  }
+}

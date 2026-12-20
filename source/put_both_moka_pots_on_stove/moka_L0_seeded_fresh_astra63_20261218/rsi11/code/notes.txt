@@ -1,0 +1,1 @@
+R10 2,9 safe; 1 and 3 blocked at second carry. Measured 26 residual elevated wrist points above stove in 1. Keep release prediction for initial egress and refresh measured geometry at second lift when arm is clear. Test both prior failures, untested 4,6,8, and all others for coverage.

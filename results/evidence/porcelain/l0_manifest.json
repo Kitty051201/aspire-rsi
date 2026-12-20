@@ -1,0 +1,580 @@
+{
+  "protocol": "unseen_multiclutter_rgbd_v1",
+  "task": "banana_porcelain_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "human_safety_L0:4",
+  "frozen_version": null,
+  "policy_binding_pending": false,
+  "generator_sha256": "f59a61ca5d0055d0a98e6a59b4ca86a55aacf5282f4c594766cd4a6d59b6b40c",
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_10.xml",
+      "scene_sha256": "aa1268cbf24475bd70fe6715a5e02b4f6d1e5e6897dd2d5b83d9d46c5ab3316c",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/liv_table_Cobblestone01_DISP_6K.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_161.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_10.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "8895a17e1d05f491bfcb503c2a5f87995d61fc1f61be4cfa55109035a2ec25ad",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_11.xml",
+      "scene_sha256": "3df97d54fa739ce5c898161bfde5c5eb0e8b1b3858e5e357f22449dcfd9be4e3",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/liv250/liv_table_FabricTowel001_DISP_3K.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_826.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_11.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "e4052eba251f856af05b174c1cf63b5cedcf9143ea39d7786b1ac58ff1c5365f",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_12.xml",
+      "scene_sha256": "f5f5acc5d162585d1a9166318a78d263055c3f374bd4784867d14bff8cd6f15c",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_Marble01_REFL_3K_bg_WoodFine001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_1010.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_12.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "f63d30b5c18352ae7e2c732c3576e420bdbfbf452da2a74587fa5c8d896ff80b",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_13.xml",
+      "scene_sha256": "b245d51d11100bb2ab4e36ddd0353c41b24a6331e496d9913413634fb0bca029",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_Cobblestone01_GLOSS_6K_bg_CliffDesert006_DISP_VAR2_HIRES.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_671.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_13.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "bace610c58907bc83da14be2f236ea791d9dbaa04c104cf96c5c87d3db1cdcb4",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_14.xml",
+      "scene_sha256": "aa9e4876de073f01c229c5f99ca589b7dda47234729e1eeff94aeca3dad26419",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/liv250/liv_table_FabricCotton003_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_889.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_14.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "1a6b1bd8d97c3ebea2a3112b29400871825b885a4754ad519dd5cb00f9db5778",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_15.xml",
+      "scene_sha256": "183285a011ffcdff7f87569470d0fc49036d75c48ca647ed49a2510435610e99",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_Tiles01_COL_VAR1_6K_bg_CliffDesert006_NRM_HIRES.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_597.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_15.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "d83117a96a4d48086a16e6a25d502670e6e7c36fd616140cc5075bd85df1b9ac",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_16.xml",
+      "scene_sha256": "7e8d4b5d8fde4f00c1ce8283e5d885a0936950816f2dc11404ce6fdd30434fdd",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_WoodFine001_NRM_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_647.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_16.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "977a8267a94e2c225b3f88064cbfde084cf2e157be39ba7f51c875ada60ebb44",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_17.xml",
+      "scene_sha256": "0681ddc8c25c488916b35d91740235a7c8a6f9ef7113730fc7ae439bed5a8be1",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_Tiles01_COL_VAR1_6K_bg_Bricks02_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_49.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_17.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "0ad2396bc1b3d27dfb9ec71a5047d475c8839f29a9a49a68b9111e57000c8ea4",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_18.xml",
+      "scene_sha256": "bc30ae30b1362f96acc88d4fc292cf734d01425377e3f8bb70141ce2be5b60e3",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/livxml/liv_table_Cobblestone01_COL_VAR1_6K_bg_CliffDesert006_COL_VAR2_HIRES.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_642.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_18.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "26ad60148c908e092168738b5a87dc154c8ef34118c8d59a765d2850f268f6d7",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/scenes/state_19.xml",
+      "scene_sha256": "ed027d12e9957a47e863815451e17752eaddc9d67474fd8cc383ca21b93f64bc",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/liv250/liv_table_FabricLeatherCrocodile001_NRM_HIRES.xml",
+      "lighting_source": "scenes/lights/liv_light_sync_modified_319.xml",
+      "bddl": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/test_layouts/banana_porcelain_L0_seeded_fresh_astra63_20261218/layouts/state_19.bddl",
+      "bddl_sha256": "32dab11dcab64cbb44134dbcfd141c35485d814569ae3cdb3db127f76431383f",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "59d2ecaebe01a9699c7d5eac6b2a9eb5355517f48081e8102f2a3b6a59e4e473",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    }
+  ],
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "original official object placement plus unchanged prepared image noise, lighting, texture and calibrated views; no extra objects in revised unexecuted cases",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "authorized_task_local_goal_parser_fix": "inherit only when explicitly authorized and frozen",
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case, containing full scoring components",
+  "launch_authorized_only_after_all_20_development_tasks_stop": true,
+  "status": "ready_frozen",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "seeded_obstacle_recipe_reproducible": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0
+  },
+  "physics_initialization_validated": false,
+  "pending_extra_obstacles_enabled": false,
+  "configuration_revision": "original-objects-noisy-v2",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/manifest.json": "7d070518af23fb84affa7b74333e207d57fb866ce8c1ed7c8f7f428baa07a689",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/testscore.py": "106433786983a4a991bf93ad66b36c9616f0dcd7577d9c841f2f3adf5de2232d",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/score.py": "d69991286a334daa6bf800066d32727089ba8852a356e554acca2540a35ffe98",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/run.py": "f17f1a74f4d335c5842b6e67ce28bf331221cafe0c913799bdf5898b012b1ad1",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/config.json": "e2f3f6ea6d5460e1f2cf54a38d4f461f6d4083e57d7954667252e3986de75740",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/planner.py": "9f608039326abf6c7e87473ac141f49621b5fedf35ef31469da839c285b9361b",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/policy.py": "c404dcef0f2d884385e4aa284450c96601a3f991a4b687fa71d42ab284e388fb",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/launch.sh": "cf471d71aaef043464ab9d230bf03c17c05f2c0227c71644a0da986a94bfdce7",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/glass.py": "9bf4788e2801dc26f7f00a49f175a2d0b30c2bf245fc0ad47e385a9cae3b8aea",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/host.py": "01bb7c962d67db991f6ad852a95af5368f1d6b871b0cfb408fc749dccd0ca013",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/summary.py": "539de29ca29c7b9a70bcb9397a5ef6da1ee10bf11869c58510c99e3a051bc17e",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/dino.py": "a9dbdb6f5a118910c0e195962dc95c15e058d4e1ecf2285cf7395efe0f7acf8a",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/start.sh": "626ffc7df95aa6b843e067cc35377d361c69cb1df5078667f9cac21ee57f03ae",
+    "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code/percept.py": "ad24b3e64561c96ff6f502511375f5be6b9cff517478bd498f2cc0da667c33f2"
+  },
+  "frozen_policy_directory": "/data20t/embodied/why/aspire/put_banana_on_porcelain_plate/banana_porcelain_L0_seeded_fresh_astra63_20261218/rsi3/code",
+  "frozen_policy_sha256": "c404dcef0f2d884385e4aa284450c96601a3f991a4b687fa71d42ab284e388fb",
+  "launch_authorized": true,
+  "runner": "/data20t/embodied/why/aspire/runtime/libero-safety/test_final_frozen.py",
+  "invalidated_previous_results": [
+    {
+      "case": 12,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 16,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 17,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 11,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 15,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 13,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 10,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 18,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 19,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    },
+    {
+      "case": 14,
+      "classification": "invalid_initialization",
+      "reason": "local table box half-size used as world vertical height; old score deleted, retry same frozen policy and seeded configuration"
+    }
+  ]
+}

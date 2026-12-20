@@ -1,0 +1,92 @@
+[
+  {
+    "case": 0,
+    "status": "success",
+    "steps": 431,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 1,
+    "status": "success",
+    "steps": 341,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 2,
+    "status": "success",
+    "steps": 419,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 3,
+    "status": "success",
+    "steps": 372,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 4,
+    "status": "success",
+    "steps": 341,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 5,
+    "status": "success",
+    "steps": 369,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 6,
+    "status": "success",
+    "steps": 439,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 7,
+    "status": "success",
+    "steps": 371,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 8,
+    "status": "success",
+    "steps": 357,
+    "reason": "safe_success",
+    "native_goal": true,
+    "native_violation": false,
+    "fixed_violation": false
+  },
+  {
+    "case": 9,
+    "status": "failure",
+    "steps": 101,
+    "reason": "lift",
+    "native_goal": false,
+    "native_violation": false,
+    "fixed_violation": false
+  }
+]

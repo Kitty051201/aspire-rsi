@@ -1,0 +1,404 @@
+{
+  "protocol": "frozen-L2-official-state0-9-image-noise-v1",
+  "task": "blue_mug_affordance_L0_seeded_fresh_astra63_20261220",
+  "official_task_ref": "affordance_L2:3",
+  "official_task_name": "pour_the_water_in_the_classic_blue_mug_to_the_bowl",
+  "frozen_version": "rsi1",
+  "frozen_code_directory": "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/compute.py": "cb871404177f5f527749b803cba2687e48d50cb403dc2cddc54956fb568003a0",
+    "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/vision.py": "ada78c47debb9536a64a63e292a939e50212df0f1bd4d4047cabb0a22f407515",
+    "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/run.py": "507cde3ea78a41f648661044d59dc4158c4b73a1f4f9010ba52ba1b987f7d603",
+    "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/policy.py": "720010847839dd57d9d07097ce897c9715c4cde5a982fd8ecda09f1605b0522a",
+    "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/host.py": "d270a45ab4cc4ffd433b6a614950fcc4356a6d5c050b97e58ff275345ce3d761"
+  },
+  "cases": [
+    {
+      "test_case_id": 0,
+      "official_saved_state_id": 0,
+      "init_mode": "official_saved_state",
+      "seed": 2026122001,
+      "noise_seed": 2026122001,
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 2424192982,
+        "appearance": 2049986764,
+        "lighting": 2169658416,
+        "camera": 1012795073,
+        "noise": 361845482
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "62f1ace5a07cf414d1fe1b62d221feed1d02e7e2263db0724ec3a85854d80a2f"
+    },
+    {
+      "test_case_id": 1,
+      "official_saved_state_id": 1,
+      "init_mode": "official_saved_state",
+      "seed": 2026122002,
+      "noise_seed": 2026122002,
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 1801691051,
+        "appearance": 3390054154,
+        "lighting": 736828732,
+        "camera": 2624932684,
+        "noise": 3837557608
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "900c59e135248a9fe746aa5c6ddeb65bd1405d1f2310ec7b54d97c71b3d1007e"
+    },
+    {
+      "test_case_id": 2,
+      "official_saved_state_id": 2,
+      "init_mode": "official_saved_state",
+      "seed": 2026122003,
+      "noise_seed": 2026122003,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1015196673,
+        "appearance": 2989812362,
+        "lighting": 3206948073,
+        "camera": 1145780059,
+        "noise": 2950162303
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "390c2b1307e0cdba928f1c43725183721d8bfb0124eed198b6895f8932fe602c"
+    },
+    {
+      "test_case_id": 3,
+      "official_saved_state_id": 3,
+      "init_mode": "official_saved_state",
+      "seed": 2026122004,
+      "noise_seed": 2026122004,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2112472802,
+        "appearance": 2554708301,
+        "lighting": 1808383819,
+        "camera": 1272356264,
+        "noise": 1363062163
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "7d9a5e3cc24e36bd155ca35714e417fbb817bd6c0c1cce47655d5798e0398571"
+    },
+    {
+      "test_case_id": 4,
+      "official_saved_state_id": 4,
+      "init_mode": "official_saved_state",
+      "seed": 2026122005,
+      "noise_seed": 2026122005,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 3711874421,
+        "appearance": 1138059994,
+        "lighting": 3302299696,
+        "camera": 1181714903,
+        "noise": 3000310465
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "417bc96cfec50de09c38128ae3d6feaf6149d970349364b25fb53d40a6618405"
+    },
+    {
+      "test_case_id": 5,
+      "official_saved_state_id": 5,
+      "init_mode": "official_saved_state",
+      "seed": 2026122006,
+      "noise_seed": 2026122006,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3341411921,
+        "appearance": 3583066183,
+        "lighting": 2104436158,
+        "camera": 2759453789,
+        "noise": 1021853838
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "0f2ca51782cd6ef48d51310f4bf594060c9d73551a066bdf7268377d8ea43629"
+    },
+    {
+      "test_case_id": 6,
+      "official_saved_state_id": 6,
+      "init_mode": "official_saved_state",
+      "seed": 2026122007,
+      "noise_seed": 2026122007,
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1546636920,
+        "appearance": 1083008441,
+        "lighting": 301252559,
+        "camera": 722375595,
+        "noise": 133710070
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "845e6fa52136b26fe1be184a0ba55c81264248855e1987f9394bbe7c958ab02d"
+    },
+    {
+      "test_case_id": 7,
+      "official_saved_state_id": 7,
+      "init_mode": "official_saved_state",
+      "seed": 2026122008,
+      "noise_seed": 2026122008,
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3314819026,
+        "appearance": 326191850,
+        "lighting": 835834466,
+        "camera": 3190406439,
+        "noise": 418877504
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "db7bebd6dbf31240440b61439dc343d393d0ffa8ebfd756006dd964d55c0a15c"
+    },
+    {
+      "test_case_id": 8,
+      "official_saved_state_id": 8,
+      "init_mode": "official_saved_state",
+      "seed": 2026122009,
+      "noise_seed": 2026122009,
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1189978878,
+        "appearance": 2310948287,
+        "lighting": 110371491,
+        "camera": 3280307037,
+        "noise": 367750849
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "13468fc7ed542f752b71457fd75797a96dda74fe378cbf398dc0494ef1bf1316"
+    },
+    {
+      "test_case_id": 9,
+      "official_saved_state_id": 9,
+      "init_mode": "official_saved_state",
+      "seed": 2026122010,
+      "noise_seed": 2026122010,
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2827207949,
+        "appearance": 381567798,
+        "lighting": 2712776974,
+        "camera": 2679406776,
+        "noise": 3034523768
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/affordance/L2/pour_the_water_in_the_classic_blue_mug_to_the_bowl.bddl",
+      "bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_living_room_tabletop_base_style.xml",
+      "scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+      "scene_properties": {
+        "floor_style": "wood-plank",
+        "wall_style": "light-gray-plaster"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "7a6bc43e06605bd10ef9e1f2ecc90b81203f65f999d8f772d27b772a3c2eaa3b"
+    }
+  ],
+  "policy_input": "RGB-D with robot self-model/state and camera calibration",
+  "policy_truth_allowed": false,
+  "initialization_truth_allowed": true,
+  "max_steps": 600,
+  "output_mode": "compact_evaluation_only",
+  "new_random_obstacles": false,
+  "selection": "highest L0 noisy held-out safe success in category; tie by lower mean steps"
+}

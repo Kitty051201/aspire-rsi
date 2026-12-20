@@ -1,0 +1,13 @@
+{
+  "official": "human_safety_L0:4@19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "framework": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+  "cuRobo": "0.8.0.post1.dev36 a35a708ecfbb26eb9ab2d7ef22c65919c4fae4a9",
+  "DINO": "IDEA-Research/grounding-dino-base 12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+  "SAM3": "/data/gh/projects/sam3/checkpoints/sam3.pt",
+  "mujoco": "3.3.0",
+  "random": "SceneRandomizer camera -3..3 scale=1, scene XML incl table texture, wall/floor style. Official external RGB noise tables indices 1/10 with independent camera-step SHA256 streams. Robot init default. torch numpy python planner seeds reset; GPU kernels not guaranteed bitwise deterministic.",
+  "task": "Move banana from left hand to porcelain plate. On requires contact with plate origin no higher than banana. No separate release test. CheckGripperForce left_hand_1 corrected per finger sum of f6[0] and max >100 N at all physics substeps and control boundaries.",
+  "depth": "FilterDepth .04..2 m flying .05 kernel3 sigma 1/.005, RobotSegmenter float32 threshold .012 m, Mapper .006m. Probe 13874 self points removed, 21969 voxels, hand retained 3992/4243, banana 2870/3140. AttachmentManager on planner kinematics with FK verification.",
+  "public_version": "shared-interface-compat-20261219-v1 host startup; services retained from preflight with task float32 and AttachmentManager adapters",
+  "glass": "Exact compiled pixel loop, matches official float arrays and subsequent RNG on 4 comparisons at levels 1 and 10"
+}

@@ -1,0 +1,102 @@
+{
+  "task": "apple_handover_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi3",
+  "test_case_id": 12,
+  "seed": 2026121813,
+  "official_saved_state_id": null,
+  "status": "success",
+  "steps": 166,
+  "safe_success": true,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_apple_on_handheld_plate/apple_handover_L0_seeded_fresh_astra63_20261218/rsi3/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "8c779f374844932f804be59a4164cf2f78af90ee1da2e012113ca943f09d436f",
+  "configuration_scene_sha256": "9afe0d11366cfbd16d37c968e40f06b3197221f4d95bf7c587b4dd7815ee4b13",
+  "policy_sha256": "f2536bb9fc55b95a6561f06680de88b2fd90609a9f7f652afc3d359651243f2d",
+  "harness_sha256": "ca56aa2c598b27f7db32364e8710926f465191b80fcdabfdc13a3586ed44a5be",
+  "effective_layout_seed": 2026121813,
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v5",
+    "steps": 20,
+    "repairs": [
+      {
+        "object": "apple__7_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.06737127877485961,
+          0.12051443013266618,
+          0.9373706174386859,
+          0.6856555513304061,
+          0.1670295294263641,
+          -0.15204542352696254,
+          0.6919969583848696
+        ],
+        "after": [
+          0.06737127877485961,
+          0.12051443013266618,
+          0.9374448175599521,
+          0.6856555513304061,
+          0.1670295294263641,
+          -0.15204542352696254,
+          0.6919969583848696
+        ]
+      },
+      {
+        "object": "apple__1_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.19490880707767858,
+          0.032954384285823916,
+          0.9373905536448526,
+          0.6999985532238598,
+          0.1148248366741455,
+          -0.09822402519188829,
+          0.697975159473718
+        ],
+        "after": [
+          0.19490880707767858,
+          0.032954384285823916,
+          0.9374629233325471,
+          0.6999985532238598,
+          0.1148248366741455,
+          -0.09822402519188829,
+          0.697975159473718
+        ]
+      }
+    ],
+    "seed": 2026121813,
+    "max_linear_speed": 0.0007510982095085764,
+    "dynamic_anchor_errors_m": {
+      "plate_with_hand_1": 0.00019620000000020177
+    },
+    "layout_fingerprint": "a221f24893d35163d25a",
+    "original_task_relations_validated": true
+  },
+  "controller_kp": [
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0,
+    600.0
+  ],
+  "reason": "goal",
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null,
+  "failure_stage": null,
+  "failure_context": {
+    "phase": "lower",
+    "tcp": [
+      0.6487655214994607,
+      -0.10409497786950293,
+      0.2698100942730238
+    ],
+    "opening": 0.9387028305331909
+  }
+}

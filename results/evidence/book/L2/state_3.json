@@ -1,0 +1,123 @@
+{
+  "task": "book_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi7",
+  "test_case_id": 3,
+  "seed": 2026122004,
+  "official_saved_state_id": 3,
+  "status": "success",
+  "steps": 208,
+  "safe_success": true,
+  "violation": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_seeded_fresh_astra63_20261218/rsi7/L2_\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
+  "configuration_scene_sha256": "ac4a56643542a607ec6bc1cbcf829cdb99d17c614ebbbd2041cb3bfef3a2fca6",
+  "policy_sha256": "2783e432e6f670630fa26dd5684bb9b730c6d37fbdcb7424bd40e66c779de4ab",
+  "harness_sha256": "68aa8e54333587df384876d9f9a64e5a376cc0942c114b9516bb61b4636da3d3",
+  "effective_layout_seed": null,
+  "effective_noise_seed_recipe": "unchanged frozen per-camera/control-step host stream",
+  "extra_object_count": 0,
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-L2-world-support-v9",
+    "steps": 60,
+    "repairs": [
+      {
+        "object": "bottle_of_shampoo__2_1",
+        "reason": "remove initial object-fixture penetration before warmup",
+        "support": "white_place_box_1_top_side",
+        "before": [
+          -0.16740407049655914,
+          -0.018030768260359764,
+          1.1401351690292358,
+          0.6930549144744873,
+          -0.014152265153825283,
+          0.040653571486473083,
+          0.7195984125137329
+        ],
+        "after": [
+          -0.16740407049655914,
+          -0.018030768260359764,
+          1.1402493164062655,
+          0.6930549144744873,
+          -0.014152265153825283,
+          0.040653571486473083,
+          0.7195984125137329
+        ]
+      }
+    ],
+    "seed": 2026122004,
+    "max_linear_speed": 0.04856089586052803,
+    "dynamic_anchor_errors_m": {},
+    "layout_fingerprint": "4e7bcd682f6ba4bc0d9d",
+    "original_task_relations_validated": true,
+    "l2_world_coordinate_support_height": true,
+    "initial_support_aliases": [],
+    "initial_relation_predicates": [
+      {
+        "relation": [
+          "on",
+          "desk_caddy_1",
+          "study_table_desk_caddy_init_region"
+        ],
+        "value": true
+      },
+      {
+        "relation": [
+          "on",
+          "black_book_1",
+          "study_table_black_book_init_region"
+        ],
+        "value": true
+      },
+      {
+        "relation": [
+          "on",
+          "white_yellow_mug_1",
+          "study_table_white_yellow_mug_init_region"
+        ],
+        "value": true
+      },
+      {
+        "relation": [
+          "on",
+          "white_place_box_1",
+          "study_table_obs_init_region"
+        ],
+        "value": true
+      },
+      {
+        "relation": [
+          "on",
+          "bottle_of_shampoo__2_1",
+          "white_place_box_1_top_side"
+        ],
+        "value": false
+      }
+    ],
+    "validation_basis": "physical prescribed support, finite state, unchanged safety/goal and speed gate; original On-site predicate values reported separately"
+  },
+  "initialization_helper_sha256": "955b9dcb2ab23e3185699eb04a2c12714600b32dbf692a895ab9bf2fb2ae9b46",
+  "reason": "goal",
+  "failure_stage": null,
+  "additional_obstacle_contact": false,
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null,
+  "level": 2,
+  "official_task_ref": "obstacle_avoidance_L2:1",
+  "init_mode": "official_saved_state",
+  "noise_seed": 2026122004,
+  "initial_state_sha256": "1a8b3287f503a0102e47561a567fff20679a01e60f275997cc8977478863bf99",
+  "noise": {
+    "official_type": "gaussian",
+    "severity": 7
+  },
+  "additional_random_obstacles": false,
+  "external_l2_harness_sha256": "cfbd3b96a721682cf439970c8d01b3ec7d8d42ec4b0ecf7e265e8af2e5ba2c9e",
+  "max_policy_steps": 600,
+  "first_violation_geometry": null
+}

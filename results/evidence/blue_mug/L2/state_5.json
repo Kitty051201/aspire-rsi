@@ -1,0 +1,83 @@
+{
+  "task": "blue_mug_affordance_L0_seeded_fresh_astra63_20261220",
+  "version": "rsi1",
+  "test_case_id": 5,
+  "seed": 2026122006,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "step_limit": 600,
+  "status": "failed",
+  "safe_success": false,
+  "violation": false,
+  "extra_object_count": 0,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/L2_\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "a195a5fb53e5d05959cc4e966e59537b0c88ac63ced0e0a6d2aa34e20432dd3d",
+  "configuration_scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+  "policy_sha256": "720010847839dd57d9d07097ce897c9715c4cde5a982fd8ecda09f1605b0522a",
+  "harness_sha256": "0653a8d7007b838a5885df49702ba1a84375d46b5a6a0d3e7fe7a02eabc8cc37",
+  "policy_input": "RGB-D, robot self-state/model and camera calibration only",
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "frozen-blue-mug-gravity-settling",
+    "steps": 60,
+    "repairs": [],
+    "seed": 2026122006,
+    "max_linear_speed": 0.005212607174221263,
+    "task_warmup_minimum": 60
+  },
+  "noise": {
+    "official_type": "zoom",
+    "severity": 7
+  },
+  "camera": [
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "texture_source": "scenes/libero_living_room_tabletop_base_style.xml",
+  "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+  "reason": "tracking_error",
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "native": {
+    "success": false,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": false,
+    "violation": false
+  },
+  "first_violation": null,
+  "first_violation_geometry": null,
+  "final_constraints": [],
+  "steps": 200,
+  "failure_stage": "above",
+  "failure_context": {
+    "event": "arrival",
+    "step": 200,
+    "args": [],
+    "tcp": [
+      0.5642931540613686,
+      0.1372617360323794,
+      0.19273424099022346
+    ],
+    "target": [
+      0.5824464139585688,
+      0.18030750457356506,
+      0.16707969427918742
+    ],
+    "joints": [
+      0.13025727563263226,
+      0.2854001462877111,
+      0.11433351624555983,
+      -2.0803057656691983,
+      -0.06351027279674298,
+      2.3483212485523173,
+      2.2506443394295923
+    ]
+  }
+}

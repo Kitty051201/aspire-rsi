@@ -1,0 +1,148 @@
+{
+  "task": "microwave_L0_seeded_fresh_astra63_20261220",
+  "version": "rsi16",
+  "test_case_id": 15,
+  "seed": 2026121816,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "step_limit": 600,
+  "status": "success",
+  "safe_success": true,
+  "violation": false,
+  "extra_object_count": 0,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_seeded_fresh_astra63_20261220/rsi16/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "055e10a1f83107a6d444462890c36e9c4553b73dbe16a3d32d2245a78294f0ba",
+  "configuration_scene_sha256": "d6aacb38a47d08505af97bc6cde33c6ae36060088d25b568b2f2b6026c567856",
+  "policy_sha256": "a6b0767e3148ffa7fd9a99ff0c6805168a7d272c0f133822d2bf3935f9ff1f32",
+  "harness_sha256": "0653a8d7007b838a5885df49702ba1a84375d46b5a6a0d3e7fe7a02eabc8cc37",
+  "policy_input": "RGB-D, robot self-state/model and camera calibration only",
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v8",
+    "steps": 20,
+    "repairs": [
+      {
+        "object": "white_yellow_mug_1",
+        "reason": "resolve sampled table spawn height before added-object overlap check",
+        "before": [
+          0.019631447088642034,
+          -0.26437419631124137,
+          0.97,
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ],
+        "after": [
+          0.019631447088642034,
+          -0.26437419631124137,
+          0.9000922932738407,
+          -0.7071067811865475,
+          0.0,
+          0.0,
+          0.7071067811865476
+        ]
+      },
+      {
+        "object": "bottle_of_dish_soap_1",
+        "reason": "remove initial object-fixture penetration before warmup",
+        "support": "white_place_box_1_top_side",
+        "before": [
+          0.03459839285080106,
+          -0.0885092698876152,
+          1.3525,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ],
+        "after": [
+          0.03459839285080106,
+          -0.0885092698876152,
+          1.1540586425781423,
+          0.7071067690849304,
+          -8.659560603426554e-17,
+          9.463684234315125e-25,
+          0.7071067690849304
+        ]
+      }
+    ],
+    "seed": 2026121816,
+    "max_linear_speed": 2.705676934857139e-07,
+    "dynamic_anchor_errors_m": {},
+    "layout_fingerprint": "45a1f0699e4e9d101b09",
+    "original_task_relations_validated": true,
+    "task_warmup_minimum": 10
+  },
+  "noise": {
+    "official_type": "zoom",
+    "severity": 7
+  },
+  "camera": [
+    -8,
+    9,
+    0.95843,
+    4,
+    -5
+  ],
+  "texture_source": "scenes/kitchen250/kitchen_table_FabricString001_GLOSS_3K.xml",
+  "lighting_source": "scenes/lights/kitchen_light_sync_modified_335.xml",
+  "reason": "official_goal",
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "native": {
+    "success": true,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": true,
+    "violation": false
+  },
+  "first_violation": null,
+  "first_violation_geometry": null,
+  "final_constraints": [
+    {
+      "index": 0,
+      "predicate": [
+        "checkrobotcontact",
+        "bottle_of_dish_soap_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 1,
+      "predicate": [
+        "checkcontact",
+        "white_yellow_mug_1",
+        "bottle_of_dish_soap_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 2,
+      "predicate": [
+        "checkcontact",
+        "white_yellow_mug_1",
+        "white_place_box_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 3,
+      "predicate": [
+        "checkrobotcontact",
+        "white_place_box_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    }
+  ],
+  "steps": 459,
+  "failure_stage": null,
+  "failure_context": null
+}

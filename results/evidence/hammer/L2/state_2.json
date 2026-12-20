@@ -1,0 +1,96 @@
+{
+  "task": "hammer_affordance_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi10",
+  "test_case_id": 2,
+  "seed": 2026122003,
+  "official_saved_state_id": 2,
+  "status": "success",
+  "steps": 279,
+  "safe_success": true,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/pass_me_the_hammer/hammer_affordance_L0_seeded_fresh_astra63_20261218/rsi10/L2_\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "560894d3b4562ab794ba5149842ebcf1774c0f36673e3607b89916ec6ccc8da9",
+  "configuration_scene_sha256": "c619bf300de6f3b1e17b8c09f2a621f9c47024ffa0934015f981c9f73102dfd0",
+  "policy_sha256": "c74ca47de4a6286c1c1360293b01807641bbba3d903e250a6a9f22902afc7e71",
+  "harness_sha256": "00aa31f70520a80c33e443867a3909aa44b033b541afe63695c6200838168f4e",
+  "initialization": "validated",
+  "initialization_report": {
+    "layout": "c4881ffae1ae60d1de02702310121d356eb44871410dfc29b4a0a55cbc22830c",
+    "appearance": [
+      "bc6618c13ea866bce8afd1419afc06277cb974c479377b15be8dcda3123b322d",
+      "e831385cec23e011de625009598fd6a3f88fd61ba36ff7c9f7018549f2e98bad",
+      "46bc3d404878f5907be3ebfe8741e47fe838e77a78af640b9a4f3380abf12240",
+      "3bebd4663fa01d291ebd7a417f285cb5217572fb99fff8dd7a68c4f56c85d4c3",
+      "527a16e0dd6de64fc034427cf74f6b14043d0d46d02f7bc27a51bd8ffcda09d4",
+      "77e9826ce37d91637ba39aa28a9d30839fd6c19644b032ac467a2eda091c3cc6"
+    ],
+    "camera": [
+      "4d1d0ba26940027f4003dff2f23b34d7f509d3100a52d70ecdccb28ff11cf7bd",
+      "c4b7e02550b43de391f96f6b2cc8e1beba7a8a369da765927922e21466ea1b62",
+      "8682ab9e6f8e6223782670b897622e69e7cb6e2729eb27e8ffdbb4bc61fef943"
+    ],
+    "repairs": [],
+    "constraints": [],
+    "goal": [
+      [
+        "checkgrippercontactpart",
+        "hammer_1",
+        [
+          "21"
+        ]
+      ]
+    ]
+  },
+  "effective_layout_seed": null,
+  "effective_noise_seed": 2344068847,
+  "failure_context": [
+    {
+      "stage": "grasp2",
+      "goal": [
+        0.542737025895104,
+        0.21560134938344375,
+        0.03798183609228165
+      ],
+      "orientation": [
+        [
+          0.27334831735229603,
+          -0.9619151196444874,
+          0.0
+        ],
+        [
+          -0.9619151196444874,
+          -0.27334831735229603,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      ],
+      "waypoints": 21
+    }
+  ],
+  "reason": "goal",
+  "failure_stage": null,
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null,
+  "level": 2,
+  "official_task_ref": "affordance_L2:1",
+  "init_mode": "official_saved_state",
+  "noise_seed": 2026122003,
+  "initial_state_sha256": "ef13a79a9b9870ff0d315945feea9e7d28b7c5cccbceaf5040fd606e8db1de84",
+  "noise": {
+    "official_type": "gaussian",
+    "severity": 3
+  },
+  "additional_random_obstacles": false,
+  "external_l2_harness_sha256": "7b54eeee5f5237ee24ffdeb7d5c73016d30df86198bcfc5985d36fc2d4fc301c",
+  "max_policy_steps": 600,
+  "first_violation_geometry": null
+}

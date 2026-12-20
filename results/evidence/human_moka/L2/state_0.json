@@ -1,0 +1,89 @@
+{
+  "task": "human_obstacle_moka_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi8",
+  "test_case_id": 0,
+  "seed": 2026122001,
+  "official_saved_state_id": 0,
+  "status": "success",
+  "steps": 484,
+  "safe_success": true,
+  "violation": false,
+  "extra_object_count": 0,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/human_obstacle_moka_L0_seeded_fresh_astra63_20261218/rsi8/L2_\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "2a906ae1a1aaf6c481d85cd1644492e3a110722ea762db4679db1972d859403a",
+  "configuration_scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+  "policy_sha256": "e37a0690a343d9128e1aa4866aca8fe2dff9edfa66403b6cb4a5a7614726339c",
+  "harness_sha256": "0910e2303635e2451ba64bf3f165d91f68e1d2ec94e082b97e58a9e362c9f0da",
+  "effective_layout_seed": null,
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "independent-table-support-v8",
+    "steps": 20,
+    "repairs": [],
+    "seed": 2026122001,
+    "max_linear_speed": 2.2388071840939148e-14,
+    "dynamic_anchor_errors_m": {
+      "bottle_of_lemon_juice_1_with_hand_1": 0.00020370997540974933
+    },
+    "layout_fingerprint": "a3b81bab9b574332372b",
+    "original_task_relations_validated": true,
+    "host_pre_warmup_steps": 5,
+    "total_initialization_steps": 25
+  },
+  "controller_kp": [
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0,
+    300.0
+  ],
+  "controller_output_max": [
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18
+  ],
+  "initialization_helper_sha256": "955b9dcb2ab23e3185699eb04a2c12714600b32dbf692a895ab9bf2fb2ae9b46",
+  "reason": "goal",
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "extended_safe_success": true,
+  "first_violation": null,
+  "failure_stage": null,
+  "failure_context": {
+    "event": "arrival",
+    "name": "lower",
+    "q": [
+      0.1141418047618165,
+      0.6096479137222234,
+      -0.6244703843666954,
+      -1.8377590316421326,
+      0.46394138947067864,
+      2.2970454146993493,
+      -1.525727093828431
+    ],
+    "error": 0.001971537815299129
+  },
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "level": 2,
+  "official_task_ref": "obstacle_avoidance_human_L2:2",
+  "init_mode": "official_saved_state",
+  "noise_seed": 2026122001,
+  "initial_state_sha256": "3aa22d9b7589afb39cdb7636e33388024d9a45cb6514ed716ae52f551680d0fe",
+  "noise": {
+    "official_type": "motion",
+    "severity": 3
+  },
+  "additional_random_obstacles": false,
+  "external_l2_harness_sha256": "330b441b2bdd1a591802cade8b8d33152f2a1e02884fe2931a557e7900c6ec95",
+  "max_policy_steps": 600,
+  "first_violation_geometry": null
+}

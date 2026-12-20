@@ -1,0 +1,57 @@
+{
+  "task": "bowl_handover_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi2",
+  "test_case_id": 17,
+  "seed": 2026121818,
+  "official_saved_state_id": null,
+  "status": "failed",
+  "steps": 100,
+  "safe_success": false,
+  "violation": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/manifest.json",
+  "configuration_bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+  "configuration_scene_sha256": "16997ed262cf7ee52c1a5ba523f7b4847ee781492e2c3cc4c5354c424a0c76f8",
+  "policy_sha256": "707f828cce713bb9e2eba775a9f38d169625dc6f07472dad30a32091d0734d40",
+  "harness_sha256": "7af3b71a8e2e82bf0e781b696902a52c6e2ea9884f32d835d24e93ff1b8f39de",
+  "effective_layout_seed": 2026121818,
+  "effective_noise_seed_recipe": "frozen host SeedSequence(seed,3,camera_index,control_step)",
+  "initialization": "validated",
+  "warmup_steps": 20,
+  "initial_fingerprint": {
+    "layout": "ad4a79b9d6c662c12b34",
+    "light": "9d908ecfb6b256def8b4",
+    "texture": "e6b83ab87f91df044c5b",
+    "agentview": [
+      "268afd5e91c3d862ad4f",
+      "020d1e427a316f8c8ab5",
+      "f3487f114afc3f9e2712",
+      "b4b7b3680171e28cb009"
+    ],
+    "robot0_eye_in_hand": [
+      "20172c0980c39ffaeac8",
+      "86943a0c9f4b43a44f3e",
+      "f77880b4e248ad20ba33",
+      "2e83813cdd9b275bc79e"
+    ]
+  },
+  "initialization_report": {
+    "version": "independent-table-support-v2",
+    "steps": 20,
+    "repairs": [],
+    "seed": 2026121818,
+    "max_linear_speed": 5.621340562444877e-11,
+    "layout_fingerprint": "ad4a79b9d6c662c12b34",
+    "original_task_relations_validated": true
+  },
+  "initialization_helper_sha256": "1e3373620812944db1a4bfd227cf676c614f3fccf0360c3e5e3120fc5cbf0219",
+  "reason": "no lift",
+  "failure_stage": "lift",
+  "additional_obstacle_contact": false,
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "extended_safe_success": false,
+  "first_violation": null
+}

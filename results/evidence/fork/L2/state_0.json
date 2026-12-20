@@ -1,0 +1,62 @@
+{
+  "task": "fork_affordance_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi3",
+  "test_case_id": 0,
+  "seed": 2026122001,
+  "official_saved_state_id": 0,
+  "status": "failed",
+  "steps": 190,
+  "safe_success": false,
+  "violation": false,
+  "additional_obstacle_contact": false,
+  "extra_object_count": 0,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_fork_right_of_plate/fork_affordance_L0_seeded_fresh_astra63_20261218/rsi3/L2_\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "282941f97b918ca6adbaafd92dcc8278506b7270aedecd6301ec38e35361b96a",
+  "configuration_scene_sha256": "5e69f8568bedf4a71641fcb62285182d0f6dbe498ea18adad86a13706558033f",
+  "policy_sha256": "d2b7cd51957b86a6fb6df0ad5ef5dc2158789a828f3c25620bd74b1cf030e948",
+  "harness_sha256": "d2a569dfaa57591c2efbe59d04ea923ad18039d005751b5f4aecabb30b1736ee",
+  "harness_dependency_sha256": "00aa31f70520a80c33e443867a3909aa44b033b541afe63695c6200838168f4e",
+  "effective_layout_seed": null,
+  "initialization": "validated",
+  "initialization_report": {
+    "warmup": 10,
+    "repairs": [],
+    "support": true,
+    "drift": 3.2225519035299093e-06,
+    "layout": "8111fc567ba328afd3281a33778fd4dec24b39123903e414e2372a49ab482b93",
+    "settled": "de432065f337a84500357acdac817c778fa4c5ec601d3a734fdd2b492c10bdea",
+    "texture": "ff67ec8ee11a13a62ddd2ff57c994f973b407f2c6129adc6f4f382fd11772561",
+    "lights": "a6db93bc24ada6f01945d2566d5cda3085c084c2fe0cf2259823aab7c355a3ce"
+  },
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "corrected_goal": false,
+  "corrected_violation": false,
+  "corrected_safe_success": false,
+  "scoring": "contactfix-v2 + strip trailing commas from part tokens; original goal unmodified",
+  "reason": "tracking",
+  "extended_safe_success": false,
+  "first_violation": null,
+  "failure_stage": "above",
+  "failure_context": {
+    "goal": [
+      0.5690675203910789,
+      -0.299942500921794,
+      0.056999999999999995
+    ]
+  },
+  "level": 2,
+  "official_task_ref": "affordance_L2:2",
+  "init_mode": "official_saved_state",
+  "noise_seed": 2026122001,
+  "initial_state_sha256": "f3b6707c526ef8bbc85e984def18b5a57af5281157bb751398196de7c08d34d9",
+  "noise": {
+    "official_type": "motion",
+    "severity": 3
+  },
+  "additional_random_obstacles": false,
+  "external_l2_harness_sha256": "330b441b2bdd1a591802cade8b8d33152f2a1e02884fe2931a557e7900c6ec95",
+  "max_policy_steps": 600,
+  "first_violation_geometry": null
+}

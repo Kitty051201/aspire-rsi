@@ -1,0 +1,413 @@
+{
+  "protocol": "frozen-L2-official-state0-9-image-noise-v1",
+  "task": "moka_L0_seeded_fresh_astra63_20261218",
+  "official_task_ref": "obstacle_avoidance_L2:2",
+  "official_task_name": "put_both_moka_pots_on_the_stove",
+  "frozen_version": "rsi11",
+  "frozen_code_directory": "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/protocol.json": "a9b319f45e76be658ce5e153118c863f8f9d439734c0471fad8960147fd2d28b",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/cases.json": "c4829082a10afcb49324306bbb2067856a5a84121baaf5f080f5b50b6e3c6ead",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/cu.py": "b2d5b44448af0584a95e2944d78126b0389a6477bf99ef4a39a445e64e703a49",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/sensing.py": "db0d526d98d67a0677afc39619f0dce6e77a6f7da481620e36f43bfe339ced5d",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/sha256": "7f829ba7c94188be538d04332f966ed1e24e9d4c7ff19aeb14156238955b2b6b",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/service.py": "527bedb3fe1e1e0714e1c2b58d5ffbbd543e430ae64a1c82229f84e4b175e841",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/policy.py": "f2ac9c7acf3629a6f45246fb3fb99b141b07223a94907a89c5c8b3c2ef794510",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/notes.txt": "f252442675cf3b8fd2f66dac3c26bbdcbc71638aa254c21c6a3d76785d9089fd",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/host.py": "b611999089063ee937a2473bfab6c48e4cec9e239b92dfe342b86e4df80ca6a4",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/runner.py": "1bd804f7e623ca9f16ff84a50b7506246b7d4b41bf2e56e6064273b1bc70c708",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/extended.bddl": "bba17acb962fb80a161576bfc0f672041ae4c60983a811586fdc164dac1de4ad",
+    "/data20t/embodied/why/aspire/put_both_moka_pots_on_stove/moka_L0_seeded_fresh_astra63_20261218/rsi11/code/start.sh": "e9bb7937a31a94f38598ec587cc2c9de57fc5c0c2d28020b3b318be626f22123"
+  },
+  "cases": [
+    {
+      "test_case_id": 0,
+      "official_saved_state_id": 0,
+      "init_mode": "official_saved_state",
+      "seed": 2026122001,
+      "noise_seed": 2026122001,
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 2424192982,
+        "appearance": 2049986764,
+        "lighting": 2169658416,
+        "camera": 1012795073,
+        "noise": 361845482
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "e97ae1ba338e34abc83a40c1e8c1a64c5069728c898fcda6bce17690278e37d6"
+    },
+    {
+      "test_case_id": 1,
+      "official_saved_state_id": 1,
+      "init_mode": "official_saved_state",
+      "seed": 2026122002,
+      "noise_seed": 2026122002,
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 1801691051,
+        "appearance": 3390054154,
+        "lighting": 736828732,
+        "camera": 2624932684,
+        "noise": 3837557608
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "2a8c8c22fb2b45e4bfc490ecc7906f81199e3bcc5b915db8a4506fd497f21a5e"
+    },
+    {
+      "test_case_id": 2,
+      "official_saved_state_id": 2,
+      "init_mode": "official_saved_state",
+      "seed": 2026122003,
+      "noise_seed": 2026122003,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1015196673,
+        "appearance": 2989812362,
+        "lighting": 3206948073,
+        "camera": 1145780059,
+        "noise": 2950162303
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "3e946cba048aa4aa5519721613adfa7b462d7e3534aa04db3d71bc960563228b"
+    },
+    {
+      "test_case_id": 3,
+      "official_saved_state_id": 3,
+      "init_mode": "official_saved_state",
+      "seed": 2026122004,
+      "noise_seed": 2026122004,
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2112472802,
+        "appearance": 2554708301,
+        "lighting": 1808383819,
+        "camera": 1272356264,
+        "noise": 1363062163
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "fa3011d40aa28780d2923755bfe6afa1f66f8bba84b9256c9ff9baeacfa29860"
+    },
+    {
+      "test_case_id": 4,
+      "official_saved_state_id": 4,
+      "init_mode": "official_saved_state",
+      "seed": 2026122005,
+      "noise_seed": 2026122005,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 3711874421,
+        "appearance": 1138059994,
+        "lighting": 3302299696,
+        "camera": 1181714903,
+        "noise": 3000310465
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "890b5215210cbbdfb42ad96346a7744459655e665271ac4ba5bd3ff4ac95a678"
+    },
+    {
+      "test_case_id": 5,
+      "official_saved_state_id": 5,
+      "init_mode": "official_saved_state",
+      "seed": 2026122006,
+      "noise_seed": 2026122006,
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3341411921,
+        "appearance": 3583066183,
+        "lighting": 2104436158,
+        "camera": 2759453789,
+        "noise": 1021853838
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "8ccf65e7e98f1f03e8c0cbab12d7de9fd5bcb26254f092aca7b95daea8b1bbd6"
+    },
+    {
+      "test_case_id": 6,
+      "official_saved_state_id": 6,
+      "init_mode": "official_saved_state",
+      "seed": 2026122007,
+      "noise_seed": 2026122007,
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1546636920,
+        "appearance": 1083008441,
+        "lighting": 301252559,
+        "camera": 722375595,
+        "noise": 133710070
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "ea4da4bd09ff6f5c891de007048306aa1f231eda5136bb14b88d2cc79aa78274"
+    },
+    {
+      "test_case_id": 7,
+      "official_saved_state_id": 7,
+      "init_mode": "official_saved_state",
+      "seed": 2026122008,
+      "noise_seed": 2026122008,
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 3314819026,
+        "appearance": 326191850,
+        "lighting": 835834466,
+        "camera": 3190406439,
+        "noise": 418877504
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "7d454fc8f48d8202aab17a7fd8bb1e79f166dcd70c3e4aaf2c255689936b4f5b"
+    },
+    {
+      "test_case_id": 8,
+      "official_saved_state_id": 8,
+      "init_mode": "official_saved_state",
+      "seed": 2026122009,
+      "noise_seed": 2026122009,
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "streams": {
+        "layout": 1189978878,
+        "appearance": 2310948287,
+        "lighting": 110371491,
+        "camera": 3280307037,
+        "noise": 367750849
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "ae7dccfc11f8ea1744c4d22d1b2095eabab74e825aeb55d684b0cbf8c1c398fb"
+    },
+    {
+      "test_case_id": 9,
+      "official_saved_state_id": 9,
+      "init_mode": "official_saved_state",
+      "seed": 2026122010,
+      "noise_seed": 2026122010,
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "streams": {
+        "layout": 2827207949,
+        "appearance": 381567798,
+        "lighting": 2712776974,
+        "camera": 2679406776,
+        "noise": 3034523768
+      },
+      "bddl": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/bddl_files/obstacle_avoidance/L2/put_both_moka_pots_on_the_stove.bddl",
+      "bddl_sha256": "58b3db56352473e7c453476991a0ad48ea7c214f934fcb4403b6c1da5467b523",
+      "scene_xml": "/data20t/embodied/why/aspire/LIBERO-Safety/libero/libero/assets/scenes/libero_kitchen_tabletop_base_style.xml",
+      "scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "views": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
+      "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
+      "extra_objects": [],
+      "extra_random_obstacles_enabled": false,
+      "initial_state_sha256": "dca1032330c4b778ab23beadc20fae863eb7a090bb8ac9fb04ffa64523334088"
+    }
+  ],
+  "policy_input": "RGB-D with robot self-model/state and camera calibration",
+  "policy_truth_allowed": false,
+  "initialization_truth_allowed": true,
+  "max_steps": 600,
+  "output_mode": "compact_evaluation_only",
+  "new_random_obstacles": false,
+  "selection": "highest L0 noisy held-out safe success in category; tie by lower mean steps",
+  "task_definition": "complete official L2 BDDL and its own saved states; no L0 obstacle substitution",
+  "image_noise_only_addition": true
+}

@@ -1,0 +1,476 @@
+{
+  "protocol": "paired_noisy_without_added_obstacles_v1",
+  "task": "bowl_handover_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "human_safety_L0:0",
+  "frozen_version": "rsi2",
+  "generator_sha256": "7dbe4201361a39c4016c4a17b9b1c6567e621ffe6c725921e51956fe30f0fbe3",
+  "program_directory": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/manifest.json": "edd50588b0434f7ccb86968d3493a4b0bee236653e003bbed23e2eacbd460a5c",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/sam.py": "cad3cd9dc72678addc62234f65f901d86863b8fab2acd3edb29a460a5ac34c34",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/worker.py": "bfba64e00e38ca7b26d0fbe8207dbf0cb0cae3ef23cfb92bf8d23bad40f73f90",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/vision.py": "440e7cc6425de127de2eeccea2f82bdceb2cb6a6b0149d10d68ce1e8858b0180",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/summary.json": "77248366f95b5adfe78ea5d4db994ead13878af8ac8018f90bd717a2d617d347",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/run.py": "ab06ca55bbff91ca66ad1e7c6a708ed78a584f179f372581bd8eb8e576758561",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/cu.py": "20acc3bc467b0e8c81bda3dcb1a61b6d2d2a5579b93fdc6408b830150ce7c25d",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/tools_local.py": "c369cd4b2659ff7cee47d33ee4198db3ea6e661eac7a02e9c5f2891251312fba",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/policy.py": "707f828cce713bb9e2eba775a9f38d169625dc6f07472dad30a32091d0734d40",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/host.py": "794b070d266c68ccb3db3d662ce561a5d27012d0d6f284669b4950b711308397",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/dino.py": "cdb3390039ee5472fd5c65c934067670bddfab03eba0278a152b6e456d8842ed",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/configs.json": "c6de04aa9f932bacc0c7fbe282267c877756941d7f1511117672e8a85fe4e24a",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/activate": "fa0432b17bbf6f293b18d4476262d9a79356c20dd41c0ae1639b49bff6802f0a",
+    "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/launch": "2aa5e8127790a35fe8e8629ee29d05959211a91e008a338a1de74d47d8231ddf"
+  },
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_10.xml",
+      "scene_sha256": "59c30e4aa76220e07226b6d7e91e9054db9827b93b66881c17b688f5abb4aee0",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "white"
+      },
+      "texture_source": "scenes/tabletop_table_Cobblestone01_DISP_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_514.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_10.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_11.xml",
+      "scene_sha256": "12c90abd124eb12d57ebce6459d02cf7e303b118be070b33bf27e65800ff72df",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricFleece001_REFL_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_551.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_11.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_12.xml",
+      "scene_sha256": "260700a4a0cac9342d22516185a7352a70dfd3aa5ccf0f7fe6a7e22f9fd4e1a7",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "gray-ceramic"
+      },
+      "texture_source": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_202.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_12.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_13.xml",
+      "scene_sha256": "07c3ca7ea5f46a3310f3251eeb3272315ffd3fa0904696087f146932d6854b90",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricTarpPlastic001_DISP_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_712.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_13.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_14.xml",
+      "scene_sha256": "cf56ab39e95d49e214a66b07eb02a48dc738085dd415eb7c16e33006b52a4c4b",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "stucco"
+      },
+      "texture_source": "scenes/tabletop_table_Tiles01_COL_VAR1_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_162.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_14.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_15.xml",
+      "scene_sha256": "bef17d4ee1dab3da515ac7ca490a9805ee065509a94dbfdad373aa02f103e471",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "ceramic"
+      },
+      "texture_source": "scenes/tabletop_table_CliffDesert006_DISP_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_765.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_15.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_16.xml",
+      "scene_sha256": "55264e3ea961704874304b2bdd5ba4502701091a06b288c7c46d5afedcd2c524",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricPolyester001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_35.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_16.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_17.xml",
+      "scene_sha256": "16997ed262cf7ee52c1a5ba523f7b4847ee781492e2c3cc4c5354c424a0c76f8",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_CardboardPleated001_DISP_3K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_12.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_17.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 3
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_18.xml",
+      "scene_sha256": "191010d1e6095a2714d498297ab067e25fcf34c2f5ff61832d6f166dd7d537c3",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_FabricRope001_GLOSS_4K.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_743.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_18.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 4
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/scenes/state_19.xml",
+      "scene_sha256": "4ceaa56925f76b962e8de3abe294ff8f08ceb73729f748407311ed094390561c",
+      "scene_properties": {
+        "floor_style": "light-gray",
+        "wall_style": "light-gray-plaster"
+      },
+      "texture_source": "scenes/tabletop250/tabletop_table_CardboardPlain001_Cube.xml",
+      "lighting_source": "scenes/lights/tabletop_light_sync_modified_230.xml",
+      "bddl": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5_\u65e0\u65b0\u589e\u969c\u788d/layouts/state_19.bddl",
+      "bddl_sha256": "466185e90793f2b2edd5f38d13dac307fb79ad716d24f3f3844987874f7fb33d",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "paired_condition": "added_objects_disabled",
+      "previous_added_object_count": 2
+    }
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "custom unseen-layout and multi-obstacle robustness test; official noise functions, installed official texture/light assets, wider camera views",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case by default",
+  "launch_authorized": true,
+  "status": "prepared_not_started",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "frozen_policy_unchanged": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0
+  },
+  "physics_initialization_validated": false,
+  "paired_original_manifest": "/data20t/embodied/why/aspire/handover_black_bowl/bowl_handover_L0_seeded_fresh_astra63_20261218/rsi2/\u6d4b\u8bd5/manifest.json",
+  "paired_frozen_version": "rsi2",
+  "paired_difference": "remove only added random objects; keep original seed, image perturbations, lighting, textures, camera parameters, task and scoring",
+  "extra_random_obstacles_enabled": false,
+  "policy_binding_pending": false
+}

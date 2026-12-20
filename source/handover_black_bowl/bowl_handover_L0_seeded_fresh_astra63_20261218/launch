@@ -1,0 +1,26 @@
+#!/bin/bash
+set -eu
+source ./activate
+export PYTHONDONTWRITEBYTECODE=1
+exec 9>sim.lock
+flock -n 9 || exit 1
+v=$1;shift
+[[ $v =~ ^(baseline|rsi([1-9]|1[0-9]|20))$ ]] || exit 2
+left=$(( $(date -u -d 2026-12-19T00:41:07Z +%s)-$(date +%s) ))
+((left>0)) || exit 3
+if [ ! -d "$v" ]; then
+ mkdir "$v"
+ cp draft/{run,policy,vision,cu,dino,sam,host,worker,tools_local}.py draft/notes.txt "$v/"
+ python - "$v" <<'PY'
+import sys,hashlib,json,os,subprocess,importlib.metadata as m
+from pathlib import Path
+v=Path(sys.argv[1])
+h=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+def git(p):return subprocess.getoutput('git -C '+p+' rev-parse HEAD')
+a=os.environ['ASPIRE_REPO']
+obj=dict(files={str(p):h(p) for p in [*v.glob('*.py'),Path('configs.json'),Path('activate'),Path('launch'),Path(os.environ['SAFETY_ROOT'])/'safety_bridge.py']},official=git(os.environ['SAFETY_REPO']),aspire=git(a),cu=git(a+'/third_party/curobo'),sam=os.environ['CAP_HARNESS_SAM3_CHECKPOINT'],dino='IDEA-Research/grounding-dino-tiny a2bb814dd30d776dcf7e30523b00659f4f141c71',control='OSC_POSE 20 Hz, 600 steps',deps={k:m.version(k) for k in ['numpy','scipy','mujoco','imageio-ffmpeg']},random='model and planner seed 17; GPU kernels may differ; Python hash 0',filter='Float32 0.025-2m, flying .35, bilateral 3/1/.004; robot .018; ASPIRE Scene voxel mesh .008',scoring=json.load(open('contact_check.json')))
+(v/'manifest.json').write_text(json.dumps(obj,indent=2))
+PY
+ chmod a-w "$v"/*.py "$v"/manifest.json
+fi
+exec timeout --kill-after=3 "$left" python -u "$v"/run.py "$@"

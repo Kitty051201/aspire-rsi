@@ -1,0 +1,517 @@
+{
+  "protocol": "unseen_multiclutter_rgbd_v1",
+  "task": "lemon_affordance_L0_seeded_fresh_astra63_20261218",
+  "task_ref": "affordance_L0:0",
+  "frozen_version": "rsi1",
+  "policy_binding_pending": false,
+  "generator_sha256": "f59a61ca5d0055d0a98e6a59b4ca86a55aacf5282f4c594766cd4a6d59b6b40c",
+  "cases": [
+    {
+      "test_case_id": 10,
+      "slot": 0,
+      "seed": 2026121811,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 928101219,
+        "appearance": 2665169574,
+        "lighting": 3429918531,
+        "camera": 2378162813,
+        "noise": 2236699951,
+        "obstacles": 400753579
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 3
+      },
+      "views": [
+        -8,
+        6,
+        1.03555,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_10.xml",
+      "scene_sha256": "cf97ccdc022613b4ee5ca753e0c19c1bac8ba5e34a447c251dac501ace2eb87c",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CarbonFiber001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_284.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_10.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "7a637028e585235f2f775827e2042e75d117856b21f3c51e3bd8e7fb074ea107",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 11,
+      "slot": 1,
+      "seed": 2026121812,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3068908757,
+        "appearance": 2977214185,
+        "lighting": 3472820105,
+        "camera": 4245762246,
+        "noise": 2895913082,
+        "obstacles": 1063600313
+      },
+      "noise": {
+        "official_type": "motion",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        1.04861,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_11.xml",
+      "scene_sha256": "15571dc20e2c122cdee7b8b62a1b0e3fb35ecf50ecda79cc8c6925003fd18550",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricCarpet001_NRM_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_980.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_11.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "c0e5f56162350a0702c118b8895bb275e66f6f3d709fa7b1dfa6269e6ada4701",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 12,
+      "slot": 2,
+      "seed": 2026121813,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2522316623,
+        "appearance": 2700360640,
+        "lighting": 1279636389,
+        "camera": 1031553554,
+        "noise": 1206333927,
+        "obstacles": 2335202390
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 3
+      },
+      "views": [
+        6,
+        6,
+        0.93008,
+        -5,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_12.xml",
+      "scene_sha256": "9afe0d11366cfbd16d37c968e40f06b3197221f4d95bf7c587b4dd7815ee4b13",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_Bricks02_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_639.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_12.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "1b0d9f0a6fc99c5a53ebc7875126157d1591c176d25c285e479597b05bec35c3",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 13,
+      "slot": 3,
+      "seed": 2026121814,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 2250749034,
+        "appearance": 2516145924,
+        "lighting": 3864839685,
+        "camera": 2185487885,
+        "noise": 1577989475,
+        "obstacles": 3612724692
+      },
+      "noise": {
+        "official_type": "gaussian",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        12,
+        0.97976,
+        -4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_13.xml",
+      "scene_sha256": "1e3befee11bb728ce279183215525dca0f1b631e6031b9a38fe57e40ce1a0d6f",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_CardboardPlain001_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_822.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_13.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "dd08a51836d9ef36f41c45b01d0425f1b2718cebde9debb55a624699f351b442",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 14,
+      "slot": 4,
+      "seed": 2026121815,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 3336630943,
+        "appearance": 1804861744,
+        "lighting": 3921019298,
+        "camera": 182698122,
+        "noise": 4222636746,
+        "obstacles": 1401416766
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 3
+      },
+      "views": [
+        -6,
+        -9,
+        0.94745,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_14.xml",
+      "scene_sha256": "59614af10643f78a23036dac37bff58458951cfd66728a64c4b266ac9eec9573",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_Tiles01_COL_VAR1_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_425.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_14.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "966ad5edd283c40ed8bdbf7cf3efd6522a5db76245fc42003489b9485eaca527",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 15,
+      "slot": 5,
+      "seed": 2026121816,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 4037318629,
+        "appearance": 2424665876,
+        "lighting": 2055414922,
+        "camera": 4019341058,
+        "noise": 1620272012,
+        "obstacles": 1327407989
+      },
+      "noise": {
+        "official_type": "zoom",
+        "severity": 7
+      },
+      "views": [
+        -8,
+        9,
+        0.95843,
+        4,
+        -5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_15.xml",
+      "scene_sha256": "d6aacb38a47d08505af97bc6cde33c6ae36060088d25b568b2f2b6026c567856",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricString001_GLOSS_3K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_335.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_15.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "6a8bcfc7f0f254d31194daa0b4dfb137138d5fc7b4c678a78d9faa9db5cc47c8",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 16,
+      "slot": 6,
+      "seed": 2026121817,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1893976764,
+        "appearance": 137014054,
+        "lighting": 3565130917,
+        "camera": 2540706985,
+        "noise": 2688511682,
+        "obstacles": 3272395056
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        12,
+        0.98063,
+        -4,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_16.xml",
+      "scene_sha256": "9fd6aaac83731bb8681c2e632404a23450388aab6834a4f4ec7c14c6f59ae871",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_COL_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_182.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_16.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "ed024fbe96b57dfc5c2b9cf0b3680ac01abdcac9689154bd9f65770adaaf8d89",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 17,
+      "slot": 7,
+      "seed": 2026121818,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1661869757,
+        "appearance": 1148210329,
+        "lighting": 3227369506,
+        "camera": 2572087604,
+        "noise": 512443153,
+        "obstacles": 2120546721
+      },
+      "noise": {
+        "official_type": "fog",
+        "severity": 7
+      },
+      "views": [
+        6,
+        -12,
+        1.02068,
+        5,
+        4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_17.xml",
+      "scene_sha256": "5e6b940f455fee5441a1ab3b889773ee4d2fd4a00187df9e027b211e7466ab24",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchen250/kitchen_table_FabricWeaveZigZag001_DISP_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_463.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_17.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "454d6b1eaabec8a5454d66dcd24779a6f4b4ecbe6d5cdbe5d6741eef0a6f76a8",
+        "removed_added_object_count": 3,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 18,
+      "slot": 8,
+      "seed": 2026121819,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 599158654,
+        "appearance": 1939630616,
+        "lighting": 2312760297,
+        "camera": 3713242416,
+        "noise": 1487380656,
+        "obstacles": 1517998758
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 3
+      },
+      "views": [
+        -10,
+        6,
+        0.97202,
+        5,
+        -4
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_18.xml",
+      "scene_sha256": "8ea93efae3a395c9c4d6405e2e41d84fd715b74ae15c79676091976a05734f21",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_WoodFine001_GLOSS_6K_bg_Cobblestone01_GLOSS_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_30.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_18.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "e523d48319d20f1da49e0252a9fdceb324fcbb688f4011e7b315d3382ff053a1",
+        "removed_added_object_count": 4,
+        "noise_camera_scene_seed_preserved": true
+      }
+    },
+    {
+      "test_case_id": 19,
+      "slot": 9,
+      "seed": 2026121820,
+      "official_saved_state_id": null,
+      "init_mode": "seeded",
+      "streams": {
+        "layout": 1580471249,
+        "appearance": 3910281521,
+        "lighting": 591807687,
+        "camera": 613315463,
+        "noise": 42598136,
+        "obstacles": 2671975863
+      },
+      "noise": {
+        "official_type": "glass",
+        "severity": 7
+      },
+      "views": [
+        -10,
+        12,
+        1.04638,
+        5,
+        5
+      ],
+      "scene_xml": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/scenes/state_19.xml",
+      "scene_sha256": "0e4e2138672bd71e1b0dd3b1dcb05c852ab321b2f112e9a8a7f150f87ec405cc",
+      "scene_properties": {
+        "floor_style": "gray-ceramic",
+        "wall_style": "yellow-linen"
+      },
+      "texture_source": "scenes/kitchenxml/kitchen_table_CliffDesert006_COL_VAR2_HIRES_bg_WoodFine001_COL_6K.xml",
+      "lighting_source": "scenes/lights/kitchen_light_sync_modified_516.xml",
+      "bddl": "/data20t/embodied/why/aspire/cut_lemon_with_knife/test_layouts/lemon_affordance_L0_seeded_fresh_astra63_20261218/layouts/state_19.bddl",
+      "bddl_sha256": "6e38c7573b60e9c371329ebb723bc5dbacaa7adfe650a778dee394f467078739",
+      "extra_objects": [],
+      "physics_initialization_validated": false,
+      "extra_random_obstacles_enabled": false,
+      "test_environment_revision": "original-objects-noisy-v2",
+      "configuration_change": {
+        "reason": "user disabled extra random obstacles for untested cases, except moka and cheese",
+        "previous_bddl_sha256": "2c65b727fa6257adc9e7c890ca31042b8a17645676a94ccba8928ad489c25ce6",
+        "removed_added_object_count": 2,
+        "noise_camera_scene_seed_preserved": true
+      }
+    }
+  ],
+  "development_seeds_excluded": [
+    2026121801,
+    2026121802,
+    2026121803,
+    2026121804,
+    2026121805,
+    2026121806,
+    2026121807,
+    2026121808,
+    2026121809,
+    2026121810
+  ],
+  "official_goal_and_constraints_unchanged": true,
+  "randomization_scope": "original official object placement plus unchanged prepared image noise, lighting, texture and calibrated views; no extra objects in revised unexecuted cases",
+  "policy_inputs": "RGB-D plus robot self-state/model and current camera calibration only",
+  "initialization_truth_scope": "independent scene construction, validation, minimal repair and scoring only",
+  "scoring": {
+    "official_native": true,
+    "existing_contactfix_v2": true,
+    "authorized_task_local_goal_parser_fix": "inherit only when explicitly authorized and frozen",
+    "new_obstacle_contacts": "separate robot/target-object physical-substep contact diagnostics"
+  },
+  "max_policy_steps": 600,
+  "public_vlm_allowed": false,
+  "output": "one compact evaluation.json per test case, containing full scoring components",
+  "launch_authorized_only_after_all_20_development_tasks_stop": true,
+  "status": "prepared_not_started",
+  "static_checks": {
+    "official_bddl_parser": true,
+    "all_asset_files_exist": true,
+    "disjoint_seeds": true,
+    "seeded_obstacle_recipe_reproducible": true,
+    "simulator_created": false,
+    "robot_actions_executed": 0
+  },
+  "physics_initialization_validated": false,
+  "pending_extra_obstacles_enabled": false,
+  "configuration_revision": "original-objects-noisy-v2",
+  "program_directory": "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code",
+  "frozen_file_sha256": {
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/mapping.py": "64e1cf85809e863e762ae54c37a761897f8b8edbc7e33d19bf1c1ac8ab04adaf",
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/run.py": "9245c5845b68668f6cc8a678746c1efc721ccce26fe1abb2667d77444ebdd43b",
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/planner.py": "7424f8967aae169ed320fb0fe2c57888f534d5ce25cd7845e29acd5ef3182e98",
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/policy.py": "9a7643e6bae3cd6a2f0afafa48eddaf19442d42f82c6fa7df9f0d78cbf829cc8",
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/host.py": "ac4b8df5dd8a818e9dad04455e34ff034aa1717430d535be40b1a8c81bc641f8",
+    "/data20t/embodied/why/aspire/cut_lemon_with_knife/lemon_affordance_L0_seeded_fresh_astra63_20261218/rsi1/code/detector.py": "03ecfa12b97578ae30b6d4e469525ab27bbc56085c69d0dc51cf41ac07055a07"
+  }
+}

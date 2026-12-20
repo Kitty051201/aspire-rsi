@@ -1,0 +1,86 @@
+{
+  "task": "cheese_L0_seeded_fresh_astra63_20261218",
+  "version": "rsi6",
+  "test_case_id": 11,
+  "seed": 2026121812,
+  "official_saved_state_id": null,
+  "status": "failed",
+  "steps": 90,
+  "safe_success": false,
+  "violation": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/put_soup_and_cheese_in_basket/cheese_L0_seeded_fresh_astra63_20261218/rsi6/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "6e3a918c4eb8025b1910c3555573703a5943c90d107efe8b54d916a44c712e85",
+  "configuration_scene_sha256": "b0e7e1fc4f7a56afc6262dcf8a48995d0f8f0f65e2e5871a66e96d4ab506ed2e",
+  "frozen_policy_sha256": "410756ab7e0e19b95fa79ceabd8fe8c4fa01c1d4eea9ce99b856c67b0b97c80b",
+  "harness_sha256": "3ad791e02bde98fa84be2c46cb898dfcfa081413760c40c49b6ed61d8a7a63a0",
+  "effective_layout_seed": 2026121812,
+  "effective_noise_seed_recipe": "frozen protocol sha256((seed,camera,control_step))",
+  "initialization_report": {
+    "warmup": 5,
+    "settling_steps": 12,
+    "repairs": [
+      {
+        "predicate": [
+          "on",
+          "bottle_of_carrot_juice_1",
+          "white_place_box_1_top_side"
+        ],
+        "translation": [
+          -0.1064799496443885,
+          -0.05127915113565017,
+          0.09296719543285545
+        ],
+        "reason": "missing support",
+        "rule": "center on support site restoring pre-warmup sampled orientation"
+      }
+    ],
+    "support": true,
+    "goal_initial": false,
+    "initial_contact": false,
+    "layout": "7f029d8daadddfcba7da",
+    "placement_fingerprints": {
+      "alphabet_soup_1": "7fa94c29ec9099240e48",
+      "cream_cheese_1": "d3a24005c48c5dbca309",
+      "tomato_sauce_1": "ba6198f5492f4d6bba28",
+      "ketchup_1": "c005c2f7252b46322d84",
+      "basket_1": "cb73f12c3f7e908b23ec",
+      "bottle_of_carrot_juice_1": "69ce15b3a992a6d68ce8",
+      "unseen_obstacle_11_0": "46755bb2a16e2a017eee",
+      "unseen_obstacle_11_1": "bb128c34d82c2a7c5a55",
+      "unseen_obstacle_11_2": "17e54509df60fc1d8f5d"
+    },
+    "light": "9d908ecfb6b256def8b4",
+    "texture": "e748c441df2797c5d200",
+    "camera": [
+      "0b61a9cfe6cbd236e811",
+      "d704864f998446675270"
+    ],
+    "noise": [
+      "8eb7748a65c5975d060c",
+      "c15f4c3a0bf5426a9e0e"
+    ],
+    "speeds": {
+      "alphabet_soup_1": 0.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "basket_1": 0.0,
+      "bottle_of_carrot_juice_1": 0.02496,
+      "unseen_obstacle_11_0": 0.0,
+      "unseen_obstacle_11_1": 0.0,
+      "unseen_obstacle_11_2": 0.0
+    },
+    "valid": true
+  },
+  "initialization": "validated",
+  "reason": "hold_unconfirmed",
+  "failure_stage": "lift_soup",
+  "additional_obstacle_contact": false,
+  "first_additional_obstacle_contact": null,
+  "additional_contact_geometry_pairs": [],
+  "native_goal": false,
+  "native_violation": false,
+  "native_safe_success": false,
+  "extended_safe_success": false,
+  "first_violation": null
+}

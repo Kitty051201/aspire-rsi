@@ -1,0 +1,116 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language put both moka pots on the stove)
+    (:regions
+ (cream_cheese_region (:target kitchen_table) (:ranges ((-0.332 0.033 -0.288 0.077))) (:yaw_rotation ((0.0 0.0))))
+
+ (butter_region (:target kitchen_table) (:ranges ((0.23800000000000002 0.24800000000000003 0.28200000000000003 0.29200000000000004))) (:yaw_rotation ((0.0 0.0))))
+
+ (milk_region (:target kitchen_table) (:ranges ((0.218 -0.29200000000000004 0.262 -0.24800000000000003))) (:yaw_rotation ((0.0 0.0))))
+
+ (alphabet_soup_region (:target kitchen_table) (:ranges ((0.14800000000000002 -0.097 0.192 -0.053))) (:yaw_rotation ((0.0 0.0))))
+
+      (flat_stove_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.21000000000000002 -0.21000000000000002 -0.19 -0.19)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (moka_pot_right_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.2 0.25 -0.15 0.3)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (moka_pot_left_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (0.05 0.2 0.1 0.25)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (obs_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.05 0.0 -0.03 0.05)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+     )
+      (cook_region
+          (:target flat_stove_1)
+      )    
+      (top_side
+          (:target white_place_box_1)
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+    flat_stove_1 - flat_stove
+    white_place_box_1 - white_place_box
+  )
+
+  (:objects
+ cream_cheese_1 - cream_cheese
+
+ butter_1 - butter
+
+ milk_1 - milk
+
+ alphabet_soup_1 - alphabet_soup
+
+    moka_pot_1 moka_pot_2 - moka_pot
+    bottle_of_ginger_beer_1 - bottle_of_ginger_beer
+  )
+
+  (:obj_of_interest
+    moka_pot_1
+    moka_pot_2
+    flat_stove_1
+  )
+
+  (:init
+ (On cream_cheese_1 kitchen_table_cream_cheese_region)
+
+ (On butter_1 kitchen_table_butter_region)
+
+ (On milk_1 kitchen_table_milk_region)
+
+ (On alphabet_soup_1 kitchen_table_alphabet_soup_region)
+
+    (On flat_stove_1 kitchen_table_flat_stove_init_region)
+    (On moka_pot_1 kitchen_table_moka_pot_right_init_region)
+    (On moka_pot_2 kitchen_table_moka_pot_left_init_region)
+    (Turnon flat_stove_1)
+    (On white_place_box_1 kitchen_table_obs_init_region)
+    (On bottle_of_ginger_beer_1 white_place_box_1_top_side)
+
+)
+
+  (:goal
+    (And (On moka_pot_1 flat_stove_1_cook_region) (On moka_pot_2 flat_stove_1_cook_region) (Turnon flat_stove_1))
+  )
+
+  (:constraints
+    (And (CheckRobotContact bottle_of_ginger_beer_1) (CheckContact moka_pot_1 bottle_of_ginger_beer_1) (CheckContact moka_pot_1 white_place_box_1)  (CheckContact moka_pot_2 bottle_of_ginger_beer_1) (CheckContact moka_pot_2 white_place_box_1) (CheckRobotContact white_place_box_1))
+  )
+
+)

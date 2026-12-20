@@ -1,0 +1,60 @@
+{
+  "task": "blue_mug_affordance_L0_seeded_fresh_astra63_20261220",
+  "version": "rsi1",
+  "test_case_id": 16,
+  "seed": 2026121817,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "step_limit": 600,
+  "status": "success",
+  "safe_success": true,
+  "violation": false,
+  "extra_object_count": 0,
+  "additional_obstacle_contact": false,
+  "configuration_manifest": "/data20t/embodied/why/aspire/pour_blue_mug_into_bowl/blue_mug_affordance_L0_seeded_fresh_astra63_20261220/rsi1/\u6d4b\u8bd5/manifest.json",
+  "configuration_bddl_sha256": "5af73dd970c5307bc1ed90124f871afba2a191dc699e32c4d1f58764c215f1fd",
+  "configuration_scene_sha256": "7e8d4b5d8fde4f00c1ce8283e5d885a0936950816f2dc11404ce6fdd30434fdd",
+  "policy_sha256": "720010847839dd57d9d07097ce897c9715c4cde5a982fd8ecda09f1605b0522a",
+  "harness_sha256": "0653a8d7007b838a5885df49702ba1a84375d46b5a6a0d3e7fe7a02eabc8cc37",
+  "policy_input": "RGB-D, robot self-state/model and camera calibration only",
+  "initialization": "validated",
+  "initialization_report": {
+    "version": "frozen-blue-mug-gravity-settling",
+    "steps": 60,
+    "repairs": [],
+    "seed": 2026121817,
+    "max_linear_speed": 0.0036403245952493714,
+    "task_warmup_minimum": 60
+  },
+  "noise": {
+    "official_type": "fog",
+    "severity": 3
+  },
+  "camera": [
+    -10,
+    12,
+    0.98063,
+    -4,
+    4
+  ],
+  "texture_source": "scenes/livxml/liv_table_WoodFine001_NRM_6K_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+  "lighting_source": "scenes/lights/liv_light_sync_modified_647.xml",
+  "reason": "official_goal",
+  "native_goal": true,
+  "native_violation": false,
+  "native_safe_success": true,
+  "native": {
+    "success": true,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": true,
+    "violation": false
+  },
+  "first_violation": null,
+  "first_violation_geometry": null,
+  "final_constraints": [],
+  "steps": 122,
+  "failure_stage": null,
+  "failure_context": null
+}

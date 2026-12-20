@@ -1,0 +1,31 @@
+{
+  "version": "rsi2",
+  "current": null,
+  "seed": null,
+  "steps": 0,
+  "phase": "finished",
+  "success": {
+    "0": 182,
+    "1": 182,
+    "2": 182,
+    "3": 182,
+    "4": 182,
+    "5": 182,
+    "6": 182,
+    "7": 182,
+    "8": 182,
+    "9": 182
+  },
+  "failure": {},
+  "invalid": {},
+  "developer_stopped": {},
+  "untested": [],
+  "remaining_seconds": 49832,
+  "changes": "RSI1 7/10. Cases 5 and 7 misidentified stove as box and approached wrong bowl, 9 no SAM bowl despite DINO detection. Fuse above-plane RGB-D components with SAM and DINO overlaps; score planar box top and concavity of nearest bowl. Keep grasp and carry. Test failures first then all regression cases. Add snapshot calibration and independent layout fingerprints and mark candidate video routes.\n",
+  "best_version": "rsi2",
+  "stop_reason": "10/10 same frozen version safe success",
+  "total_steps": 1820,
+  "artifacts_verified": true,
+  "official_saved_state_id": null,
+  "protocol": "seeded custom development only"
+}

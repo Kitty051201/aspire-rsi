@@ -1,0 +1,2 @@
+source setup
+nohup env CUDA_VISIBLE_DEVICES=7 $ASPIRE_REPO/.venv-sam3/bin/python -c 'import torch,random,numpy,sys;torch.manual_seed(0);random.seed(0);numpy.random.seed(0);from cap_harness.providers.sam3.service import main;main()' --port 12614 >.sam.tmp 2>&1 </dev/null & echo $! >.sam.pid
