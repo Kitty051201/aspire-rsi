@@ -1,0 +1,100 @@
+{
+  "seed": 2026121809,
+  "init_mode": "seeded",
+  "development_case_index": 8,
+  "official_saved_state_id": null,
+  "scene": {
+    "scene_xml": "scenes/kitchen250/kitchen_table_CardboardPlain001_ALBEDO_6K.xml",
+    "floor_style": "gray-ceramic",
+    "wall_style": "yellow-linen"
+  },
+  "light": "scenes/lights/kitchen_light_sync_modified_21.xml",
+  "view": [
+    -2,
+    1,
+    1.0,
+    2,
+    2
+  ],
+  "noise": "glass",
+  "severity": 1,
+  "task": "obstacle_avoidance_L0:2",
+  "extra": {
+    "alphabet_soup": [
+      0.17,
+      -0.075
+    ],
+    "milk": [
+      0.24,
+      -0.27
+    ],
+    "butter": [
+      0.26,
+      0.27
+    ],
+    "cream_cheese": [
+      -0.31,
+      0.055
+    ]
+  },
+  "repairs": [
+    {
+      "object": "bottle_of_ginger_beer_1",
+      "delta_z": -1.127569531249876,
+      "dx": 0.0,
+      "dy": 0.0,
+      "passive_physics_checks": 1,
+      "substeps_per_check": 275
+    }
+  ],
+  "warmup": 10,
+  "support": [
+    [
+      "alphabet_soup_1",
+      "table_collision"
+    ],
+    [
+      "bottle_of_ginger_beer_1",
+      "white_place_box_1"
+    ],
+    [
+      "butter_1",
+      "table_collision"
+    ],
+    [
+      "cream_cheese_1",
+      "table_collision"
+    ],
+    [
+      "milk_1",
+      "table_collision"
+    ],
+    [
+      "moka_pot_1",
+      "table_collision"
+    ],
+    [
+      "moka_pot_2",
+      "table_collision"
+    ]
+  ],
+  "version": "rsi11",
+  "result": "successful",
+  "steps": 527,
+  "reason": "goal",
+  "official_native_violation": false,
+  "raw_goal": true,
+  "contactfix_v2": null,
+  "additional_contacts": [],
+  "protocol": {
+    "repository": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "controller": "OSC_POSE 20Hz Panda 2x 600 policy steps",
+    "initialization": "seeded; align suspended bottle vertically; passive host-only stability check 275 substeps, if unstable shift toward support center in 1mm increments until stable. 10 warmup steps. Case 2 needed 5 mm, then 20-step independent stability passed.",
+    "random": "Python/NumPy seeded before reset, SHA256 seed:scene/light/camera/camera:time; CUDA seed 42, nondeterministic kernels allowed",
+    "repro": "case 0 reset twice exact raw and noisy RGB, state, camera, lights, textures. Seed 1 different. Earlier repeats +/-1 RGB rounding possible. Glass vectorized alias semantics matched official floating output exactly at 2 times x 2 severities.",
+    "scoring": "both pots in cook site and physically contacting stove, stove on. Native cost recorded. contactfix v2 robot/gripper group0 and either pot vs beer bottle or white box at every physics substep; separate conservative extra robot or pot contact veto on milk, soup, butter, cream cheese. Native dict evaluated exactly as returned (duplicate predicate keys overwritten by official and goal returns empty).",
+    "validation": "controlled bottle contacts all 12 robot geoms: repaired 12/12, native 0/12. separated negative. pot-bottle both positive. single-contact synthetic substep 3 latched.",
+    "models": "SAM3 sam3.pt, IDEA-Research grounding-dino-base 12bdfa3120f3e7ec7b434d90674b3396eccf88eb, ASPIRE cuRobo franka.yml full arm + payload sweep; FilterDepth 0.04..2m threshold .15 k3 sigma .007 RobotSegmenter fp32 12mm Mapper TSDF 5mm. No VLM.",
+    "versions": "ASPIRE fa00f0ef2bc1d91d594b9aa502c22133c9f538f7 cuRobo a35a708ecfbb26eb9ab2d7ef22c65919c4fae4a9 mujoco 3.3.0 numpy 1.26.4 scipy 1.17.1"
+  }
+}

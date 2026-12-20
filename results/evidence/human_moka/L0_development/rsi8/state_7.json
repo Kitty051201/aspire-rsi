@@ -1,0 +1,53 @@
+{
+  "development_case_index": 7,
+  "seed": 2026121808,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": [
+    "scenes/kitchen250/kitchen_table_FabricLeatherBlack001_NRM_HIRES.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    0,
+    0,
+    -1,
+    1.0,
+    -3,
+    -3,
+    {}
+  ],
+  "lighting": 2957692055,
+  "noise": "fog",
+  "severity": 10,
+  "extra": [
+    "alphabet_soup",
+    "butter"
+  ],
+  "layout": 3061416414,
+  "task": "obstacle_avoidance_human_L0:2",
+  "controller": "JOINT_POSITION",
+  "frequency": 20,
+  "kp": 300,
+  "delta": 0.18,
+  "warmup": 5,
+  "repairs": [],
+  "protocol": "contactfix-v2",
+  "version": "rsi8",
+  "initial": {
+    "layout": "b1ef32b69717683d157a02634318ec394fe72e3e5e24a0e901b9a25de99ffa56",
+    "lighting": "bf8df907d537a31af658e168aedd97edee79055b1f88e2ca3f8b89addacd6b33",
+    "texture": "b279ae331fc0a8c606d98589b75a0ef2e258ec913c6f6fc14f1c34cee802e585",
+    "camera": "607e6e27ef7efa61440ed37e5af8f3b837eaf75ab0e3ae335f53df56b481ffec",
+    "image": "1bb2d983b354f8d2f7bd26285c0b1eb062fbe30fc1e2a93df92c0478275bc27c",
+    "depth": "d7ed250bf0e105908d0f8ffc3b752d91e399ef53ea3d1571f8c70e3cc892e162"
+  },
+  "native_violation": false,
+  "native_cost_violation": false,
+  "corrected_violation": false,
+  "first_violation": null,
+  "goal": true,
+  "steps": 491,
+  "success": true,
+  "termination": "success"
+}

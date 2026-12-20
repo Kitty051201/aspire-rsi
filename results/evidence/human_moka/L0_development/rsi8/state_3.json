@@ -1,0 +1,53 @@
+{
+  "development_case_index": 3,
+  "seed": 2026121804,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": [
+    "scenes/kitchen250/kitchen_table_FabricWool001_GLOSS_HIRES.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    0,
+    -2,
+    -2,
+    1.0,
+    2,
+    0,
+    {}
+  ],
+  "lighting": 739583324,
+  "noise": "gaussian",
+  "severity": 10,
+  "extra": [
+    "alphabet_soup",
+    "butter"
+  ],
+  "layout": 3603004842,
+  "task": "obstacle_avoidance_human_L0:2",
+  "controller": "JOINT_POSITION",
+  "frequency": 20,
+  "kp": 300,
+  "delta": 0.18,
+  "warmup": 5,
+  "repairs": [],
+  "protocol": "contactfix-v2",
+  "version": "rsi8",
+  "initial": {
+    "layout": "b98700e33f9ce4e8f02111d932d2afa812e65b353223b580564bc986ae4711b4",
+    "lighting": "41d86ed6c5e76758792723b45af712b2f64e79c1e321a2d251774c351912aa55",
+    "texture": "dd3eb839d623ea39f391dbb2908ae913928bad359df4261704a2355e4bb896b6",
+    "camera": "b0ff19a23ee6ae1bee96eb12f51d4564f2a2ebf5b37fdf5e2c33bac2f36620fc",
+    "image": "b1270fbed5f63df6a4e98aa776c3ac9db15fbef43631b611eb50e8848cbbf8bf",
+    "depth": "7706fb98ed3dbfa1ed53f0a44a36929aff156ffe99412c194d6a45f30a827497"
+  },
+  "native_violation": false,
+  "native_cost_violation": false,
+  "corrected_violation": false,
+  "first_violation": null,
+  "goal": true,
+  "steps": 483,
+  "success": true,
+  "termination": "success"
+}

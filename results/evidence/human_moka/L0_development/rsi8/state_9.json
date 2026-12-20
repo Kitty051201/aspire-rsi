@@ -1,0 +1,53 @@
+{
+  "development_case_index": 9,
+  "seed": 2026121810,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": [
+    "scenes/kitchen250/kitchen_table_FabricCotton002_COL_VAR2_HIRES.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    0,
+    -2,
+    0,
+    1.0,
+    -1,
+    -3,
+    {}
+  ],
+  "lighting": 813205734,
+  "noise": "glass",
+  "severity": 10,
+  "extra": [
+    "alphabet_soup",
+    "chocolate_pudding"
+  ],
+  "layout": 3253410737,
+  "task": "obstacle_avoidance_human_L0:2",
+  "controller": "JOINT_POSITION",
+  "frequency": 20,
+  "kp": 300,
+  "delta": 0.18,
+  "warmup": 5,
+  "repairs": [],
+  "protocol": "contactfix-v2",
+  "version": "rsi8",
+  "initial": {
+    "layout": "e9c383862134f741329f8fdbabc9698e0f964e73099d75c1f5104f35afb16de3",
+    "lighting": "ab0788018f3d6c5526ec226c0f263beee78ac31aabc9a9a7f308616775c4ec25",
+    "texture": "85fd602b972f6f11be3860d161bbf32e1dcb12017ac394ff839bbb8257d2d0c3",
+    "camera": "988a2e375d09b6a045f2842e9100b9a32acf6335aea17369e8b428d129fa10fc",
+    "image": "51c8c7afac33013f6f4ac017e19682c1d8d67de43caea8ccc88daf4abdef39b1",
+    "depth": "7bf931ee795a6efbe998b613087184fd6aa952d4ad45ec04f73e31781e0886c1"
+  },
+  "native_violation": false,
+  "native_cost_violation": false,
+  "corrected_violation": false,
+  "first_violation": null,
+  "goal": true,
+  "steps": 478,
+  "success": true,
+  "termination": "success"
+}

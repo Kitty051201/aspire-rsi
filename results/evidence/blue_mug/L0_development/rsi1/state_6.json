@@ -1,0 +1,55 @@
+{
+  "development_case_index": 6,
+  "seed": 2026121807,
+  "init_mode": "seeded",
+  "official_saved_state_id": null,
+  "texture": {
+    "scene_xml": "scenes/livxml/liv_table_WoodFine001_COL_6K_bg_CliffDesert006_REFL_HIRES.xml",
+    "floor_style": "wood-plank",
+    "wall_style": "light-gray-plaster"
+  },
+  "light": {
+    "scene_xml": "scenes/lights/liv_light_sync_modified_436.xml",
+    "floor_style": "wood-plank",
+    "wall_style": "light-gray-plaster"
+  },
+  "camera": [
+    2,
+    -1,
+    1.0,
+    -3,
+    2
+  ],
+  "noise": {
+    "fog": 1
+  },
+  "official_task_ref": "affordance_L0:3",
+  "task": "pour_the_water_in_the_classic_blue_mug_to_the_bowl",
+  "bddl": "ba21230acb0fd9e5f6fb9452db274a6435599ee92445de6470826019fbee3092",
+  "commit": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "controller": "JOINT_POSITION",
+  "hz": 20,
+  "resolution": 512,
+  "limit": 600,
+  "version": "rsi1",
+  "code": "4aeb7e89a04650cb79bf1087c0c5b2328d34402dfc70f3929803bf985d45cbd3",
+  "steps": 114,
+  "category": "valid",
+  "layout": "d2c34c0d7730a900198ebb3650deb67303a670457c7ae68f93fa4873262f0677",
+  "initialization": {
+    "repair": "extended gravity settling from 5 to 60 steps",
+    "stable": true,
+    "finite": true
+  },
+  "appearance": "56c0a4294c931c60a7a13cdcb5bc2d1f842ac74db9ac790fdd0fdde392ba92b7",
+  "warmup": 60,
+  "reason": "official_goal",
+  "native": {
+    "success": true,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": true,
+    "violation": false
+  }
+}

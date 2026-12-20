@@ -1,0 +1,12 @@
+{
+ "goal": false,
+ "safe_success": false,
+ "violation": true,
+ "native_violation": false,
+ "native_safe_success": false,
+ "steps": 160,
+ "failure_stage": "lower",
+ "reason": "safety_violation",
+ "seed": 2026122001,
+ "version_hash": "7348fd78efd12f0675da95a762a7f3c7cee65ecb448503f8d89d02d8bdd9540b"
+}

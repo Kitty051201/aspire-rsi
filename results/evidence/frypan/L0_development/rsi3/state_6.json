@@ -1,0 +1,69 @@
+{
+  "seed": 2026121807,
+  "development_case_index": 6,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "appearance": 3087744513,
+  "camera": 1927004782,
+  "layout": 2026121807,
+  "scene": [
+    "scenes/lights/kitchen_light_sync_modified_615.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    0,
+    -2,
+    -3,
+    1.0,
+    1,
+    0,
+    [
+      "fog",
+      1
+    ]
+  ],
+  "noise_seed": "sha256(seed/camera_name/control_index)[:8]",
+  "robot_init_random": false,
+  "task": "affordance_L0:4",
+  "protocol": "contactfix-v2",
+  "classification": "successful",
+  "version": "rsi3",
+  "manifest": {
+    "context.json": "6b349bc79acb2cb51f78dbe2c1b3f7735159a78e9104a3e2c128d50e89422ae7",
+    "score.md": "6d7f15e072f737ade2ee60028fded20cb9a10b5d15b9aa142b12f504a5807abf",
+    "worker.py": "e25cb74b640786de20dfdd26a605fe4a131ff59141273233e5f977c3de94dc41",
+    "launch.py": "519b4baf6ffc6f8d63be29139274617350c83d8c0f4b372027afe3cd9e35c53f",
+    "run.py": "ac2af3111a5e2095b325cee5a353ca65ee445b3258c3aaa0cec7748fb3ffa6fd",
+    "config.json": "7b1a16041aef186f7a4552cef104eb89899dd207b67425b1706b243b923e3c48",
+    "policy.py": "2395ad635537591572e48b2890e548b1e26b460064fbcc7f23382b6f748bf973",
+    "host.py": "f4eb2c39bcf16c76ba705d6bb7a0d9c316cb733e5c99df6fe714742379307ab2",
+    "prepare.py": "35d92fdec2d2b77af6be77ca78b416cfcd42267177cc8b86a4602438d98710e9",
+    "rpc.py": "2ce4738f03141e8a7dab71fb5b43804cf9ab771d4e342cc9c64bb4cdd438245f"
+  },
+  "steps": 260,
+  "control": "Panda JOINT_POSITION 20 Hz, delta 0.05 rad, open -1, close +1",
+  "limit": 600,
+  "environment": {
+    "change": "RSI3 select largest spatially connected mask component at 12 mm because radial fallback also saw the nearby pot, retest failed case then all others. Retain RSI1 tracking limits.",
+    "task": "pan handle pinch to contact, avoid surrounding objects and support. No transport phase.",
+    "filter": "cuRobo 0.8.0.post1.dev36, FilterDepth 0.035–2.5 m, flying pixel .5, no bilateral smoothing. 384/384 synthetic flying pixels rejected; 98/300 retained on 3 px strip, thin edges eroded. RobotSegmenter float32 .025m, CameraObservation and official ASPIRE voxelized_scene_mesh .008m.",
+    "repro": "Repeated 2026121801 after 5 warmups. Same layout, appearance, camera, wrist RGB-D and external depth. External noisy RGB differed in 6 channel values by one intensity unit from EGL raster variance. Case 1 different. Torch deterministic warn_only; GPU reductions may vary.",
+    "ASPIRE": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+    "curobo": "a35a708ecfbb26eb9ab2d7ef22c65919c4fae4a9"
+  },
+  "bddl_sha256": "27623a6718df67554b778c7e535e41546551ad50d58be67a9405ba1e83c84eae",
+  "reproducibility": "See root metadata and repro.json",
+  "initialization": {
+    "layout": "5e7a8ad794e53ea102668342d6d12eb34368fc734b0b0a816fb8e93769c336f6",
+    "appearance": "d93ea523ac5751684db129b7dbece7519e3f6faa69e30182783d09574f8c2252",
+    "warmup": 5,
+    "repairs": [],
+    "max_speed": 0.0575624469844727
+  },
+  "reason": "bilateral_part_contact",
+  "native_goal": true,
+  "native_cost": [],
+  "violation": false,
+  "safe_success": true
+}

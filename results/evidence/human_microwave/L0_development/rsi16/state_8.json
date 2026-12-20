@@ -1,0 +1,66 @@
+{
+  "development_case_index": 8,
+  "seed": 2026121809,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": [
+    "scenes/lights/kitchen_light_sync_modified_757.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    }
+  ],
+  "view": [
+    2,
+    2,
+    1.0,
+    -3,
+    -1
+  ],
+  "noise": {
+    "glass": 1
+  },
+  "layout_seed": 2000371543,
+  "image_seed_rule": "sha256(seed/agentview/control_step)[:8]",
+  "task": "obstacle_avoidance_human_L0:4",
+  "layout": "b11c669634a6bc23b74bfb95a4f727917a45179e5e1f96d9dec5cbaac5a38300",
+  "camera": "dd4e8de18d36cd4767436fb36592d156950a7341182988657f060d5eeb95f093",
+  "appearance": "ec6df71e0dcdba068c0c18136187772d044ce3a2dda5f3521ed356df54f98043",
+  "noisy": "8f2c9612bd3af670ab24fc7acceb4524b80c89eed18ea96147b6a13747e3e1b9",
+  "warmup_steps": 5,
+  "initial": [
+    {
+      "index": 0,
+      "predicate": [
+        "checkrobotcontact",
+        "cap_1_with_hand_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    },
+    {
+      "index": 1,
+      "predicate": [
+        "checkcontact",
+        "white_yellow_mug_1",
+        "cap_1_with_hand_1"
+      ],
+      "native_violated": false,
+      "violated": false
+    }
+  ],
+  "repairs": [],
+  "controller": "JOINT_POSITION kp=300 critical 20Hz max_delta=.085",
+  "scoring": "contactfix-v2",
+  "mug_speed": 0.0054006779465754105,
+  "official_revision": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "steps": 441,
+  "termination": "terminal",
+  "status": "success",
+  "native_violation": false,
+  "native_safe_success": true,
+  "raw_goal": true,
+  "corrected_violation": false,
+  "corrected_safe_success": true,
+  "first_violation": null
+}

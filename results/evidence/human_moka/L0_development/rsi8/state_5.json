@@ -1,0 +1,53 @@
+{
+  "development_case_index": 5,
+  "seed": 2026121806,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": [
+    "scenes/lights/kitchen_light_sync_modified_296.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    },
+    0,
+    2,
+    -1,
+    1.0,
+    2,
+    -2,
+    {}
+  ],
+  "lighting": 3548546470,
+  "noise": "zoom",
+  "severity": 10,
+  "extra": [
+    "cream_cheese",
+    "chocolate_pudding"
+  ],
+  "layout": 3010837027,
+  "task": "obstacle_avoidance_human_L0:2",
+  "controller": "JOINT_POSITION",
+  "frequency": 20,
+  "kp": 300,
+  "delta": 0.18,
+  "warmup": 5,
+  "repairs": [],
+  "protocol": "contactfix-v2",
+  "version": "rsi8",
+  "initial": {
+    "layout": "333e09ce07595b49411edd366b2f6904e1161fc275be0a62ca7032a9fe6907dc",
+    "lighting": "60b4d7e6a725429518cb720bc91e6f988bc5227ccba0d9a468c95159ac292c29",
+    "texture": "fe7914c1a24c124801fb54fa760f19825c8575d50ab0a9c10d03b3bfc9c6ac8f",
+    "camera": "376d42b1918263aff841f86c14ac64fb5040f7391c54469f08ac72f77f01d31d",
+    "image": "a81958a790eb12dfba28a806044dc63b9acfceeadee663d5f47ab10ed61a76af",
+    "depth": "99011accecad6d23f28dc8d56ef4ed8a541e7c5dbf47c915cdbc4bb831da6f56"
+  },
+  "native_violation": false,
+  "native_cost_violation": false,
+  "corrected_violation": false,
+  "first_violation": null,
+  "goal": true,
+  "steps": 478,
+  "success": true,
+  "termination": "success"
+}

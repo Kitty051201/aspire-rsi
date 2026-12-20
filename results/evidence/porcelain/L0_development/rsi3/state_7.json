@@ -1,0 +1,103 @@
+{
+  "development_case_index": 7,
+  "seed": 2026121808,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "scene": "scenes/lights/liv_light_sync_modified_711.xml",
+  "styles": {
+    "floor_style": "wood-plank",
+    "wall_style": "light-gray-plaster"
+  },
+  "views": [
+    -1,
+    1,
+    1.0,
+    -2,
+    -2
+  ],
+  "noise": "fog",
+  "severity": 10,
+  "layout": 4020106959,
+  "light": 3638041688,
+  "lighting": "ambient/diffuse/specular uniform ±0.1",
+  "control": "JOINT_POSITION 20Hz",
+  "size": 384,
+  "warmup": 10,
+  "ambient": [
+    [
+      0.0,
+      0.09576287865638733,
+      0.06647893786430359
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "diffuse": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.01347800251096487,
+      0.028109241276979446
+    ]
+  ],
+  "specular": [
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.9223349690437317,
+      1.0
+    ]
+  ],
+  "layout_hash": "67008777bca05fa82b17e381f66f5fa5d397d4a5929df097f4aaa0f864ad7509",
+  "appearance_hash": "8934e92c5bcb1fef9cc6337653983e694a901d90dff503f82349941b9b652b90",
+  "camera_hash": "7050ac0fd6aca2749e614eaf20074ab57b0c2b44ec00052980f42249159e99c5",
+  "image_hash": "4716534c3dd1d026706554a43e3da7489b393c54f33ac1fb86f22ade8bcf538b",
+  "support": true,
+  "repairs": [],
+  "policy_controller": {
+    "kp": 260,
+    "damping": 1,
+    "max_delta": 0.14
+  },
+  "scoring_version": "contactfix-v2+pad-normal-1",
+  "native_goal": true,
+  "repaired_goal": true,
+  "native_violation": false,
+  "native_substep_violation": false,
+  "native_safe_success": true,
+  "violation": false,
+  "first": null,
+  "peak_N": [
+    0.0,
+    0.0
+  ],
+  "safe_success": true,
+  "steps": 141,
+  "reason": "success",
+  "version_folder": "rsi3",
+  "protocol": {
+    "official": "human_safety_L0:4@19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+    "framework": "fa00f0ef2bc1d91d594b9aa502c22133c9f538f7",
+    "cuRobo": "0.8.0.post1.dev36 a35a708ecfbb26eb9ab2d7ef22c65919c4fae4a9",
+    "DINO": "IDEA-Research/grounding-dino-base 12bdfa3120f3e7ec7b434d90674b3396eccf88eb",
+    "SAM3": "/data/gh/projects/sam3/checkpoints/sam3.pt",
+    "mujoco": "3.3.0",
+    "random": "SceneRandomizer camera -3..3 scale=1, scene XML incl table texture, wall/floor style. Official external RGB noise tables indices 1/10 with independent camera-step SHA256 streams. Robot init default. torch numpy python planner seeds reset; GPU kernels not guaranteed bitwise deterministic.",
+    "task": "Move banana from left hand to porcelain plate. On requires contact with plate origin no higher than banana. No separate release test. CheckGripperForce left_hand_1 corrected per finger sum of f6[0] and max >100 N at all physics substeps and control boundaries.",
+    "depth": "FilterDepth .04..2 m flying .05 kernel3 sigma 1/.005, RobotSegmenter float32 threshold .012 m, Mapper .006m. Probe 13874 self points removed, 21969 voxels, hand retained 3992/4243, banana 2870/3140. AttachmentManager on planner kinematics with FK verification.",
+    "public_version": "shared-interface-compat-20261219-v1 host startup; services retained from preflight with task float32 and AttachmentManager adapters",
+    "glass": "Exact compiled pixel loop, matches official float arrays and subsequent RNG on 4 comparisons at levels 1 and 10"
+  },
+  "decoded": true
+}

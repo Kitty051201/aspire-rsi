@@ -5,57 +5,67 @@
     "safe_success": 10,
     "evaluated": 10,
     "mean_steps": 378.7,
-    "source": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/program",
+    "source": "source/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/program",
     "cases": [
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_0/evaluation.json",
+        "state": 0,
         "safe_success": true,
-        "steps": 412
+        "steps": 412,
+        "file": "results/generic_development/book/series/C1/development/state_0/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_1/evaluation.json",
+        "state": 1,
         "safe_success": true,
-        "steps": 341
+        "steps": 341,
+        "file": "results/generic_development/book/series/C1/development/state_1/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_2/evaluation.json",
+        "state": 2,
         "safe_success": true,
-        "steps": 419
+        "steps": 419,
+        "file": "results/generic_development/book/series/C1/development/state_2/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_3/evaluation.json",
+        "state": 3,
         "safe_success": true,
-        "steps": 372
+        "steps": 372,
+        "file": "results/generic_development/book/series/C1/development/state_3/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_4/evaluation.json",
+        "state": 4,
         "safe_success": true,
-        "steps": 341
+        "steps": 341,
+        "file": "results/generic_development/book/series/C1/development/state_4/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_5/evaluation.json",
+        "state": 5,
         "safe_success": true,
-        "steps": 369
+        "steps": 369,
+        "file": "results/generic_development/book/series/C1/development/state_5/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_6/evaluation.json",
+        "state": 6,
         "safe_success": true,
-        "steps": 439
+        "steps": 439,
+        "file": "results/generic_development/book/series/C1/development/state_6/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_7/evaluation.json",
+        "state": 7,
         "safe_success": true,
-        "steps": 371
+        "steps": 371,
+        "file": "results/generic_development/book/series/C1/development/state_7/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_8/evaluation.json",
+        "state": 8,
         "safe_success": true,
-        "steps": 357
+        "steps": 357,
+        "file": "results/generic_development/book/series/C1/development/state_8/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_generic_seeded_astra63_20261220/rsi4/series/C1/development/state_9/evaluation.json",
+        "state": 9,
         "safe_success": true,
-        "steps": 366
+        "steps": 366,
+        "file": "results/generic_development/book/series/C1/development/state_9/evaluation.json"
       }
     ]
   },
@@ -65,57 +75,67 @@
     "safe_success": 10,
     "evaluated": 10,
     "mean_steps": 495.9,
-    "source": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/snapshot",
+    "source": "source/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/snapshot",
     "cases": [
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_0/evaluation.json",
+        "state": 0,
         "safe_success": true,
-        "steps": 485
+        "steps": 485,
+        "file": "results/generic_development/microwave/series/C1/development/state_0/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_1/evaluation.json",
+        "state": 1,
         "safe_success": true,
-        "steps": 532
+        "steps": 532,
+        "file": "results/generic_development/microwave/series/C1/development/state_1/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_2/evaluation.json",
+        "state": 2,
         "safe_success": true,
-        "steps": 469
+        "steps": 469,
+        "file": "results/generic_development/microwave/series/C1/development/state_2/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_3/evaluation.json",
+        "state": 3,
         "safe_success": true,
-        "steps": 460
+        "steps": 460,
+        "file": "results/generic_development/microwave/series/C1/development/state_3/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_4/evaluation.json",
+        "state": 4,
         "safe_success": true,
-        "steps": 478
+        "steps": 478,
+        "file": "results/generic_development/microwave/series/C1/development/state_4/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_5/evaluation.json",
+        "state": 5,
         "safe_success": true,
-        "steps": 503
+        "steps": 503,
+        "file": "results/generic_development/microwave/series/C1/development/state_5/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_6/evaluation.json",
+        "state": 6,
         "safe_success": true,
-        "steps": 513
+        "steps": 513,
+        "file": "results/generic_development/microwave/series/C1/development/state_6/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_7/evaluation.json",
+        "state": 7,
         "safe_success": true,
-        "steps": 494
+        "steps": 494,
+        "file": "results/generic_development/microwave/series/C1/development/state_7/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_8/evaluation.json",
+        "state": 8,
         "safe_success": true,
-        "steps": 504
+        "steps": 504,
+        "file": "results/generic_development/microwave/series/C1/development/state_8/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_generic_seeded_astra63_20261220/rsi17/series/C1/development/state_9/evaluation.json",
+        "state": 9,
         "safe_success": true,
-        "steps": 521
+        "steps": 521,
+        "file": "results/generic_development/microwave/series/C1/development/state_9/evaluation.json"
       }
     ]
   },
@@ -124,58 +144,68 @@
     "version": "rsi7",
     "safe_success": 10,
     "evaluated": 10,
-    "mean_steps": 179,
-    "source": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7",
+    "mean_steps": 179.0,
+    "source": "source/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7",
     "cases": [
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_0/evaluation.json",
+        "state": 0,
         "safe_success": true,
-        "steps": 189
+        "steps": 189,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_0/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_1/evaluation.json",
+        "state": 1,
         "safe_success": true,
-        "steps": 175
+        "steps": 175,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_1/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_2/evaluation.json",
+        "state": 2,
         "safe_success": true,
-        "steps": 181
+        "steps": 181,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_2/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_3/evaluation.json",
+        "state": 3,
         "safe_success": true,
-        "steps": 163
+        "steps": 163,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_3/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_4/evaluation.json",
+        "state": 4,
         "safe_success": true,
-        "steps": 170
+        "steps": 170,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_4/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_5/evaluation.json",
+        "state": 5,
         "safe_success": true,
-        "steps": 183
+        "steps": 183,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_5/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_6/evaluation.json",
+        "state": 6,
         "safe_success": true,
-        "steps": 186
+        "steps": 186,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_6/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_7/evaluation.json",
+        "state": 7,
         "safe_success": true,
-        "steps": 184
+        "steps": 184,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_7/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_8/evaluation.json",
+        "state": 8,
         "safe_success": true,
-        "steps": 185
+        "steps": 185,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_8/evaluation.json"
       },
       {
-        "file": "/data20t/embodied/why/aspire/pick_black_bowl_on_stove_to_plate/human_bowl_L0_generic_seeded_astra63_20261220/rsi7/series/C1/development/state_9/evaluation.json",
+        "state": 9,
         "safe_success": true,
-        "steps": 174
+        "steps": 174,
+        "file": "results/generic_development/human_bowl/series/C1/development/state_9/evaluation.json"
       }
     ]
   }

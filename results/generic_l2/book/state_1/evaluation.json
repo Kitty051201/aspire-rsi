@@ -1,0 +1,38 @@
+{
+  "simulation_gpu": 0,
+  "vision_gpu": 2,
+  "task": "obstacle_avoidance_L2:1",
+  "official_saved_state_id": 1,
+  "seed": 2026122002,
+  "noise": "motion",
+  "severity": 7,
+  "version": "rsi4",
+  "version_hash": "f729bdf667026846e09783225a5eca0f9e8df63e19f258da792a8d8cbf452ffb",
+  "adapter_hash": "c16e9b8e3a496e60d456abcf8ac458b74441fe77044b13f64cbc222368d74b63",
+  "bddl_hash": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
+  "state_hash": "34660f22325b915001646365b2af831137622058bc3cbf84d9490dee278aa816",
+  "steps": 389,
+  "status": "success",
+  "failure_stage": null,
+  "reason": "safe_success",
+  "goal": true,
+  "safe_success": true,
+  "violation": false,
+  "native": {
+    "goal": true,
+    "violation": false,
+    "safe_success": true
+  },
+  "initialization": {
+    "steps": 60,
+    "repairs": [
+      [
+        "bottle_of_shampoo__2_1",
+        "remove initial object-fixture penetration before warmup"
+      ]
+    ],
+    "layout": "353db9c97e0f1f4a2cb1",
+    "verified": true
+  },
+  "scoring": "contactfix-v2"
+}

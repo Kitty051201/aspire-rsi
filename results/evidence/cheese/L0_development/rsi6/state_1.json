@@ -1,0 +1,1336 @@
+{
+  "development_case_index": 1,
+  "seed": 2026121802,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "layout": 2705616580,
+  "scene": [
+    "scenes/lights/floor_light_sync_modified_816.xml",
+    {
+      "floor_style": "rustic",
+      "wall_style": "canvas"
+    },
+    0,
+    1,
+    3,
+    1.0,
+    -1,
+    3,
+    {
+      "motion": 10
+    }
+  ],
+  "resolution": 384,
+  "environment": {
+    "version": "multi-v4",
+    "sampler": "official BDDL center ranges, ensure_object_boundary_in_range=False",
+    "added": [
+      "orange_juice",
+      "butter"
+    ],
+    "regions": [
+      [
+        0.27,
+        -0.1
+      ],
+      [
+        -0.16,
+        -0.3
+      ]
+    ],
+    "sha256": "c671662d39c20e9a7ba198645ff52acdf61527a21ffe4f460772f0c9df460749"
+  },
+  "task": "obstacle_avoidance_L0:3",
+  "official": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "snapshot": {
+    "round": 6,
+    "source": {
+      "host.py": "79c8c0bee9b3a39283fc240a236a7a052936637d51e4a92cd01c5d22714ccd25",
+      "refine.py": "8808679145cd27e85ee9bb104cfb8604c3b027445299f3dc6d70f3183d30bc9f",
+      "recording.py": "4e7645f92b35d723b0f5a8d68fb0671490e5fa7e4897590c5006e5c7f33df0fd",
+      "scene.py": "9a4a7f9314168b3d08de3fc6f3e19ea791ca38ecad506457ebef06e2750d77ff",
+      "protocol.py": "9be7407a8b87f884addf6e2b261799f55baf7eddd9a7e5762885099a0f94328a",
+      "initialization.py": "f0c41a07a751d2be7fad17e8ce04afecf981fedb4baa39e51c2ea36e591131af",
+      "camera.py": "2dbb35c61c7e96a8b6d190ae2a9dbf0610f995895a4a0bc564d204211f659ed2",
+      "run.py": "2642493e94f7f201e46322757f5e7f2be9306fe3ff0b1bbe8f1ec213e5cc6fbd",
+      "policy.py": "410756ab7e0e19b95fa79ceabd8fe8c4fa01c1d4eea9ce99b856c67b0b97c80b",
+      "motion.py": "5904114a1b77c3c912e79107584361619e1a1f9e6a47ff27565eec7a99908cad",
+      "vision.py": "0520e69cf4b34c58fca4a843c72dcc7d4ab0fe97f89525c787ca6349080599f0",
+      "model.py": "a196f13b7eb9295da52e50ac20a0130defcc0e8855b1c4536aeb2e5219591bc9",
+      "perception_depth.py": "7e388ce1b122e4d7457787b888d61b2cbd347b845607219bad46e15f2e3fe0c8",
+      "launch.py": "14161a535f394bd66c58f67cc402c88ca79f256dc7b99f340a257a04edf39944",
+      "setup.sh": "6d8b9be412552c7908b185c19d574cc199ded2dd0b7982ea426a1ac6c2cd04f8",
+      "envtest.sh": "3e284df1cd9f843c06a60b3a74b617f825d1d2e939a3ffd25b834351a57df1fc"
+    },
+    "mapping": "4881526ab104bb9be3fa0e72c19b8effc47d0212a11691a09fe8f7ac1809e438",
+    "environment": "827def97eea0010abf5765ab5257bd25353434564fa980ac74b372953d4e8fc3"
+  },
+  "controller": "OSC_POSE 20Hz",
+  "contact": "contactfix-v2",
+  "limit": 600,
+  "initialization": {
+    "warmup": 5,
+    "settling_steps": 12,
+    "repairs": [
+      {
+        "predicate": [
+          "on",
+          "bottle_of_carrot_juice_1",
+          "white_place_box_1_top_side"
+        ],
+        "translation": [
+          -0.11320258983376642,
+          -0.09147171454579556,
+          0.09296719543285545
+        ],
+        "reason": "missing support",
+        "rule": "center on support site restoring pre-warmup sampled orientation"
+      }
+    ],
+    "support": true,
+    "goal_initial": false,
+    "initial_contact": false,
+    "layout": "62190a021e521d1acc8c",
+    "placement_fingerprints": {
+      "butter_1": "a4c4e60da2ef97f6bb9b",
+      "orange_juice_1": "cabb839f02ce4cbed7e8",
+      "alphabet_soup_1": "1cd01da9e9ae08cfd8a5",
+      "cream_cheese_1": "0d58221f296f470b7248",
+      "tomato_sauce_1": "5492eb20e8cdbf277c44",
+      "ketchup_1": "b6fdf441228458275619",
+      "basket_1": "f6f360c2d2b43adbc7d7",
+      "bottle_of_carrot_juice_1": "64c75686bd065bfdf170"
+    },
+    "light": "384fc23106a6c36c15f3",
+    "texture": "2132c4546e6ac8bed712",
+    "camera": [
+      "0c9d7db236d9af63619d",
+      "d8139d120d971e1b70ac"
+    ],
+    "noise": [
+      "a89ba41cddbfae86f14e",
+      "245585e32f526a119ada"
+    ],
+    "speeds": {
+      "butter_1": 0.0,
+      "orange_juice_1": 0.0,
+      "alphabet_soup_1": 0.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "basket_1": 0.0,
+      "bottle_of_carrot_juice_1": 0.02496
+    },
+    "valid": true
+  },
+  "video_verified": true,
+  "goal": true,
+  "violation": false,
+  "first_violation": null,
+  "physics_samples": 25,
+  "native_costs": [
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {
+      "checkrobotcontact": 0,
+      "checkcontact": 0
+    },
+    {}
+  ],
+  "native_boundary_flags": [],
+  "added_contact_diagnostic": {},
+  "reason": "success",
+  "steps": 300,
+  "success": true,
+  "extended_safe_success": true
+}

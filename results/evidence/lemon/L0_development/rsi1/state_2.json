@@ -1,0 +1,80 @@
+{
+  "development_case_index": 2,
+  "seed": 2026121803,
+  "official_saved_state_id": null,
+  "init_mode": "seeded",
+  "task": "affordance_L0:0",
+  "scene": [
+    "scenes/kitchenxml/kitchen_table_CliffDesert006_COL_VAR2_HIRES_bg_Bricks02_GLOSS_6K.xml",
+    {
+      "floor_style": "gray-ceramic",
+      "wall_style": "yellow-linen"
+    }
+  ],
+  "camera": [
+    1,
+    2,
+    1.0,
+    -3,
+    2
+  ],
+  "noise": {
+    "gaussian": 1
+  },
+  "robot_init_id": 0,
+  "appearance_seed": 2058626193,
+  "camera_seed": 3334600746,
+  "noise_seed": 1178012291,
+  "resolution": 384,
+  "control": "JOINT_POSITION",
+  "hz": 20,
+  "warmup": 25,
+  "planner_seed": 42,
+  "torch_seed": 42,
+  "pythonhashseed": 0,
+  "dependency_manifest": "environment.txt",
+  "filter_config": "policy_report.json",
+  "model_ids": [
+    "SAM3 sam3.pt",
+    "GroundingDINO base 12bdfa3120f3e7ec7b434d90674b3396eccf88eb"
+  ],
+  "version": "rsi1",
+  "code": {
+    "mapping.py": "64e1cf85809e863e762ae54c37a761897f8b8edbc7e33d19bf1c1ac8ab04adaf",
+    "run.py": "9245c5845b68668f6cc8a678746c1efc721ccce26fe1abb2667d77444ebdd43b",
+    "planner.py": "7424f8967aae169ed320fb0fe2c57888f534d5ce25cd7845e29acd5ef3182e98",
+    "policy.py": "9a7643e6bae3cd6a2f0afafa48eddaf19442d42f82c6fa7df9f0d78cbf829cc8",
+    "host.py": "ac4b8df5dd8a818e9dad04455e34ff034aa1717430d535be40b1a8c81bc641f8",
+    "detector.py": "03ecfa12b97578ae30b6d4e469525ab27bbc56085c69d0dc51cf41ac07055a07",
+    "cases.json": "cb62cee55bd1161ec0941d970a9afe8eca745d609a9a2fd99fde120054ca35d8",
+    "hostenv.sh": "de813b1191a45f7a64eec9db711f36cb37cabb60d2a5d923327777b44a9b9181",
+    "services.sh": "8eb6a3e4344508941bf9ad7ddc17ba7ad22d4610dd5b3600f8ca82e7c7bf7f67",
+    "environment.txt": "68b17e09d8a3ea2e4ccf154b4a00f49202ab33a05e722b3b3658af0db0e812ec",
+    "launcher.py": "39dbb626f4639037be78c382a90bd5dcc5fe6e2e3b924ed4d65fb884af4def7c"
+  },
+  "scoring": "contactfix-v2",
+  "limit": 600,
+  "fingerprints": {
+    "layout": "20f4f695f6d3d870bfb5ed23f1da299d240f620b21fb9a483720fdbd3b50f125",
+    "appearance": "938021949b24d1cf56c6f13f9670aa1756fcd545decb626e4a36360733d327f1",
+    "calibration": "ba8d138537f70b9efda92066bca050f085e9615c13f295ed2a5bf235d2615410",
+    "noisy": "6b381c64303feb0aaf8d68849fffe5fe470de7101cad127d81e46b487960aa6d",
+    "depth": "0a6911a9c0b368945f92db0b37725795a47355d2a3eff0b6b41014c65f817028"
+  },
+  "initial_support": {
+    "lemon_1": true,
+    "knife_1": true,
+    "cutting_board__1_1": true
+  },
+  "repairs": [
+    "passive settle 25 instead of 5"
+  ],
+  "stable": true,
+  "native_goal": true,
+  "native_cost": false,
+  "violation": false,
+  "safe_success": true,
+  "result": "success",
+  "steps": 142,
+  "termination": "safe_success"
+}

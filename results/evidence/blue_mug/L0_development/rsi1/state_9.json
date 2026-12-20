@@ -1,0 +1,55 @@
+{
+  "development_case_index": 9,
+  "seed": 2026121810,
+  "init_mode": "seeded",
+  "official_saved_state_id": null,
+  "texture": {
+    "scene_xml": "scenes/livxml/liv_table_CliffDesert006_REFL_HIRES_bg_CliffDesert006_COL_VAR1_HIRES.xml",
+    "floor_style": "wood-plank",
+    "wall_style": "light-gray-plaster"
+  },
+  "light": {
+    "scene_xml": "scenes/lights/liv_light_sync_modified_659.xml",
+    "floor_style": "wood-plank",
+    "wall_style": "light-gray-plaster"
+  },
+  "camera": [
+    -1,
+    2,
+    1.0,
+    1,
+    2
+  ],
+  "noise": {
+    "glass": 10
+  },
+  "official_task_ref": "affordance_L0:3",
+  "task": "pour_the_water_in_the_classic_blue_mug_to_the_bowl",
+  "bddl": "ba21230acb0fd9e5f6fb9452db274a6435599ee92445de6470826019fbee3092",
+  "commit": "19ec8df23eedfbb9265bafd3e56495fcebfcfcd0",
+  "controller": "JOINT_POSITION",
+  "hz": 20,
+  "resolution": 512,
+  "limit": 600,
+  "version": "rsi1",
+  "code": "4aeb7e89a04650cb79bf1087c0c5b2328d34402dfc70f3929803bf985d45cbd3",
+  "steps": 110,
+  "category": "valid",
+  "layout": "b75a40406c3c5ae626d6c775159fdad3ebf912cf1716c3170a966c4b698c1e11",
+  "initialization": {
+    "repair": "extended gravity settling from 5 to 60 steps",
+    "stable": true,
+    "finite": true
+  },
+  "appearance": "e6c7fc24305623f2e74cb5f57bc93d1527fba5d74129753997757bb74a968db0",
+  "warmup": 60,
+  "reason": "official_goal",
+  "native": {
+    "success": true,
+    "violation": false
+  },
+  "contactfix_v2": {
+    "success": true,
+    "violation": false
+  }
+}
