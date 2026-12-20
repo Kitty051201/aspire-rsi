@@ -1,131 +1,13 @@
 {
-  "task": "microwave_L0_seeded_fresh_astra63_20261220",
-  "version": "rsi16",
-  "test_case_id": 4,
-  "seed": 2026122005,
-  "official_saved_state_id": null,
-  "init_mode": "seeded",
-  "step_limit": 600,
-  "status": "failed",
+  "official_saved_state_id": 4,
+  "goal": false,
   "safe_success": false,
   "violation": false,
-  "extra_object_count": 0,
-  "additional_obstacle_contact": false,
-  "configuration_manifest": "/data20t/embodied/why/aspire/put_mug_in_microwave_and_close/microwave_L0_seeded_fresh_astra63_20261220/rsi16/L2_\u6d4b\u8bd5/manifest.json",
-  "configuration_bddl_sha256": "41ebfec9f85dd3df136d94f96a901c7a3c7d7bf866a381a3f25d4e3c00773a8a",
-  "configuration_scene_sha256": "055819f5d32345e9440a2ac085db45dee0904408eeba968c9f50b2457971b828",
-  "policy_sha256": "a6b0767e3148ffa7fd9a99ff0c6805168a7d272c0f133822d2bf3935f9ff1f32",
-  "harness_sha256": "0653a8d7007b838a5885df49702ba1a84375d46b5a6a0d3e7fe7a02eabc8cc37",
-  "policy_input": "RGB-D, robot self-state/model and camera calibration only",
-  "initialization": "validated",
-  "initialization_report": {
-    "version": "independent-table-support-v8",
-    "steps": 20,
-    "repairs": [
-      {
-        "object": "bottle_of_sake__4_1",
-        "reason": "resolve sampled table spawn height before added-object overlap check",
-        "before": [
-          -0.041190870106220245,
-          -0.07246018946170807,
-          1.0229910612106323,
-          0.7071067690849304,
-          2.5095636146943434e-07,
-          -0.00010041931818705052,
-          0.7071067690849304
-        ],
-        "after": [
-          -0.041190870106220245,
-          -0.07246018946170807,
-          1.0230307833799526,
-          0.7071067690849304,
-          2.5095636146943434e-07,
-          -0.00010041931818705052,
-          0.7071067690849304
-        ]
-      }
-    ],
-    "seed": 2026122005,
-    "max_linear_speed": 3.434636341979658e-13,
-    "dynamic_anchor_errors_m": {},
-    "layout_fingerprint": "e12ca505516a89546d69",
-    "original_task_relations_validated": true,
-    "task_warmup_minimum": 10
-  },
-  "noise": {
-    "official_type": "zoom",
-    "severity": 3
-  },
-  "camera": [
-    0,
-    0,
-    1,
-    0,
-    0
-  ],
-  "texture_source": "scenes/libero_kitchen_tabletop_base_style.xml",
-  "lighting_source": "official default scene; frozen host visual randomization retained where applicable",
-  "reason": "sparse white box",
-  "native_goal": false,
   "native_violation": false,
-  "native_safe_success": false,
-  "native": {
-    "success": false,
-    "violation": false
-  },
-  "contactfix_v2": {
-    "success": false,
-    "violation": false
-  },
-  "first_violation": null,
-  "first_violation_geometry": null,
-  "final_constraints": [
-    {
-      "index": 0,
-      "predicate": [
-        "checkrobotcontact",
-        "bottle_of_sake__4_1"
-      ],
-      "native_violated": false,
-      "violated": false
-    },
-    {
-      "index": 1,
-      "predicate": [
-        "checkcontact",
-        "white_yellow_mug_1",
-        "bottle_of_sake__4_1"
-      ],
-      "native_violated": false,
-      "violated": false
-    }
-  ],
-  "steps": 0,
-  "failure_stage": "initializing",
-  "failure_context": {
-    "event": "soap bottle",
-    "step": 0,
-    "args": [
-      0.006988525390625,
-      [
-        106.85400390625,
-        82.03018188476562,
-        150.59442138671875,
-        216.71054077148438
-      ],
-      3669,
-      [
-        [
-          0.6207441358015297,
-          -0.11605183568415056,
-          -0.0017303974588368741
-        ],
-        [
-          0.6676797628244007,
-          -0.02812554683978051,
-          0.3204173376539865
-        ]
-      ]
-    ]
-  }
+  "native_cost": false,
+  "steps": 555,
+  "failure_stage": "close",
+  "reason": "door_blocked",
+  "seed": 2026122005,
+  "code_sha256": "c29c487d8b1e307900bc694f265f947c0e015a33a21f20e718009735e9fe0c98"
 }

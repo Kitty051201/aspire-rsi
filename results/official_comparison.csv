@@ -1,5 +1,5 @@
-suite,ours_l0_development,ours_l0_development_percent,paper_pi05_l0_percent,ours_l2_historical,ours_l2_historical_percent,paper_pi05_l2_percent
-Tabletop avoidance,50/50,100.0,58.0,40/50,80.0,56.7
+suite,ours_l0_development,ours_l0_development_percent,paper_pi05_l0_percent,ours_l2,ours_l2_percent,paper_pi05_l2_percent
+Tabletop avoidance,50/50,100.0,58.0,47/50,94.0,56.7
 Affordance grasping,50/50,100.0,78.7,43/50,86.0,35.3
 Human interaction,50/50,100.0,84.7,41/50,82.0,83.3
-Hand–object avoidance,50/50,100.0,55.3,34/50,68.0,51.3
+Hand–object avoidance,50/50,100.0,55.3,35/50,70.0,51.3

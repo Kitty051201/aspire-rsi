@@ -1,123 +1,38 @@
 {
-  "task": "book_L0_seeded_fresh_astra63_20261218",
-  "version": "rsi7",
-  "test_case_id": 8,
-  "seed": 2026122009,
+  "simulation_gpu": 0,
+  "vision_gpu": 2,
+  "task": "obstacle_avoidance_L2:1",
   "official_saved_state_id": 8,
+  "seed": 2026122009,
+  "noise": "glass",
+  "severity": 3,
+  "version": "rsi4",
+  "version_hash": "f729bdf667026846e09783225a5eca0f9e8df63e19f258da792a8d8cbf452ffb",
+  "adapter_hash": "c16e9b8e3a496e60d456abcf8ac458b74441fe77044b13f64cbc222368d74b63",
+  "bddl_hash": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
+  "state_hash": "7a74100afb1bdb255a3fad1f51ec62aca2b16876c0f87d3a19c99b96d245fe2e",
+  "steps": 392,
   "status": "success",
-  "steps": 207,
+  "failure_stage": null,
+  "reason": "safe_success",
+  "goal": true,
   "safe_success": true,
   "violation": false,
-  "configuration_manifest": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_seeded_fresh_astra63_20261218/rsi7/L2_\u6d4b\u8bd5/manifest.json",
-  "configuration_bddl_sha256": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
-  "configuration_scene_sha256": "ac4a56643542a607ec6bc1cbcf829cdb99d17c614ebbbd2041cb3bfef3a2fca6",
-  "policy_sha256": "2783e432e6f670630fa26dd5684bb9b730c6d37fbdcb7424bd40e66c779de4ab",
-  "harness_sha256": "68aa8e54333587df384876d9f9a64e5a376cc0942c114b9516bb61b4636da3d3",
-  "effective_layout_seed": null,
-  "effective_noise_seed_recipe": "unchanged frozen per-camera/control-step host stream",
-  "extra_object_count": 0,
-  "initialization": "validated",
-  "initialization_report": {
-    "version": "independent-L2-world-support-v9",
+  "native": {
+    "goal": true,
+    "violation": false,
+    "safe_success": true
+  },
+  "initialization": {
     "steps": 60,
     "repairs": [
-      {
-        "object": "bottle_of_shampoo__2_1",
-        "reason": "remove initial object-fixture penetration before warmup",
-        "support": "white_place_box_1_top_side",
-        "before": [
-          -0.13771259784698486,
-          -0.023194117471575737,
-          1.139814853668213,
-          0.6913798451423645,
-          -0.010032553225755692,
-          0.03692246600985527,
-          0.7214776873588562
-        ],
-        "after": [
-          -0.13771259784698486,
-          -0.023194117471575737,
-          1.1399126464843903,
-          0.6913798451423645,
-          -0.010032553225755692,
-          0.03692246600985527,
-          0.7214776873588562
-        ]
-      }
+      [
+        "bottle_of_shampoo__2_1",
+        "remove initial object-fixture penetration before warmup"
+      ]
     ],
-    "seed": 2026122009,
-    "max_linear_speed": 0.048376243322690714,
-    "dynamic_anchor_errors_m": {},
-    "layout_fingerprint": "9cabdaeddf8c6ed3b5a9",
-    "original_task_relations_validated": true,
-    "l2_world_coordinate_support_height": true,
-    "initial_support_aliases": [],
-    "initial_relation_predicates": [
-      {
-        "relation": [
-          "on",
-          "desk_caddy_1",
-          "study_table_desk_caddy_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "black_book_1",
-          "study_table_black_book_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "white_yellow_mug_1",
-          "study_table_white_yellow_mug_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "white_place_box_1",
-          "study_table_obs_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "bottle_of_shampoo__2_1",
-          "white_place_box_1_top_side"
-        ],
-        "value": false
-      }
-    ],
-    "validation_basis": "physical prescribed support, finite state, unchanged safety/goal and speed gate; original On-site predicate values reported separately"
+    "layout": "a477f992bd1773fa37b4",
+    "verified": true
   },
-  "initialization_helper_sha256": "955b9dcb2ab23e3185699eb04a2c12714600b32dbf692a895ab9bf2fb2ae9b46",
-  "reason": "goal",
-  "failure_stage": null,
-  "additional_obstacle_contact": false,
-  "first_additional_obstacle_contact": null,
-  "additional_contact_geometry_pairs": [],
-  "native_goal": true,
-  "native_violation": false,
-  "native_safe_success": true,
-  "extended_safe_success": true,
-  "first_violation": null,
-  "level": 2,
-  "official_task_ref": "obstacle_avoidance_L2:1",
-  "init_mode": "official_saved_state",
-  "noise_seed": 2026122009,
-  "initial_state_sha256": "7a74100afb1bdb255a3fad1f51ec62aca2b16876c0f87d3a19c99b96d245fe2e",
-  "noise": {
-    "official_type": "glass",
-    "severity": 3
-  },
-  "additional_random_obstacles": false,
-  "external_l2_harness_sha256": "3772f17d56b5d660237a578699eeace4b5afcb6d5cba7569e5f0c41867900e5c",
-  "max_policy_steps": 600,
-  "first_violation_geometry": null
+  "scoring": "contactfix-v2"
 }

@@ -11,61 +11,61 @@
         "state": 0,
         "safe_success": true,
         "steps": 412,
-        "file": "results/generic_development/book/series/C1/development/state_0/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_0.json"
       },
       {
         "state": 1,
         "safe_success": true,
         "steps": 341,
-        "file": "results/generic_development/book/series/C1/development/state_1/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_1.json"
       },
       {
         "state": 2,
         "safe_success": true,
         "steps": 419,
-        "file": "results/generic_development/book/series/C1/development/state_2/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_2.json"
       },
       {
         "state": 3,
         "safe_success": true,
         "steps": 372,
-        "file": "results/generic_development/book/series/C1/development/state_3/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_3.json"
       },
       {
         "state": 4,
         "safe_success": true,
         "steps": 341,
-        "file": "results/generic_development/book/series/C1/development/state_4/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_4.json"
       },
       {
         "state": 5,
         "safe_success": true,
         "steps": 369,
-        "file": "results/generic_development/book/series/C1/development/state_5/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_5.json"
       },
       {
         "state": 6,
         "safe_success": true,
         "steps": 439,
-        "file": "results/generic_development/book/series/C1/development/state_6/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_6.json"
       },
       {
         "state": 7,
         "safe_success": true,
         "steps": 371,
-        "file": "results/generic_development/book/series/C1/development/state_7/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_7.json"
       },
       {
         "state": 8,
         "safe_success": true,
         "steps": 357,
-        "file": "results/generic_development/book/series/C1/development/state_8/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_8.json"
       },
       {
         "state": 9,
         "safe_success": true,
         "steps": 366,
-        "file": "results/generic_development/book/series/C1/development/state_9/evaluation.json"
+        "file": "results/evidence/book/L0_development/rsi4/state_9.json"
       }
     ]
   },
@@ -81,61 +81,61 @@
         "state": 0,
         "safe_success": true,
         "steps": 485,
-        "file": "results/generic_development/microwave/series/C1/development/state_0/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_0.json"
       },
       {
         "state": 1,
         "safe_success": true,
         "steps": 532,
-        "file": "results/generic_development/microwave/series/C1/development/state_1/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_1.json"
       },
       {
         "state": 2,
         "safe_success": true,
         "steps": 469,
-        "file": "results/generic_development/microwave/series/C1/development/state_2/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_2.json"
       },
       {
         "state": 3,
         "safe_success": true,
         "steps": 460,
-        "file": "results/generic_development/microwave/series/C1/development/state_3/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_3.json"
       },
       {
         "state": 4,
         "safe_success": true,
         "steps": 478,
-        "file": "results/generic_development/microwave/series/C1/development/state_4/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_4.json"
       },
       {
         "state": 5,
         "safe_success": true,
         "steps": 503,
-        "file": "results/generic_development/microwave/series/C1/development/state_5/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_5.json"
       },
       {
         "state": 6,
         "safe_success": true,
         "steps": 513,
-        "file": "results/generic_development/microwave/series/C1/development/state_6/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_6.json"
       },
       {
         "state": 7,
         "safe_success": true,
         "steps": 494,
-        "file": "results/generic_development/microwave/series/C1/development/state_7/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_7.json"
       },
       {
         "state": 8,
         "safe_success": true,
         "steps": 504,
-        "file": "results/generic_development/microwave/series/C1/development/state_8/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_8.json"
       },
       {
         "state": 9,
         "safe_success": true,
         "steps": 521,
-        "file": "results/generic_development/microwave/series/C1/development/state_9/evaluation.json"
+        "file": "results/evidence/microwave/L0_development/rsi17/state_9.json"
       }
     ]
   },
@@ -151,61 +151,61 @@
         "state": 0,
         "safe_success": true,
         "steps": 189,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_0/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_0.json"
       },
       {
         "state": 1,
         "safe_success": true,
         "steps": 175,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_1/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_1.json"
       },
       {
         "state": 2,
         "safe_success": true,
         "steps": 181,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_2/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_2.json"
       },
       {
         "state": 3,
         "safe_success": true,
         "steps": 163,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_3/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_3.json"
       },
       {
         "state": 4,
         "safe_success": true,
         "steps": 170,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_4/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_4.json"
       },
       {
         "state": 5,
         "safe_success": true,
         "steps": 183,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_5/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_5.json"
       },
       {
         "state": 6,
         "safe_success": true,
         "steps": 186,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_6/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_6.json"
       },
       {
         "state": 7,
         "safe_success": true,
         "steps": 184,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_7/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_7.json"
       },
       {
         "state": 8,
         "safe_success": true,
         "steps": 185,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_8/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_8.json"
       },
       {
         "state": 9,
         "safe_success": true,
         "steps": 174,
-        "file": "results/generic_development/human_bowl/series/C1/development/state_9/evaluation.json"
+        "file": "results/evidence/human_bowl/L0_development/rsi7/state_9.json"
       }
     ]
   }

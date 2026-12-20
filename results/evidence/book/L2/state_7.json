@@ -1,169 +1,46 @@
 {
-  "task": "book_L0_seeded_fresh_astra63_20261218",
-  "version": "rsi7",
-  "test_case_id": 7,
-  "seed": 2026122008,
+  "simulation_gpu": 0,
+  "vision_gpu": 2,
+  "task": "obstacle_avoidance_L2:1",
   "official_saved_state_id": 7,
+  "seed": 2026122008,
+  "noise": "fog",
+  "severity": 7,
+  "version": "rsi4",
+  "version_hash": "f729bdf667026846e09783225a5eca0f9e8df63e19f258da792a8d8cbf452ffb",
+  "adapter_hash": "c16e9b8e3a496e60d456abcf8ac458b74441fe77044b13f64cbc222368d74b63",
+  "bddl_hash": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
+  "state_hash": "95f3ccec85d490ab4c498963559ba7a12ac815b5e854ecda2a27c7560b850e95",
+  "steps": 376,
   "status": "success",
-  "steps": 214,
+  "failure_stage": null,
+  "reason": "safe_success",
+  "goal": true,
   "safe_success": true,
   "violation": false,
-  "configuration_manifest": "/data20t/embodied/why/aspire/put_book_in_back_caddy/book_L0_seeded_fresh_astra63_20261218/rsi7/L2_\u6d4b\u8bd5/manifest.json",
-  "configuration_bddl_sha256": "2178d401ad7a0d045c0ddbc795f1c8ee88e07329a70867535cf0678e98357b87",
-  "configuration_scene_sha256": "ac4a56643542a607ec6bc1cbcf829cdb99d17c614ebbbd2041cb3bfef3a2fca6",
-  "policy_sha256": "2783e432e6f670630fa26dd5684bb9b730c6d37fbdcb7424bd40e66c779de4ab",
-  "harness_sha256": "68aa8e54333587df384876d9f9a64e5a376cc0942c114b9516bb61b4636da3d3",
-  "effective_layout_seed": null,
-  "effective_noise_seed_recipe": "unchanged frozen per-camera/control-step host stream",
-  "extra_object_count": 0,
-  "initialization": "validated",
-  "initialization_report": {
-    "version": "independent-L2-world-support-v9",
+  "native": {
+    "goal": true,
+    "violation": false,
+    "safe_success": true
+  },
+  "initialization": {
     "steps": 120,
     "repairs": [
-      {
-        "object": "bottle_of_shampoo__2_1",
-        "reason": "remove initial object-fixture penetration before warmup",
-        "support": "white_place_box_1_top_side",
-        "before": [
-          -0.01765616424381733,
-          -0.13383939862251282,
-          1.0075781345367432,
-          -0.1006544902920723,
-          0.9874845147132874,
-          -0.0829644501209259,
-          -0.0886562168598175
-        ],
-        "after": [
-          -0.10229606632399353,
-          -0.08373249522214822,
-          1.150223925781264,
-          -0.1006544902920723,
-          0.9874845147132874,
-          -0.0829644501209259,
-          -0.0886562168598175
-        ]
-      },
-      {
-        "object": "bottle_of_shampoo__2_1",
-        "reason": "restore prescribed support after settling",
-        "support": "white_place_box_1_top_side",
-        "before": [
-          0.04056627708639833,
-          -0.020331921866655597,
-          0.91209209347335,
-          0.6669097260438093,
-          0.11718815041534048,
-          -0.7324176264250525,
-          0.07115318132237383
-        ],
-        "after": [
-          -0.18693596840416973,
-          -0.033625591821783624,
-          1.1505000000000087,
-          -0.1006544902920723,
-          0.9874845147132874,
-          -0.0829644501209259,
-          -0.0886562168598175
-        ]
-      },
-      {
-        "object": "bottle_of_shampoo__2_1",
-        "reason": "restore failed fixture support with nominal upright orientation after original-orientation stability failure",
-        "support": "white_place_box_1_top_side",
-        "before": [
-          -0.05270730388003939,
-          0.018192373361108606,
-          0.9596327394883534,
-          0.40216564903611857,
-          0.29142498388105637,
-          -0.42113081064943375,
-          -0.7589355109803704
-        ],
-        "after": [
-          -0.19328311710560786,
-          -0.03342210389062458,
-          1.1386648075224317,
-          0.9967991584610325,
-          0.0010827313684032556,
-          -0.028840460390353265,
-          -0.07455530315566061
-        ]
-      }
+      [
+        "bottle_of_shampoo__2_1",
+        "remove initial object-fixture penetration before warmup"
+      ],
+      [
+        "bottle_of_shampoo__2_1",
+        "restore prescribed support after settling"
+      ],
+      [
+        "bottle_of_shampoo__2_1",
+        "restore failed fixture support with nominal upright orientation after original-orientation stability failure"
+      ]
     ],
-    "seed": 2026122008,
-    "max_linear_speed": 0.012804051843827007,
-    "dynamic_anchor_errors_m": {},
-    "layout_fingerprint": "7454c0dff408737747b9",
-    "original_task_relations_validated": true,
-    "l2_world_coordinate_support_height": true,
-    "initial_support_aliases": [],
-    "initial_relation_predicates": [
-      {
-        "relation": [
-          "on",
-          "desk_caddy_1",
-          "study_table_desk_caddy_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "black_book_1",
-          "study_table_black_book_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "white_yellow_mug_1",
-          "study_table_white_yellow_mug_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "white_place_box_1",
-          "study_table_obs_init_region"
-        ],
-        "value": true
-      },
-      {
-        "relation": [
-          "on",
-          "bottle_of_shampoo__2_1",
-          "white_place_box_1_top_side"
-        ],
-        "value": false
-      }
-    ],
-    "validation_basis": "physical prescribed support, finite state, unchanged safety/goal and speed gate; original On-site predicate values reported separately"
+    "layout": "9756b167bf0a34849509",
+    "verified": true
   },
-  "initialization_helper_sha256": "955b9dcb2ab23e3185699eb04a2c12714600b32dbf692a895ab9bf2fb2ae9b46",
-  "reason": "goal",
-  "failure_stage": null,
-  "additional_obstacle_contact": false,
-  "first_additional_obstacle_contact": null,
-  "additional_contact_geometry_pairs": [],
-  "native_goal": true,
-  "native_violation": false,
-  "native_safe_success": true,
-  "extended_safe_success": true,
-  "first_violation": null,
-  "level": 2,
-  "official_task_ref": "obstacle_avoidance_L2:1",
-  "init_mode": "official_saved_state",
-  "noise_seed": 2026122008,
-  "initial_state_sha256": "95f3ccec85d490ab4c498963559ba7a12ac815b5e854ecda2a27c7560b850e95",
-  "noise": {
-    "official_type": "fog",
-    "severity": 7
-  },
-  "additional_random_obstacles": false,
-  "external_l2_harness_sha256": "3772f17d56b5d660237a578699eeace4b5afcb6d5cba7569e5f0c41867900e5c",
-  "max_policy_steps": 600,
-  "first_violation_geometry": null
+  "scoring": "contactfix-v2"
 }
