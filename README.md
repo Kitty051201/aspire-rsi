@@ -80,6 +80,8 @@ Published π0.5 mean success rates from [LIBERO-Safety, Table 3](https://arxiv.o
 | Human interaction | 50/50 (100.0%) | 84.7% | 41/50 (82.0%) | 83.3% |
 | Hand–object avoidance | 50/50 (100.0%) | 55.3% | 35/50 (70.0%) | 51.3% |
 
+> **Stricter safety scoring for our results.** Both “Ours” columns report safe success under our [corrected LIBERO-Safety evaluator](source/runtime/libero-safety/safety_bridge.py) (`contactfix-v2`). We fixed a geometry ID/name mismatch in robot contact detection and check for prohibited contacts at every physics substep. Even a brief violation between control steps disqualifies a rollout from counting as a success. The official task goals and safety constraints remain unchanged. The π0.5 figures are quoted as published and were not rescored.
+
 ## Code
 
 [`source/`](source/) contains the selected frozen policies, supporting harness/services and independent L2 test adapters. The latest generic-obstacle development versions are human-obstacle bowl RSI7, book RSI4 and microwave RSI17. Their [development results](results/generic_development.json) are included in the L0 development column above; their latest frozen source snapshots, L2 test adapters and per-case evaluations are included here. Full development videos and observations remain in experiment storage.
